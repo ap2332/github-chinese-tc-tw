@@ -535,8 +535,8 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
 
         // 搜尋欄
             "Search or jump to...": "搜尋或前往…",
-            "Type": "請鍵入",
-            "to search": "去搜尋",
+            "Type": "按",
+            "to search": "即可搜尋",
             "Command palette": "命令面板",
             "Saved": "已儲存",
                 "saved:": "已儲存：",
@@ -731,7 +731,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
                     "Note: this features only works when the New Files Changed Experience feature preview is enabled.": "注意：此功能僅在啟用“新版檔案更改體驗”功能預覽時才生效。",
                 "Slash Commands": "斜槓命令",
                     "Slash commands make it easier to type more complex Markdown, such as tables, tasklists, and code blocks.": "斜線命令可以讓您更輕鬆地輸入更複雜的 Markdown，如表格、任務列表和程式碼塊。",
-                    "Simply type": "只需在議題、提取要求和討論中鍵入",
+                    "Simply type": "只需在議題、提取要求和討論中輸入",
                     "on Issues, PRs and Discussions to check out a list of available commands!": "，即可檢視可用命令的列表！",
                 "Feature disabled.": "功能已停用。",
                     "Please": "請",
@@ -1083,18 +1083,18 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
             "Clear Command Palette": "清除命令面板",
             "Tip:": "小貼士：",
                 "Go to your accessibility settings to change your keyboard shortcuts": "前往您的無障礙設定，以更改您的鍵盤快捷鍵",
-                "to search discussions": "搜尋討論", // 鍵入 #
-                "to search issues": "搜尋議題", // 鍵入 #
-                "to search pull requests": "搜尋提取要求", // 鍵入 #
-                "to search projects": "搜尋專案", // 鍵入 !
-                "to search people and organizations": "搜尋成員和組織", // 鍵入 @
-                "to search teams": "搜尋團隊", // 鍵入 @
-                "to activate command mode": "啟用命令模式", // 鍵入 >
-                "Type is:issue to filter to issues": "鍵入 is:issue 以篩選議題",
-                "Type is:pr to filter to pull requests": "鍵入 is:pr 以篩選提取要求",
-                "Type is:open to filter to open content": "鍵入 is:open 以篩選開啟的內容",
-                "Type author:@me to search your content": "鍵入 author:@me 以篩選您的內容",
-                "for help and tips": "尋求幫助和提示", // 鍵入 ?
+                "to search discussions": "搜尋討論", // 輸入 #
+                "to search issues": "搜尋議題", // 輸入 #
+                "to search pull requests": "搜尋提取要求", // 輸入 #
+                "to search projects": "搜尋專案", // 輸入 !
+                "to search people and organizations": "搜尋成員和組織", // 輸入 @
+                "to search teams": "搜尋團隊", // 輸入 @
+                "to activate command mode": "啟用命令模式", // 輸入 >
+                "Type is:issue to filter to issues": "輸入 is:issue 以篩選議題",
+                "Type is:pr to filter to pull requests": "輸入 is:pr 以篩選提取要求",
+                "Type is:open to filter to open content": "輸入 is:open 以篩選開啟的內容",
+                "Type author:@me to search your content": "輸入 author:@me 以篩選您的內容",
+                "for help and tips": "尋求幫助和提示", // 輸入 ?
 
             "Pages": "GitHub Pages",
             "Dashboard": "儀表板",
@@ -1135,7 +1135,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
                 "Run command": "執行命令",
                 "Commands": "命令",
                 "Global Commands": "全域命令",
-                "Type > to filter": "鍵入 > 去篩選",
+                "Type > to filter": "輸入 > 去篩選",
                 "– New repository": "- 建立儲存庫",
                 "– Import repository": "- 匯入儲存庫",
                 "– New project": "- 建立專案",
@@ -1684,7 +1684,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
             "Security and quality": "安全性與品質",
             "Releases": "發行版本",
             "Models": "模型",
-            "Open quick search dialog, type / to search": "開啟快速搜尋對話方塊，鍵入 / 搜尋",
+            "Open quick search dialog, type / to search": "開啟快速搜尋對話方塊，輸入 / 搜尋",
             "Quick search": "快速搜尋",
             "Search or jump to…": "搜尋或前往…",
             "Search or jump to": "搜尋或前往",
@@ -8014,7 +8014,7 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
                     "Transferring may be delayed until the new owner approves the transfer.": "轉讓可能會延遲，直至新所有者批准轉讓",
                     "Transfer ownership": "轉讓所有權",
                         // [/Where should we transfer (.*)\?/, "將 $1 轉讓給誰？"],
-                        "Type the name of the GitHub App to confirm": "鍵入要確認的 GitHub 應用名稱",
+                        "Type the name of the GitHub App to confirm": "輸入要確認的 GitHub 應用名稱",
                         "New owner’s GitHub username or organization name": "新所有者的 GitHub 使用者名稱或組織名稱",
                         "Transfer this GitHub App": "轉讓所有權",
                 "Delete this GitHub App": "刪除此 GitHub 應用",
@@ -8031,7 +8031,7 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
                             "This will also uninstall the GitHub App from": "這還將解除安裝 GitHub 應用從",
                             // [/(\d+) accounts?/, "$1 個帳戶"],
 
-                            "Please type in the name of the GitHub App to confirm.": "請鍵入 GitHub 應用的名稱進行確認。",
+                            "Please type in the name of the GitHub App to confirm.": "請輸入 GitHub 應用的名稱進行確認。",
                             "I understand the consequences, delete this GitHub App": "我明白後果，依然刪除該 GitHub 應用",
                 "Make this GitHub App public": "公開 GitHub 應用",
                     "Allow this GitHub App to be installed on other accounts.": "允許在其他帳戶中安裝此 GitHub 應用。",
@@ -10563,7 +10563,7 @@ defineI18nPage(I18N["zh-TW"], "repository/issues", () => ({ // 儲存庫 - 議�
 
                 "Blank issue": "空白議題",
                     "in": "在",
-                "Type your description here…": "在此鍵入介紹…",
+                "Type your description here…": "在此輸入介紹…",
                 "Create more sub-issues": "建立更多子議題",
 
                 // 警告
@@ -14866,7 +14866,7 @@ defineI18nPage(I18N["zh-TW"], "repository/deployments", () => ({ // 儲存庫 - 
                             "Make a selection": "請選擇",
                             "Select items": "請選擇專案",
                             "Filter values": "篩選值",
-                            "Enter search text": "鍵入任意文字",
+                            "Enter search text": "輸入任意文字",
                                 "Me": "我",
                                 "Signed-in user": "已登入使用者",
                         "Add a filter": "新增篩選器",
@@ -14944,7 +14944,7 @@ defineI18nPage(I18N["zh-TW"], "repository/attestations", () => ({ // 儲存庫 -
                 "Predicate type": "謂詞型別",
                 "Exclude": "排除",
                 "Text": "文字",
-                    "Enter search text": "鍵入任意文字",
+                    "Enter search text": "輸入任意文字",
 
 
             "Qualifier": "條件",
@@ -18452,7 +18452,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings", () => ({ // 儲存庫設定
             "Updating any repository settings": "更新儲存庫設定",
             "Closing all open issues and pull requests": "關閉所有開啟的議題和提取要求",
             "Making a note in your README": "在您的 README 中做個說明",
-            "Please type": "請鍵入",
+            "Please type": "請輸入",
             "to confirm.": "進行確定。",
             "I understand the consequences, archive this repository": "我明白後果，依然封存該儲存庫",
             // "This repository has been archived by the owner. It is now read-only.": "此儲存庫已由所有者封存。它現在是唯讀的。",
@@ -22465,7 +22465,7 @@ defineI18nPage(I18N["zh-TW"], "account_verifications", () => ({
 
         "Confirm your email address": "驗證您的電子郵件信箱",
             "We have sent a code to": "已傳送驗證碼至",
-        "Enter code": "鍵入驗證碼",
+        "Enter code": "輸入驗證碼",
         "Didn't get your email?": "未收到郵件？",
             "Resend the code": "重發驗證碼",
             "update your email address": "修改電子郵件信箱",
@@ -25619,7 +25619,7 @@ defineI18nPage(I18N["zh-TW"], "marketplace", () => ({ // GitHub 市場
                 "Chapters": "步驟",
             "Get API key": "獲取 API 金鑰",
 
-            "Enter a message...": "鍵入資訊…",
+            "Enter a message...": "輸入資訊…",
                 "Submit message": "傳送",
 
             // 中間橫條
@@ -25707,7 +25707,7 @@ defineI18nPage(I18N["zh-TW"], "marketplace", () => ({ // GitHub 市場
 
                 "Attach an image": "附加影像",
                     "Remove": "移除",
-                "Type your prompt…": "鍵入提示詞…",
+                "Type your prompt…": "輸入提示詞…",
                     "Send now": "傳送",
 
             // 參數設定
@@ -30350,8 +30350,8 @@ defineI18nPage(I18N["zh-TW"], "repo-actions-merics-public", () => ({ // 儲存�
                     "Make a selection": "請選擇",
                     "Select items": "請選擇專案",
                     "Filter values": "篩選值",
-                    "Enter a number": "鍵入數字",
-                    "Enter search text": "鍵入任意文字",
+                    "Enter a number": "輸入數字",
+                    "Enter search text": "輸入任意文字",
                         "Me": "我",
                         "Signed-in user": "已登入使用者",
                 "Add a filter": "新增",
@@ -30843,7 +30843,7 @@ defineI18nPage(I18N["zh-TW"], "copilot", () => ({
                         // 名稱
                             "Give the file a title": "檔案標題",
                         "Content": "內容",
-                            "Enter content here": "在此鍵入內容",
+                            "Enter content here": "在此輸入內容",
 
                 // 檔案列表
                 "Size": "大小",

@@ -56,6 +56,11 @@ test('Traditional Chinese security navigation uses 安全性與品質', () => {
     }
 });
 
+test('Traditional Chinese search shortcut reads naturally around the slash key', () => {
+    const labels = loadLocale('locals_zh-TW.js', 'zh-TW').public.static;
+    assert.equal([labels.Type, '/', labels['to search']].join(' '), '按 / 即可搜尋');
+});
+
 for (const [fileName, localeName, expected] of [
     ['locals.js', 'zh-CN', '查看所有用户的提交'],
     ['locals(greasyfork).js', 'zh-CN', '查看所有用户的提交'],
