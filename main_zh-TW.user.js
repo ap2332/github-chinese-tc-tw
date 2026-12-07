@@ -4,7 +4,7 @@
 // @description  將 GitHub 部分介面翻譯成台灣繁體中文。
 // @copyright    2021, 沙漠之子 (https://maboloshi.github.io/Blog)
 // @icon         https://github.githubassets.com/pinned-octocat.svg
-// @version      1.10.2
+// @version      1.10.3
 // @author       沙漠之子
 // @license      GPL-3.0
 // @match        https://github.com/*
@@ -12,7 +12,7 @@
 // @match        https://gist.github.com/*
 // @match        https://education.github.com/*
 // @match        https://www.githubstatus.com/*
-// @require      https://raw.githubusercontent.com/ap2332/github-chinese-tc-tw/gh-pages/locals_zh-TW.js?v1.10.2
+// @require      https://raw.githubusercontent.com/ap2332/github-chinese-tc-tw/gh-pages/locals_zh-TW.js?v1.10.3
 // @run-at       document-start
 // @grant        GM_addStyle
 // @grant        GM_xmlhttpRequest

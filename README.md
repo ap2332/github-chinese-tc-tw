@@ -49,6 +49,6 @@ npm test
 [tampermonkey]: https://www.tampermonkey.net/
 [violentmonkey]: https://violentmonkey.github.io/
 [tampermonkey-help]: https://www.tampermonkey.net/faq.php#Q209
-[install]: https://raw.githubusercontent.com/ap2332/github-chinese-tc-tw/gh-pages/main_zh-TW.user.js
+[install]: https://github.com/ap2332/github-chinese-tc-tw/releases/latest/download/main_zh-TW.user.js
 [releases]: https://github.com/ap2332/github-chinese-tc-tw/releases
 [issues]: https://github.com/ap2332/github-chinese-tc-tw/issues/new/choose
