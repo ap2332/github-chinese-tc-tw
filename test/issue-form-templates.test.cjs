@@ -50,10 +50,10 @@ for (const fileName of YAML_FILES) {
                 document: '议题模板“文档问题”',
             }],
             ['document-issue-提交-繁體中文-.yml', {
-                translation: '議題模板「請求翻譯」',
-                bug: '議題模板「Bug 提交」',
-                feature: '議題模板「功能請求」',
-                document: '議題模板「文檔問題」',
+                translation: '議題範本「請求翻譯」',
+                bug: '議題範本「錯誤回報」',
+                feature: '議題範本「功能建議」',
+                document: '議題範本「文件問題」',
             }],
         ]).get(fileName);
         if (expectedOptions) {

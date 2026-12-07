@@ -49,6 +49,13 @@ test('Traditional Chinese navigation uses Taiwan terminology and keeps Fork dist
     assert.equal(locale.repository.static.Branch, '分支');
 });
 
+test('Traditional Chinese security navigation uses 安全性與品質', () => {
+    const locale = loadLocale('locals_zh-TW.js', 'zh-TW');
+    for (const page of ['public', 'repository-public']) {
+        assert.equal(locale[page].static['Security and quality'], '安全性與品質');
+    }
+});
+
 for (const [fileName, localeName, expected] of [
     ['locals.js', 'zh-CN', '查看所有用户的提交'],
     ['locals(greasyfork).js', 'zh-CN', '查看所有用户的提交'],

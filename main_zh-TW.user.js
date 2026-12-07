@@ -4,7 +4,7 @@
 // @description  將 GitHub 部分介面翻譯成台灣繁體中文。
 // @copyright    2021, 沙漠之子 (https://maboloshi.github.io/Blog)
 // @icon         https://github.githubassets.com/pinned-octocat.svg
-// @version      1.10.0
+// @version      1.10.1
 // @author       沙漠之子
 // @license      GPL-3.0
 // @match        https://github.com/*
@@ -12,7 +12,7 @@
 // @match        https://gist.github.com/*
 // @match        https://education.github.com/*
 // @match        https://www.githubstatus.com/*
-// @require      https://raw.githubusercontent.com/ap2332/github-chinese-tc-tw/gh-pages/locals_zh-TW.js?v1.10.0
+// @require      https://raw.githubusercontent.com/ap2332/github-chinese-tc-tw/gh-pages/locals_zh-TW.js?v1.10.1
 // @run-at       document-start
 // @grant        GM_addStyle
 // @grant        GM_xmlhttpRequest
@@ -1443,7 +1443,7 @@
             if (hasData) {
                 // 導出選單
                 State.dynamicMenus.export = GM_registerMenuCommand(
-                    `📥 匯出未收錄詞條 (${stats.totalTerms}條)`,
+                    `📥 匯出未收錄詞條（${stats.totalTerms} 個）`,
                     () => {
                         const exportData = MissedTermsManager.exportData();
                         const blob = new Blob([JSON.stringify(exportData, null, 2)], {
@@ -1470,9 +1470,9 @@
                     }
                 );
 
-                // 查看統計資料選單
+                // 檢視統計資料選單
                 State.dynamicMenus.stats = GM_registerMenuCommand(
-                    "📊 查看統計資料",
+                    "📊 檢視統計資料",
                     () => {
                         const s = MissedTermsManager.getStats();
                         GM_notification({

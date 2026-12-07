@@ -30,12 +30,12 @@ I18N.conf = {
      * 註冊頁面 /signup
      * 登入二步驗證 /login/oauth
      * 登入頁面 /login
-     * 密碼重置 /password_reset
+     * 密碼重設 /password_reset
      * 組織頁面 /orgs
      * 探索頁面 /explore
      * 訂閱頁面 /notifications/subscriptions
      * 通知頁面 /notifications
-     * 關注頁面 /watching
+     * 追蹤頁面 /watching
      * 星號頁面 /stars
      * 議題頁面 /issues
      * 提取要求 /pulls
@@ -125,7 +125,7 @@ I18N.conf = {
             '.notranslate',
             '[translate="no"]',
             // input / textarea 交給通用遍歷的標籤分支處理：只翻 placeholder / aria-label，
-            // 文本域子文本（預設值）在 handleTextNode 攔截，contenteditable 仍整體排除（#727）
+            // 文字區域子文字（預設值）在 handleTextNode 攔截，contenteditable 仍整體排除（#727）
             '[contenteditable=""]',
             '[contenteditable="true"]',
             '[contenteditable="plaintext-only"]',
@@ -351,7 +351,7 @@ I18N["zh-TW"] = {};
 
 /*
  * 頁面詞典按需構建：指令碼求值時只登記 builder，
- * 首次訪問某個頁面型別時才展開它（以及它繼承的公共塊），
+ * 首次存取某個頁面型別時才展開它（以及它繼承的公共塊），
  * 避免每次頁面載入都把兩百多個頁面全部展開成物件。
  */
 function defineI18nPage(locale, name, build) {
@@ -384,13 +384,13 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
     "static": { // 靜態翻譯
         // 錯誤頁面
             "Find code, projects, and people on GitHub:": "在 GitHub 上查詢程式碼、專案和人員：",
-            "Access has been restricted": "訪問被限制",
+            "Access has been restricted": "存取被限制",
                 "You have triggered a rate limit.": "您已觸發速率限制。",
                 "Please wait a few minutes before you try again;": "請稍等幾分鐘再重試；",
                 "in some cases this may take up to an hour.": "在某些情況下，這可能最多需要一個小時。",
             "No server is currently available to service your request.": "當前伺服器無法為您的請求提供服務。",
             "This page is taking too long to load.": "此頁面載入時間過長。",
-            "We had issues producing the response to your request.": "我們在響應您的請求時遇到了問題。",
+            "We had issues producing the response to your request.": "我們在回應您的請求時遇到了問題。",
             "Sorry about that. Please try refreshing and contact us if the problem persists.": "對此我們很抱歉。請嘗試重新整理，如果問題仍然存在，請聯絡我們。",
             "Error": "錯誤",
             "Looks like network is down!": "看起來網路未連線！",
@@ -402,7 +402,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
         // 底部紅條
             "You can’t perform that action at this time.": "此時無法執行該操作。",
 
-        // 速率限制 - 短時間頻繁訪問網頁，至少包括 https://github.com/issues
+        // 速率限制 - 短時間頻繁存取網頁，至少包括 https://github.com/issues
             "Whoa there!": "請停一下！",
             "You have exceeded a secondary rate limit.": "您已經超出次要速率限制。",
             "Please wait a few minutes before you try again;": "請稍等幾分鐘再重試；",
@@ -448,8 +448,8 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
                         "Plan and track work": "計劃和追蹤工作",
                     "Code Review": "程式碼審查",
                         "Manage code changes": "管理程式碼更改",
-                    "Code Quality": "程式碼質量",
-                        "Enforce quality at merge": "在合併時強制檢查質量",
+                    "Code Quality": "程式碼品質",
+                        "Enforce quality at merge": "在合併時強制檢查品質",
                 "APPLICATION SECURITY": "應用安全",
                     "GitHub Advanced Security": "GitHub 高階安全",
                         "Find and fix vulnerabilities": "查詢並修復漏洞",
@@ -477,12 +477,12 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
                     "DevOps": "開發運維",
                     "CI/CD": "持續整合/持續部署",
                     "View all use cases": "檢視全部使用案例",
-                "BY INDUSTRY": "行業",
+                "BY INDUSTRY": "產業",
                     "Healthcare": "醫療健康",
                     "Financial services": "金融服務",
                     "Manufacturing": "製造業",
                     "Government": "政府",
-                    "View all industries": "檢視所有行業",
+                    "View all industries": "檢視所有產業",
                 "View all solutions": "檢視全部解決方案",
 
             "Resources": "資源",
@@ -511,7 +511,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
                     "Security Lab": "安全實驗室",
                     "Maintainer Community": "維護者社群",
                     "Accelerator": "加速器計劃",
-                    "Archive Program": "歸檔計劃",
+                    "Archive Program": "封存計劃",
                 "REPOSITORIES": "儲存庫",
                     "Topics": "主題",
                     "Trending": "熱門",
@@ -534,23 +534,23 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
             "Sign up": "註冊",
 
         // 搜尋欄
-            "Search or jump to...": "搜尋或跳轉到…",
+            "Search or jump to...": "搜尋或前往…",
             "Type": "請鍵入",
-            "to search": "去搜索",
+            "to search": "去搜尋",
             "Command palette": "命令面板",
             "Saved": "已儲存",
                 "saved:": "已儲存：",
             "All of GitHub": "整個 GitHub",
             "Autocomplete": "自動完成",
             "Search all of GitHub": "搜尋整個 GitHub",
-            "Search in this directory": "在資料夾中搜索",
-            "Search in this repository": "在該儲存庫中搜索",
-            "Search in this owner": "在該所有者中搜索",
-            "Search in this organization": "在該組織中搜索",
+            "Search in this directory": "在資料夾中搜尋",
+            "Search in this repository": "在該儲存庫中搜尋",
+            "Search in this owner": "在該所有者中搜尋",
+            "Search in this organization": "在該組織中搜尋",
             "Owners": "所有者",
             "Languages": "語言",
             "Search syntax tips": "搜尋語法提示",
-            "Jump to": "跳轉到",
+            "Jump to": "前往",
 
             "Ask Copilot": "詢問 Copilot",
             "Start a new Copilot thread": "啟動新的 Copilot 對話",
@@ -587,17 +587,17 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
 
         // 頂部提示橫幅
             "Don't get locked out of your account.": "不要被鎖定在您的帳戶之外。",
-            "Download your recovery codes": "下載您的恢復碼",
+            "Download your recovery codes": "下載您的復原碼",
             "add a passkey": "新增通行金鑰",
-            "so you don't lose access when you get a new device.": "這樣您在登入新裝置時就不會失去訪問許可權。",
+            "so you don't lose access when you get a new device.": "這樣您在登入新裝置時就不會失去存取權限。",
             "GitHub users are": "GitHub 使用者",  //下半句正規表示式
             "now required": "現在被要求",  //下半句正規表示式
             "Enable 2FA": "啟用 2FA",
 
-            "You only have a single verified email address. We recommend verifying at least one more email address to ensure you can recover your account if you lose access to your primary email.": "您只有一個經過驗證的電子電子郵件地址。我們建議您至少再驗證一個電子電子郵件地址，以確保在失去主郵箱訪問許可權時可以恢復帳戶。",
+            "You only have a single verified email address. We recommend verifying at least one more email address to ensure you can recover your account if you lose access to your primary email.": "您只有一個經過驗證的電子郵件地址。我們建議您至少再驗證一個電子郵件地址，以確保在失去主電子郵件信箱存取權限時可以恢復帳戶。",
             "Email settings": "電子郵件設定",
             "Your recovery codes have not been saved in the past year. Make sure you still have them stored somewhere safe by viewing and downloading them again.": "如果您在過去一年中沒有儲存恢復密碼。請確保將其儲存在安全的地方，並再次檢視和下載。",
-                "View recovery codes": "檢視恢復碼",
+                "View recovery codes": "檢視復原碼",
             "You can also": "您也可以",
             "view this object as it appeared at the time of the comment": "檢視此物件在留言時的狀態",
 
@@ -647,7 +647,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
                 "New conversation": "新聊天",
                     "Assistive": "小窗",
                     "Spaces": "空間",
-                    "Immersive": "全屏",
+                    "Immersive": "全螢幕",
                 "Download for": "下載外掛",
 
             "Select a branch": "選擇分支",
@@ -706,7 +706,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
                     "Light/dark Protanopia & Deuteranopia for red/green color blindness.": "明/暗 - 紅綠色盲主題適用於紅綠色盲。",
                     "Light/dark Tritanopia for blue/yellow color blindness.": "明/暗 - 藍色盲主題適用於藍黃色盲。",
                 "Command Palette": "命令面板",
-                    "Quickly navigate and jump between your organizations or repositories and search recent issues, pull requests, projects and more with the new command palette. You can also execute time saving commands all without lifting your fingers off the keyboard!": "使用新的命令面板，可以快速導覽並跳轉到您所在的組織或儲存庫，並搜尋最近的議題、提取要求、專案等等。您還可以執行節省時間的命令，而無需將手指從鍵盤上移開！",
+                    "Quickly navigate and jump between your organizations or repositories and search recent issues, pull requests, projects and more with the new command palette. You can also execute time saving commands all without lifting your fingers off the keyboard!": "使用新的命令面板，可以快速導覽並前往您所在的組織或儲存庫，並搜尋最近的議題、提取要求、專案等等。您還可以執行節省時間的命令，而無需將手指從鍵盤上移開！",
                     "To open the command palette:": "開啟命令面板：",
                         "other:": "其他：",
                 "Organization Custom Instructions": "組織自訂指令",
@@ -722,12 +722,12 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
                     "Note: commenting on rich diff views of notebooks is not yet supported": "注意：尚不支援對 Jupyter Notebook 的豐富差異檢視進行留言",
                 "New Pull Requests Overview": "新版提取要求概覽",
                     "Try the new pull request landing page, which replaces Conversation, and is designed to help you gain context faster and understand what actions you need to take next.": "嘗試新版提取要求頁面，取代了對話功能，有助於更快獲取資訊和理解接下來的任務。",
-                "Semantic issue search": "語義議題搜尋",
-                    "Find issues using the new semantic search. Enter natural language queries on a repo’s Issues page to discover relevant, semantically-indexed results. You can also combine filters and keywords for traditional searches.": "使用新的語義搜尋查詢問題。在儲存庫的問題頁面上輸入自然語言查詢，以發現相關的語義索引結果。您還可以結合篩選器和關鍵字進行傳統搜尋。",
+                "Semantic issue search": "語意議題搜尋",
+                    "Find issues using the new semantic search. Enter natural language queries on a repo’s Issues page to discover relevant, semantically-indexed results. You can also combine filters and keywords for traditional searches.": "使用新的語意搜尋查詢問題。在儲存庫的問題頁面上輸入自然語言查詢，以發現相關的語意索引結果。您還可以結合篩選器和關鍵字進行傳統搜尋。",
                 "New Files Changed Experience": "新版檔案更改體驗",
                     "Feature enabling the new Files Changed Page": "啟用新版更改的檔案頁",
                 "New Files Changed Perf Experiment": "新版更改的檔案效能最佳化",
-                    "Performance improvement for reviewing large pull requests in the New Files Changed experience. When enabled, the new experience uses virtualization to reduces the number of DOM elements and event listeners the browser has to manage. This can significantly improve memory utilization and the responsiveness of the page.": "這項效能最佳化針對“新版檔案更改體驗”中審查大型提取要求的場景。啟用後，新體驗將採用虛擬化技術，減少瀏覽器需要管理的 DOM 元素數量和事件監聽器數量，從而顯著改善記憶體佔用並提升頁面響應速度。",
+                    "Performance improvement for reviewing large pull requests in the New Files Changed experience. When enabled, the new experience uses virtualization to reduces the number of DOM elements and event listeners the browser has to manage. This can significantly improve memory utilization and the responsiveness of the page.": "這項效能最佳化針對“新版檔案更改體驗”中審查大型提取要求的場景。啟用後，新體驗將採用虛擬化技術，減少瀏覽器需要管理的 DOM 元素數量和事件監聽器數量，從而顯著改善記憶體佔用並提升頁面回應速度。",
                     "Note: this features only works when the New Files Changed Experience feature preview is enabled.": "注意：此功能僅在啟用“新版檔案更改體驗”功能預覽時才生效。",
                 "Slash Commands": "斜槓命令",
                     "Slash commands make it easier to type more complex Markdown, such as tables, tasklists, and code blocks.": "斜線命令可以讓您更輕鬆地輸入更複雜的 Markdown，如表格、任務列表和程式碼塊。",
@@ -737,8 +737,8 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
                     "Please": "請",
                     "give feedback": "提交意見回饋",
                     "so we can improve it!": "以便我們加以改進！",
-                "Semantic issue search": "語義議題搜尋",
-                    "Find issues using the new semantic search. Enter natural language queries on a repo’s Issues page to discover relevant, semantically-indexed results. You can also combine filters and keywords for traditional searches.": "使用新的語義議題搜尋功能查詢議題。在儲存庫的議題頁面輸入自然語言查詢，即可發現語義索引的相關結果。您還可以結合篩選器和關鍵字進行傳統搜尋。",
+                "Semantic issue search": "語意議題搜尋",
+                    "Find issues using the new semantic search. Enter natural language queries on a repo’s Issues page to discover relevant, semantically-indexed results. You can also combine filters and keywords for traditional searches.": "使用新的語意議題搜尋功能查詢議題。在儲存庫的議題頁面輸入自然語言查詢，即可發現語意索引的相關結果。您還可以結合篩選器和關鍵字進行傳統搜尋。",
                 // 出錯提示
                     "Sorry, something went wrong and we were not able to fetch the feature previews": "對不起，出了點問題，我們無法獲取功能預覽",
                 "Changes saved! Please": "更改已儲存！請",
@@ -841,7 +841,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
             "Link icon": "連結圖示",
             "Repo forked icon": "Fork儲存庫圖示",
             "Repo template icon": "範本儲存庫圖示",
-            "Archive icon": "歸檔圖示",
+            "Archive icon": "封存圖示",
             "Home icon": "主頁圖示",
             "Inbox icon": "收件箱圖示",
             "Gear icon": "設定圖示",
@@ -886,7 +886,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
                 "Use Markdown to format your comment": "使用 Markdown 格式編寫留言",
                 "Add your comment here...": "在此新增您的留言…",
                 "Add your answer here...": "在此新增您的答覆…", // 具體討論頁
-                "Text field is empty": "文本框為空",
+                "Text field is empty": "文字方塊為空",
             "Preview": "預覽",
                 "Nothing to preview": "沒有可預覽的內容。",
                 "This file is empty.": "這是一個空檔案。",
@@ -897,7 +897,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
             "Suggest an answer": "提出答覆", // 具體討論頁
             "Ask a question, start a conversation, or make an announcement": "提出問題、開始討論或釋出公告", // 建立討論
             "Nothing to preview": "沒有什麼可預覽",
-            "This repository has been archived.": "此儲存庫已歸檔。", // 已歸檔儲存庫 某個提交的留言框
+            "This repository has been archived.": "此儲存庫已封存。", // 已封存儲存庫 某個提交的留言框
             "Add review comment": "新增審查意見", // 具體提取要求 檔案審查意見
             "Failed to save comment: Body can't be blank": "儲存留言失敗：正文內容不能為空", // 具體提取要求 檔案審查意見
             "Start a review": "開始審查", // 具體提取要求 檔案審查意見
@@ -975,7 +975,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
 
                 // 小屏 插入連結 對話方塊
                     "Insert Link": "插入連結",
-                    "Link Text": "連結文本",
+                    "Link Text": "連結文字",
                     "Add": "新增",
 
             "Attach files by": "通過",
@@ -1063,10 +1063,10 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
                 "Open command palette in command mode": "在命令模式下開啟命令面板",
                 "Focus search bar": "聚焦搜尋欄", // gist
                 "Open search bar": "開啟搜尋欄",
-                "Go to notifications": "跳轉到通知",
-                "Go to dashboard": "跳轉到儀表板",
-                "Go to your issues": "跳轉到議題",
-                "Go to your pull requests": "跳轉到提取要求",
+                "Go to notifications": "前往通知",
+                "Go to dashboard": "前往儀表板",
+                "Go to your issues": "前往議題",
+                "Go to your pull requests": "前往提取要求",
                 "Bring up this help dialog": "彈出這個幫助對話方塊",
                 "Move selection down": "向下移動選擇",
                 "Move selection up": "向上移動選擇",
@@ -1082,7 +1082,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
         // 命令面板 - ctrl k 或 ctrl alt k 開啟
             "Clear Command Palette": "清除命令面板",
             "Tip:": "小貼士：",
-                "Go to your accessibility settings to change your keyboard shortcuts": "跳轉到您的無障礙設定，以更改您的鍵盤快捷鍵",
+                "Go to your accessibility settings to change your keyboard shortcuts": "前往您的無障礙設定，以更改您的鍵盤快捷鍵",
                 "to search discussions": "搜尋討論", // 鍵入 #
                 "to search issues": "搜尋議題", // 鍵入 #
                 "to search pull requests": "搜尋提取要求", // 鍵入 #
@@ -1123,8 +1123,8 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
                 "Search projects": "搜尋專案",
 
             // @ 模式
-                "Search or jump to a repository": "搜尋或跳轉到儲存庫",
-                "Search or jump to a user, organization, or repository": "搜尋或跳轉到使用者、組織或儲存庫",
+                "Search or jump to a repository": "搜尋或前往儲存庫",
+                "Search or jump to a user, organization, or repository": "搜尋或前往使用者、組織或儲存庫",
 
             // / 檔案模式
                 "Search files": "搜尋檔案",
@@ -1200,8 +1200,8 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
                 "Delete issue…": "刪除議題…",
 
         // 公共詞 高頻詞
-            "Follow": "關注",
-            "Unfollow": "取消關注",
+            "Follow": "追蹤",
+            "Unfollow": "取消追蹤",
             "Star": "星號",
             "Stars": "星號",
             "Unstar": "已加星號",
@@ -1285,13 +1285,13 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
             // 名詞
                 "Public": "公開",
                 "Private": "私有",
-                "Public archive": "公共歸檔",
-                "Private archive": "私有歸檔",
-                "Public template": "公共範本",
-                "Public mirror": "公共映象",
+                "Public archive": "公共封存",
+                "Private archive": "私有封存",
+                "Public template": "公開範本",
+                "Public mirror": "公開鏡像",
                 "Code": "程式碼",
                 "Overview": "概況",
-                "Followers": "關注者",
+                "Followers": "追蹤者",
                 "Collaborators": "協作者",
                 "collaborators": "協作者",
                 "Sponsors": "贊助者",
@@ -1341,7 +1341,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
                 "Upload your public signing GPG key": "上傳您的公共簽名 GPG 金鑰",
                 "to verify your signature.": "以驗證您的簽名。",
 
-        // 郵箱驗證提示
+        // 電子郵件信箱驗證提示
             "Please verify your email address to access all of GitHub's features.": "請驗證您的電子郵件信箱地址以便開啟所有 GitHub 功能。",
             "Configure email settings": "修改電子郵件信箱設定",
             "Your email was verified.": "您的電子郵件信箱地址驗證成功！",
@@ -1349,27 +1349,27 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
         // 標籤提示
             "New feature or request": "新功能或要求",
 
-        // 更換新手機, 要求重新下載恢復碼的全域提醒
-            "Don't get locked out - if you get a new phone this season, be sure to transfer your authenticator app data to the new phone. Enable cloud back up if your authenticator app supports it and consider": "不要被鎖在門外——如果您在這個季節買了一部新手機，請務必將您的身份驗證器應用資料傳輸到新手機。如果您的身份驗證器應用支援雲備份，請啟用它並考慮",
-            "redownloading your recovery codes": "重新下載您的恢復碼",
+        // 更換新手機, 要求重新下載復原碼的全域提醒
+            "Don't get locked out - if you get a new phone this season, be sure to transfer your authenticator app data to the new phone. Enable cloud back up if your authenticator app supports it and consider": "不要被鎖在門外——如果您在這個季節買了一部新手機，請務必將您的身分驗證器應用資料傳輸到新手機。如果您的身分驗證器應用支援雲備份，請啟用它並考慮",
+            "redownloading your recovery codes": "重新下載您的復原碼",
             ", just to be safe.": "，以確保安全。",
 
         // 重新整理會話提示條
-            "You signed in with another tab or window.": "您使用其他標籤頁或視窗登入。",
+            "You signed in with another tab or window.": "您使用其他分頁或視窗登入。",
             "Reload": "重新載入",
             "to refresh your session.": "以重新整理您的會話",
 
         // Cookie 設定
             "Manage cookie preferences": "管理 Cookie 偏好設定",
-            "Most GitHub websites use cookies. Cookies are small text files placed on your device to store data so web servers can use it later. GitHub and our third-party partners use cookies to remember your preferences and settings, help you sign in, show you personalized ads, and analyze how well our websites are working. For more info, see the Cookies and similar technologies section of the": "大多數 GitHub 網站都使用 Cookie。Cookie 是儲存在您的裝置上的小型文本檔案，用於儲存資料，以便 Web 伺服器稍後使用。GitHub 和我們的第三方合作伙伴使用 Cookie 來記住您的偏好和設定、幫助您登入、向您顯示個性化廣告以及分析我們網站的執行情況。有關更多資訊，請參閱隱私宣告中的",
+            "Most GitHub websites use cookies. Cookies are small text files placed on your device to store data so web servers can use it later. GitHub and our third-party partners use cookies to remember your preferences and settings, help you sign in, show you personalized ads, and analyze how well our websites are working. For more info, see the Cookies and similar technologies section of the": "大多數 GitHub 網站都使用 Cookie。Cookie 是儲存在您的裝置上的小型文字檔案，用於儲存資料，以便 Web 伺服器稍後使用。GitHub 和我們的第三方合作伙伴使用 Cookie 來記住您的偏好和設定、幫助您登入、向您顯示個性化廣告以及分析我們網站的執行情況。有關更多資訊，請參閱隱私宣告中的",
             "Privacy Statement": "Cookie 和類似技術部分",
             "Accept": "接受",
             "Reject": "拒絕",
-            "Reset all": "重置全部",
+            "Reset all": "重設全部",
             "Required": "必要的",
             "GitHub uses required cookies to perform essential website functions and to provide the services. For example, cookies are used to log you in, save your language preferences, provide a shopping cart experience, improve performance, route traffic between web servers, detect the size of your screen, determine page load times, improve user experience, and for audience measurement. These cookies are necessary for our websites to work.": "GitHub 使用必需的 Cookie 來執行基本網站功能並提供服務。例如，Cookie 用於登入、儲存您的語言偏好、提供購物車體驗、提高效能、在 Web 伺服器之間路由流量、檢測螢幕大小、確定頁面載入時間、改善使用者體驗以及用於受眾測量。這些 Cookie 是我們網站正常執行所必需的。",
             "Analytics": "分析",
-            "We allow third parties to use analytics cookies to understand how you use our websites so we can make them better. For example, cookies are used to gather information about the pages you visit and how many clicks you need to accomplish a task. We also use some analytics cookies to provide personalized advertising.": "我們允許第三方使用分析性 Cookie 來了解您如何使用我們的網站，以便我們改進網站。例如，Cookie 用於收集有關您訪問的頁面以及完成任務所需的點選次數的資訊。我們還使用一些分析性 Cookie 來提供個性化廣告。",
+            "We allow third parties to use analytics cookies to understand how you use our websites so we can make them better. For example, cookies are used to gather information about the pages you visit and how many clicks you need to accomplish a task. We also use some analytics cookies to provide personalized advertising.": "我們允許第三方使用分析性 Cookie 來了解您如何使用我們的網站，以便我們改進網站。例如，Cookie 用於收集有關您存取的頁面以及完成任務所需的點選次數的資訊。我們還使用一些分析性 Cookie 來提供個性化廣告。",
             "Social Media": "社交媒體",
             "GitHub and third parties use social media cookies to show you ads and content based on your social media profiles and activity on GitHub's websites. This ensures that the ads and content you see on our websites and on social media will better reflect your interests. This also enables third parties to develop and improve their products, which they may use on websites that are not owned or operated by GitHub.": "GitHub 和第三方使用社交媒體 Cookie 根據您的社交媒體個人資料和 GitHub 網站上的活動向您顯示廣告和內容。這可以確保您在我們的網站和社交媒體上看到的廣告和內容將更好地反映您的興趣。還使第三方能夠開發和改進它們的產品，它們可能會在不由 GitHub 擁有或運營的網站上使用這些產品。",
             "Advertising": "廣告",
@@ -1451,7 +1451,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
                     "All conversations": "所有對話",
                     // 刪除
                         "Are you sure? This can’t be undone.": "您確定嗎？此操作無法撤銷。",
-            "Continue in immersive": "全屏對話",
+            "Continue in immersive": "全螢幕對話",
             "Close chat": "關閉",
 
             "public": "公共",
@@ -1461,7 +1461,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
                 "Select a repository to get started. Ask questions about your codebase to get answers fast and learn your way around.": "選擇一個儲存庫即可開始。詢問有關程式碼庫的問題，以快速獲得答案並瞭解相關知識。",
                 "uses AI. Check for mistakes.": "使用 AI。請檢查錯誤。",
             "Search repositories to chat about": "搜尋要討論的儲存庫",
-            "Recent repositories": "最近訪問",
+            "Recent repositories": "最近存取",
             "General purpose chat": "普通對話",
 
             "Loading Conversation": "載入中",
@@ -1522,7 +1522,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
             "Attachments options": "附件選項",
                 "Remove attachments": "移除附件",
             "Send now": "傳送",
-            "Stop response": "停止響應",
+            "Stop response": "停止回應",
             // 意見回饋
             "Rate your experience": "意見回饋",
             "Give feedback on Issues": "意見回饋議題意見",
@@ -1541,12 +1541,12 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
             "View token usage": "檢視 Token 消耗",
                 "Included credits": "包含額度",
                     "Learn more about Included credits": "瞭解更多關於包含額度的資訊",
-                    "AI credits included with your plan, reset monthly. Enable additional usage to continue with pay-as-you-go credits once you run out of your included usage.": "套餐內包含的 AI 額度，每月重置。啟用額外用量後，套餐內用量耗盡時可繼續使用按量付費額度。",
-                    "Included credits. AI credits included with your plan, reset monthly. Enable additional usage to continue with pay-as-you-go credits once you run out of your included usage.": "包含額度。套餐內包含的 AI 額度，每月重置。啟用額外用量後，套餐內用量耗盡時可繼續使用按量付費額度。",
-                "Resets": "重置於",
+                    "AI credits included with your plan, reset monthly. Enable additional usage to continue with pay-as-you-go credits once you run out of your included usage.": "方案內包含的 AI 額度，每月重設。啟用額外用量後，方案內用量耗盡時可繼續使用按量付費額度。",
+                    "Included credits. AI credits included with your plan, reset monthly. Enable additional usage to continue with pay-as-you-go credits once you run out of your included usage.": "包含額度。方案內包含的 AI 額度，每月重設。啟用額外用量後，方案內用量耗盡時可繼續使用按量付費額度。",
+                "Resets": "重設於",
                 "Refresh for latest usage": "重新整理以獲取最新用量",
-            // 響應狀態
-                "Copilot is responding…": "Copilot 響應中…",
+            // 回應狀態
+                "Copilot is responding…": "Copilot 回應中…",
                 "creating plan": "建立計劃中",
                 "getting data": "獲取資料中",
                 "Using the GitHub API to search pull requests": "正在使用 GitHub API 搜尋提取要求",
@@ -1662,7 +1662,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
                 "Link files, pull requests, and issues": "連結檔案、提取要求和議題",
                 "Local": "本地",
                 "Upload a file": "上傳檔案",
-                "Add text content": "新增文本內容",
+                "Add text content": "新增文字內容",
             "Add sources to get started": "新增來源以開始",
             "Provide files, docs, issues, or repositories so Copilot can give more relevant answers.": "提供檔案、文件、議題或儲存庫，以便 Copilot 為您提供更相關的答案。",
             "Start a new conversation in this space by typing in the input box at the top.": "通過在頂部輸入框中輸入，開始在此空間中的新對話。",
@@ -1678,16 +1678,16 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
             "Edit title": "編輯標題",
             "Dismiss banner": "關閉",
 
-        // React 版全域導覽（原 reactGlobalNavLabels 併入公共詞庫，隨普通文本節點翻譯）
+        // React 版全域導覽（原 reactGlobalNavLabels 併入公共詞庫，隨普通文字節點翻譯）
             "Repository navigation": "儲存庫導覽",
             "Wiki": "Wiki",
-            "Security and quality": "安全和質量",
+            "Security and quality": "安全性與品質",
             "Releases": "發行版本",
             "Models": "模型",
             "Open quick search dialog, type / to search": "開啟快速搜尋對話方塊，鍵入 / 搜尋",
             "Quick search": "快速搜尋",
-            "Search or jump to…": "搜尋或跳轉到…",
-            "Search or jump to": "搜尋或跳轉到",
+            "Search or jump to…": "搜尋或前往…",
+            "Search or jump to": "搜尋或前往",
             "Search suggestions": "搜尋建議",
             "Clear search": "清除搜尋",
             "Recent": "最近",
@@ -1703,7 +1703,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
             "Query": "查詢",
             "0 suggestions.": "0 條建議。",
             "To see all available qualifiers, see our documentation.": "要檢視全部可用限定符，請參閱文件。",
-            "Following": "正在關注",
+            "Following": "正在追蹤",
             "Activity": "活動",
             "Branches": "分支",
             "Tags": "標籤",
@@ -1724,7 +1724,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
     },
     "regexp": [ // 正規表示式翻譯
         // React 新版搜尋彈層
-        [/Jump to (.+), repository/, "跳轉到 $1 儲存庫"],
+        [/Jump to (.+), repository/, "前往 $1 儲存庫"],
 
         [/^Settings: ([^\s/]+\/[^\s/]+)$/, "設定：$1"],
         [/^([\d,]+) repositor(?:y|ies) found$/, "找到 $1 個儲存庫"],
@@ -1744,7 +1744,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
         // AI 代理
         [/Branch: (.+)/, "分支：$1"],
         [/Agent: (.+)/, "AI 代理：$1"],
-        [/Resets on /, "重置於 "],
+        [/Resets on /, "重設於 "],
         [/^AI credits$/, "AI 額度"],
 
         /**
@@ -1763,7 +1763,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
          * on March 26
          *
          * 更新於 2021-10-10 13:44:36
-         * on 星期(簡寫), 月 日 年  // 個人訪問權杖 有效期
+         * on 星期(簡寫), 月 日 年  // 個人存取權杖 有效期
          * on Tue, Nov 9 2021
          *
          * 2021-10-19 12:04:19 融合更多規則
@@ -1786,7 +1786,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
          * 新增字首詞, 減少二次組織翻譯
          *  Updated Jul 4            // 儀表板頁面 儲存庫標籤卡
          *  Commits on Jul 4, 2023   // 提交頁面、儲存庫提取要求頁->提交卡
-         *  Joined on Jul 4, 2023    // 追星者，關注者頁面
+         *  Joined on Jul 4, 2023    // 追星者，追蹤者頁面
          *
          * 更新於 2023-11-11 16:48:02
          * 個人資料頁->貢獻卡
@@ -1869,7 +1869,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
             if (all === 'yesterday') {
                 return '昨天';
             }
-            // 無 ago 或 in 的時長只匹配整個文本，避免誤譯 a second monitor 等短語。
+            // 無 ago 或 in 的時長只匹配整個文字，避免誤譯 a second monitor 等短語。
             if (!suffix && prefix !== 'in' && all !== text) {
                 return all;
             }
@@ -1896,7 +1896,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
         }],
 
         // 其他翻譯
-        [/to enable two-factor authentication as an additional security measure. Your activity on GitHub includes you in this requirement. You will need to enable two-factor authentication on your account before ?(.+?), or be restricted from account actions./, "啟用雙因素身份驗證（2FA）作為額外安全措施。您在 GitHub 上的活動讓您接收到此要求。您將需要在 $1 前啟用雙因素身份驗證，否則會被限制帳戶操作。"],
+        [/to enable two-factor authentication as an additional security measure. Your activity on GitHub includes you in this requirement. You will need to enable two-factor authentication on your account before ?(.+?), or be restricted from account actions./, "啟用雙重身分驗證（2FA）作為額外安全措施。您在 GitHub 上的活動讓您接收到此要求。您將需要在 $1 前啟用雙重身分驗證，否則會被限制帳戶操作。"],
     ],
     "time-regexp": [ // 時間正規表示式翻譯專項
         /**
@@ -1915,7 +1915,7 @@ defineI18nPage(I18N["zh-TW"], "public", () => ({ // 公共區域翻譯
          * on March 26
          *
          * 更新於 2021-10-10 13:44:36
-         * on 星期(簡寫), 月 日 年  // 個人訪問權杖 有效期
+         * on 星期(簡寫), 月 日 年  // 個人存取權杖 有效期
          * on Tue, Nov 9 2021
          *
          * 2021-10-19 12:04:19 融合更多規則
@@ -2040,7 +2040,7 @@ defineI18nPage(I18N["zh-TW"], "orgs-public", () => ({ // 組織公共部分
         [/This organization was marked as archived by an administrator on (.+). It is no longer maintained./, (match, p1) => {
             const dateRegExp = I18N["zh-TW"]["public"]["time-regexp"];
             const translatedDate = dateRegExp.reduce((acc, [pattern, replacement]) => acc.replace(pattern, replacement), p1);
-            return `該組織已由管理員於 ${translatedDate} 歸檔。不再維護。`;
+            return `該組織已由管理員於 ${translatedDate} 封存。不再維護。`;
         }],
         [/You are now a member of ([^ ]+)!/, "您現在是 $1 的成員了！"],
     ],
@@ -2272,11 +2272,11 @@ defineI18nPage(I18N["zh-TW"], "page-dashboard", () => ({ // 已登入的首頁 -
         "All activity": "所有活動",
 
         "Welcome to the new feed!": "歡迎來到新的動態提要!",
-        "We’re updating the cards and ranking all the time, so check back regularly. At first, you might need to follow some people or star some repositories to get started": "我們一直在更新卡片和排名，所以請定期檢視。一開始，您可能需要關注一些人或加上星號一些儲存庫才能開始",
+        "We’re updating the cards and ranking all the time, so check back regularly. At first, you might need to follow some people or star some repositories to get started": "我們一直在更新卡片和排名，所以請定期檢視。一開始，您可能需要追蹤一些人或加上星號一些儲存庫才能開始",
         "Send feedback": "傳送意見回饋",
 
         "Updates to your homepage feed": "主頁動態摘要的更新",
-        "We've combined the power of the Following feed with the For you feed so there’s one place to discover content on GitHub. There’s improved filtering so you can customize your feed exactly how you like it, and a shiny new visual design. ✨": "我們將 “關注動態提要” 與 “您的動態提要” 的強大功能結合在一起，讓您在一個地方就能發現 GitHub 上的內容。此外，我們還改進了篩選功能，讓您可以完全按照自己的喜好定製動態提要，並採用全新的視覺設計。 ✨",
+        "We've combined the power of the Following feed with the For you feed so there’s one place to discover content on GitHub. There’s improved filtering so you can customize your feed exactly how you like it, and a shiny new visual design. ✨": "我們將 “追蹤動態提要” 與 “您的動態提要” 的強大功能結合在一起，讓您在一個地方就能發現 GitHub 上的內容。此外，我們還改進了篩選功能，讓您可以完全按照自己的喜好自訂動態提要，並採用全新的視覺設計。 ✨",
         "Learn more": "瞭解更多",
 
         "Explore GitHub": "探索 GitHub",
@@ -2301,14 +2301,14 @@ defineI18nPage(I18N["zh-TW"], "page-dashboard", () => ({ // 已登入的首頁 -
             "Repository activity": "儲存庫活動",
                 "Issues and pull requests from repositories": "來自儲存庫的議題和提取要求",
                 "Issues, pull requests, and contributions from repositories": "來自儲存庫的議題、提取要求和貢獻",
-            "Follows": "關注",
-                "Who people are following": "人們在關注誰",
+            "Follows": "追蹤",
+                "Who people are following": "人們在追蹤誰",
             "Recommendations": "推薦",
                 "Repositories and people you may like": "您可能喜歡的儲存庫和人",
 
             "Include events from starred repositories": "包括來自星號儲存庫中的事件",
-                "By default, the feed shows events from repositories you sponsor or watch, and people you follow.": "預設情況下，動態提要顯示的事件來自您贊助或關注的儲存庫，以及您關注的人。",
-            "Reset to default": "重置",
+                "By default, the feed shows events from repositories you sponsor or watch, and people you follow.": "預設情況下，動態提要顯示的事件來自您贊助或追蹤的儲存庫，以及您追蹤的人。",
+            "Reset to default": "重設",
             "Save": "儲存",
 
         "Show all": "顯示所有",
@@ -2322,7 +2322,7 @@ defineI18nPage(I18N["zh-TW"], "page-dashboard", () => ({ // 已登入的首頁 -
         "created": "建立了",
         "forked from": "Fork 自",
         "generated from": "建立自",
-        "mirrored from": "映象自",
+        "mirrored from": "鏡像來源：",
         "forked": "Fork了",
         "from": "來自",
         "for": "",
@@ -2331,7 +2331,7 @@ defineI18nPage(I18N["zh-TW"], "page-dashboard", () => ({ // 已登入的首頁 -
         "released": "釋出了",
         "published": "釋出了",
         "started sponsoring": "贊助給",
-        "started following": "已關注",
+        "started following": "已追蹤",
         "you": "您",
         "Updated": "更新於",
         "a repository": "1 個儲存庫",
@@ -2363,7 +2363,7 @@ defineI18nPage(I18N["zh-TW"], "page-dashboard", () => ({ // 已登入的首頁 -
         "forked a repository": "Fork儲存庫",
         "starred a repository": "星號儲存庫",
         "sponsored": "贊助了",
-        "followed": "關注了",
+        "followed": "追蹤了",
         "added a repository to": "已將儲存庫新增到",
         "contributed to": "貢獻給",
             // 現在會顯示提取要求狀態
@@ -2385,8 +2385,8 @@ defineI18nPage(I18N["zh-TW"], "page-dashboard", () => ({ // 已登入的首頁 -
         // [/You're seeing this because you collaborated with ([^ ]+)/, "您看到這個是因為您與 $1 有過合作"],
         // [/You're seeing this because you starred ([^ ]+)/, "您看到這個，是因為您加上星號了 $1"],
         "Unstar this repository": "移除星號此儲存庫",
-        // [/You're seeing this because you follow ([^ ]+)/, "您看到這個，是因為您關注了 $1"],
-        "Unfollow this user": "取消關注此使用者",
+        // [/You're seeing this because you follow ([^ ]+)/, "您看到這個，是因為您追蹤了 $1"],
+        "Unfollow this user": "取消追蹤此使用者",
 
         "Contributors": "貢獻者",
         "Report": "舉報",
@@ -2397,12 +2397,12 @@ defineI18nPage(I18N["zh-TW"], "page-dashboard", () => ({ // 已登入的首頁 -
         "See more": "檢視更多",
         "Read more": "閱讀更多",
         "You're seeing this based on GitHub-wide trends.": "您看到的是基於 GitHub-wide 的趨勢。",
-        "Recommended based on people you follow": "根據您關注的人推薦",
+        "Recommended based on people you follow": "根據您追蹤的人推薦",
         "has a new discussion in": "有一條新討論，在",
         "Join discussion": "參與討論",
         "Popular among": "很受歡迎",
         "Popular projects among": "熱門專案",
-        "people you follow": "在您關注的人中",
+        "people you follow": "在您追蹤的人中",
         "Sponsor": "贊助",
         "added": "新增",
 
@@ -2432,7 +2432,7 @@ defineI18nPage(I18N["zh-TW"], "page-dashboard", () => ({ // 已登入的首頁 -
         // [/(\d+) members?/, "$1 個成員"],
 
         "Go to organization dashboard": "前往組織儀表板", // 組織
-        "Switch dashboard context": "切換預設身份", // 組織
+        "Switch dashboard context": "切換預設身分", // 組織
         "Manage organizations": "管理組織", // 組織
         "Create organization": "建立組織", // 組織
 
@@ -2440,14 +2440,14 @@ defineI18nPage(I18N["zh-TW"], "page-dashboard", () => ({ // 已登入的首頁 -
         "You’ve been added to the": "您已經被新增到",
         "organization!": "組織！",
         "Here are some quick tips for a first-time organization member.": "以下是首次加入組織的一些提示。",
-        "Use the switch context button in the upper left corner of this page to switch between your personal context (": "使用頁面左上角的切換身份按鈕，您可以在（",
-        ") and organizations you are a member of.": "）和組織身份之間進行切換。",
-        "After you switch contexts you’ll see an organization-focused dashboard that lists out organization repositories and activities.": "當您切換身份，您會看到一個組織為中心的頁面，其中列出了組織庫和活動。",
+        "Use the switch context button in the upper left corner of this page to switch between your personal context (": "使用頁面左上角的切換身分按鈕，您可以在（",
+        ") and organizations you are a member of.": "）和組織身分之間進行切換。",
+        "After you switch contexts you’ll see an organization-focused dashboard that lists out organization repositories and activities.": "當您切換身分，您會看到一個組織為中心的頁面，其中列出了組織庫和活動。",
 
         // 快捷鍵
         "Dashboards": "儀表板",
-        "Go to your issues": "跳轉到您的議題",
-        "Go to your pull requests": "跳轉到您的提取要求",
+        "Go to your issues": "前往您的議題",
+        "Go to your pull requests": "前往您的提取要求",
 
         // 新版首頁（已登入）2025-10-29
             "Your personal account": "您的個人帳戶",
@@ -2475,7 +2475,7 @@ defineI18nPage(I18N["zh-TW"], "page-dashboard", () => ({ // 已登入的首頁 -
         [/is being deleted./, "正在被刪除。"], // 儲存庫 組織被刪除
         [/Your repository \"([^ ]+)\" was successfully deleted./, "您的儲存庫 “$1” 已成功刪除。"], // 儲存庫刪除
         [/(\d+) releases?/, "$1 個發行版本"],
-        [/(\d+k?) followers?/, "$1 個關注者"],
+        [/(\d+k?) followers?/, "$1 個追蹤者"],
         [/(\d+) users?/, "$1 個使用者"],
         [/(\d+) comments?/, "$1 條留言"],
         [/(\d+) commits? to/, "$1 個提交到"],
@@ -2483,8 +2483,8 @@ defineI18nPage(I18N["zh-TW"], "page-dashboard", () => ({ // 已登入的首頁 -
         [/(\d+) issues? needs? help/, "$1 個議題需要幫助"],
         [/Join discussion/, "加入討論"],
         // [/Updated/, "更新於"],
-        // 創建於
-        [/Created/, "創建於"],
+        // 建立於
+        [/Created/, "建立於"],
         [/You’re an owner of the ([^ ]+) organization!/, "您是 $1 組織的所有者！"], // 組織
         [/Create a repository for ([^ ]+)/, "為 $1 建立儲存庫"], // 組織
         [/Edit ([^ ]+)’s settings/, "編輯 $1 的設定"], // 組織
@@ -2492,15 +2492,15 @@ defineI18nPage(I18N["zh-TW"], "page-dashboard", () => ({ // 已登入的首頁 -
         [/and (\d+) more/, "和另外 $1 個"],
         [/You're seeing this because you collaborated with ([^ ]+)/, "您看到這個是因為您與 $1 有過合作"],
         [/You're seeing this because you starred ([^ ]+)/, "您看到這個，是因為您加上星號了 $1"],
-        [/You're seeing this because you follow ([^ ]+)/, "您看到這個，是因為您關注了 $1"],
+        [/You're seeing this because you follow ([^ ]+)/, "您看到這個，是因為您追蹤了 $1"],
         [/You and/, "您和另外"],
         [/You reacted with (thumbs up|thumbs down|laugh|hooray|confused|heart|rocket|eyes)/,function (all, reacted) {
-            var reactedKey = {'thumbs up': "點贊", 'thumbs down': "點踩", laugh: "大笑", hooray: "歡呼", confused: "表示困惑", heart: "比心", rocket: "傳送火箭", eyes: "表示關注"};
+            var reactedKey = {'thumbs up': "點贊", 'thumbs down': "點踩", laugh: "大笑", hooray: "歡呼", confused: "表示困惑", heart: "比心", rocket: "傳送火箭", eyes: "表示追蹤"};
 
             return '您' + reactedKey[reacted];
         }],
         [/(\d+) (?:people|person) reacted with (thumbs up|thumbs down|laugh|hooray|confused|heart|rocket|eyes)/, function (all, number, reacted) {
-            var reactedKey = {'thumbs up': "點贊", 'thumbs down': "點踩", laugh: "大笑", hooray: "歡呼", confused: "表示困惑", heart: "比心", rocket: "傳送火箭", eyes: "表示關注"};
+            var reactedKey = {'thumbs up': "點贊", 'thumbs down': "點踩", laugh: "大笑", hooray: "歡呼", confused: "表示困惑", heart: "比心", rocket: "傳送火箭", eyes: "表示追蹤"};
 
             return number + ' 人' + reactedKey[reacted];
         }],
@@ -2540,12 +2540,12 @@ defineI18nPage(I18N["zh-TW"], "page-profile-public", () => ({ // 個人首頁（
             "she/her": "她",
             "he/him": "他",
             "You have blocked this user": "您已拉黑此使用者",
-            "Follow": "關注",
+            "Follow": "追蹤",
             "Sponsor": "贊助",
-            "follower": "關注者",
-            "followers": "關注者",
-            "following": "關注",
-            "Followed by": "共同關注者：",
+            "follower": "追蹤者",
+            "followers": "追蹤者",
+            "following": "追蹤",
+            "Followed by": "共同追蹤者：",
             "Joined": "加入於",
             "Achievements": "成就",
             "Highlights": "高光時刻",
@@ -2592,7 +2592,7 @@ defineI18nPage(I18N["zh-TW"], "page-profile-public", () => ({ // 個人首頁（
                         "History": "歷史",
                         "100% unlocked": "100% 解鎖",
                         "· Unlocked": "· 解鎖於",
-                        "these repositories, and more, were archived": "這些儲存庫以及更多儲存庫已歸檔",
+                        "these repositories, and more, were archived": "這些儲存庫以及更多儲存庫已封存",
                 // YOLO
                     "You want it? You merge it.": "您想要它？您合併它。",
                     "inaccessible": "已刪庫",
@@ -2656,7 +2656,7 @@ defineI18nPage(I18N["zh-TW"], "page-profile-public", () => ({ // 個人首頁（
                 "blocking users": "拉黑使用者",
 
                 "Add an optional note:": "新增可選備註：",
-                    "Please don't include any personal information such as legal names or email addresses. Maximum 100 characters, markdown supported. This note will be visible to only you.": "請勿包含任何個人資訊，如法定姓名或電子電子郵件地址。最多 100 個字元，支援標記符。此備註只有您本人可見。",
+                    "Please don't include any personal information such as legal names or email addresses. Maximum 100 characters, markdown supported. This note will be visible to only you.": "請勿包含任何個人資訊，如法定姓名或電子郵件地址。最多 100 個字元，支援標記符。此備註只有您本人可見。",
 
                 "Unblock user": "取消拉黑",
                 "Allow this user to interact with your repositories and send you notifications. Learn more about": "允許該使用者與您的儲存庫互動並向您傳送通知。瞭解更多關於",
@@ -2669,19 +2669,19 @@ defineI18nPage(I18N["zh-TW"], "page-profile-public", () => ({ // 個人首頁（
             "Forked from": "Fork 自",
             "Updated": "更新於",
 
-            // 許可證
-                "GNU General Public License v3.0": "GNU 通用公共許可證 v3.0",
-                "GPL-3.0 License": "GPL-3.0 許可證",
-                "AGPL-3.0 License": "AGPL-3.0 許可證",
-                "LGPL-3.0 License": "LGPL-3.0 許可證",
-                "MIT License": "MIT 許可證",
-                "Apache License 2.0": "Apache-2.0 許可證",
-                "OFL-1.1 License": "OFL-1.1 許可證",
-                "0BSD License": "0BSD 許可證",
-                "BSD-3-Clause License": "BSD-3-Clause 許可證",
-                "BSD 3-Clause \"New\" or \"Revised\" License": "BSD-3-Clause 許可證",
-                "CC0-1.0 License": "CC0-1.0 許可證",
-                "WTFPL License": "WTFPL 許可證",
+            // 授權
+                "GNU General Public License v3.0": "GNU 通用公共授權條款 v3.0",
+                "GPL-3.0 License": "GPL-3.0 授權",
+                "AGPL-3.0 License": "AGPL-3.0 授權",
+                "LGPL-3.0 License": "LGPL-3.0 授權",
+                "MIT License": "MIT 授權",
+                "Apache License 2.0": "Apache-2.0 授權",
+                "OFL-1.1 License": "OFL-1.1 授權",
+                "0BSD License": "0BSD 授權",
+                "BSD-3-Clause License": "BSD-3-Clause 授權",
+                "BSD 3-Clause \"New\" or \"Revised\" License": "BSD-3-Clause 授權",
+                "CC0-1.0 License": "CC0-1.0 授權",
+                "WTFPL License": "WTFPL 授權",
                 "Other": "其他",
                 "Unknown": "未知",
 
@@ -2692,7 +2692,7 @@ defineI18nPage(I18N["zh-TW"], "page-profile-public", () => ({ // 個人首頁（
         [/(\d+) discussions? answered/, "$1 個討論已回答"], // 高光時刻
         [/Block or report ([^ ]+)/, "拉黑或舉報 $1"],
         [/contributed code to several repositories in the/, "為多個儲存庫貢獻了程式碼，在"],
-        [/(\d+) GitHub Archive Program/, "$1 GitHub 歸檔計劃"], // 成就浮動款
+        [/(\d+) GitHub Archive Program/, "$1 GitHub 封存計劃"], // 成就浮動款
         [/opened pull requests that have been merged./, "開啟的提取要求已被合併。"], // Pull Shark
         [/created a repository that has many stars./, "建立了一個擁有很多星號的儲存庫。"], // Starstruck
         [/coauthored commits on merged pull requests./, "與他人共同提交了合併的提取要求。"], // Pair Extraordinaire
@@ -2712,13 +2712,13 @@ defineI18nPage(I18N["zh-TW"], "page-profile-public", () => ({ // 個人首頁（
     ],
     "title": {
         "static": {
-            "Your Followers": "我的關注者",
-            "Who You’re Following": "我關注的人",
+            "Your Followers": "我的追蹤者",
+            "Who You’re Following": "我追蹤的人",
         },
         "regexp": [
             [/Your Achievements/, "您的成就"],
-            [/Followers/, "關注者"],
-            [/Following/, "關注"],
+            [/Followers/, "追蹤者"],
+            [/Following/, "追蹤"],
         ],
     },
 }));
@@ -2734,8 +2734,8 @@ defineI18nPage(I18N["zh-TW"], "page-profile", () => ({ // 個人首頁
             "Customize your pins": "自訂置頂",
             // 設定置頂專案對話方塊
             "Edit pinned items": "設定置頂專案",
-            "Select up to six public repositories or gists you'd like to show to anyone.": "最多選擇 6 個您想向任何人展示的公共儲存庫或程式碼片段。",
-            "Select up to six public repositories you'd like to show.": "最多選擇 6 個要顯示的公共儲存庫。", // 組織頁
+            "Select up to six public repositories or gists you'd like to show to anyone.": "最多選擇 6 個您想向任何人展示的公開儲存庫或程式碼片段。",
+            "Select up to six public repositories you'd like to show.": "最多選擇 6 個要顯示的公開儲存庫。", // 組織頁
             "Filter repositories and gists": "篩選儲存庫和程式碼片段",
             "Repositories": "儲存庫",
             "Gists": "程式碼片段",
@@ -2764,7 +2764,7 @@ defineI18nPage(I18N["zh-TW"], "page-profile", () => ({ // 個人首頁
             "Pinned": "已置頂",
             "Top repositories": "置頂的儲存庫",
             "Popular repositories": "熱門儲存庫",
-            "You don't have any public repositories yet.": "您還沒有公共儲存庫。",
+            "You don't have any public repositories yet.": "您還沒有公開儲存庫。",
 
             "Learn how we count contributions": "瞭解我們如何計算貢獻",
             "Contribution settings": "貢獻設定",
@@ -2804,7 +2804,7 @@ defineI18nPage(I18N["zh-TW"], "page-profile", () => ({ // 個人首頁
 
             "Created their first repository": "建立了他們的第一個儲存庫",
             "Created an issue in": "建立一個議題在",
-            "a private repository": "私有儲存庫",
+            "a private repository": "私人儲存庫",
             "Created a pull request in": "建立一個提取要求在",
                 "lines changed": "行更改",
             "First repository": "第一個儲存庫",
@@ -2812,7 +2812,7 @@ defineI18nPage(I18N["zh-TW"], "page-profile", () => ({ // 個人首頁
             "First issue": "第一次議題",
             "Opened their first issue on GitHub in": "開啟了他們第一個議題",
             "Opened their first pull request on GitHub in": "開啟了他們第一個提取要求",
-            "Opened their first pull request on GitHub in a private repository": "在私有儲存庫中開啟了他們第一個提取要求",
+            "Opened their first pull request on GitHub in a private repository": "在私人儲存庫中開啟了他們第一個提取要求",
             "Joined GitHub": "剛加入 GitHub",
             "Joined the": "加入",
             "organization": "組織",
@@ -2825,14 +2825,14 @@ defineI18nPage(I18N["zh-TW"], "page-profile", () => ({ // 個人首頁
     "regexp": [ // 正規表示式翻譯
         [/(\d+) discussions? answered/, "$1 個討論已回答"], // 高光時刻
         [/Block or report ([^ ]+)/, "拉黑或舉報 $1"],
-        [/(\d+) GitHub Archive Program/, "$1 GitHub 歸檔計劃"], // 成就浮動款
+        [/(\d+) GitHub Archive Program/, "$1 GitHub 封存計劃"], // 成就浮動款
         [/(\d+) remaining/, "$1 剩餘"], // 置頂專案 剩餘
-        [/([^ ]+) doesn('|’)t have any public repositories yet./, "$1 尚無任何公共儲存庫。"],
+        [/([^ ]+) doesn('|’)t have any public repositories yet./, "$1 尚無任何公開儲存庫。"],
         [/([\d,]+) contributions? in the last year in ([^ ]+)/, "在過去的一年中向 $2 貢獻 $1 次"],
         [/([\d,]+) contributions? in the last year/, "在過去的一年中貢獻 $1 次"],
         [/([\d,]+) contributions? in (\d+) in ([^ ]+)/, "在 $2 年中向 $3, 貢獻 $1 次"],
         [/([\d,]+) contributions? in (\d+)/, "在 $2 年中貢獻 $1 次"],
-        [/(\d+) contributions? in private repositor(y|ies)/, "私有儲存庫 $1 個貢獻"],
+        [/(\d+) contributions? in private repositor(y|ies)/, "私人儲存庫 $1 個貢獻"],
         [/Only people who can see (.+) can see this contribution/, "只有能看到 $1 的人才能看到此貢獻"],
         [/(\d+|No) contribution(?:s)? on (.+)(?:st|nd|rd|th)./, (match, number, p1) => {
             const dateRegExp = I18N["zh-TW"]["public"]["time-regexp"];
@@ -2934,9 +2934,9 @@ defineI18nPage(I18N["zh-TW"], "page-profile/repositories", () => ({ // 個人首
                 "Private": "私有",
                 "Sources": "原始碼",
                 "Forks": "Fork",
-                "Archived": "歸檔",
+                "Archived": "封存",
                 "Can be sponsored": "可贊助",
-                "Mirrors": "映象",
+                "Mirrors": "鏡像",
                 "Templates": "範本",
             "Language": "語言",
                 // 下拉選單
@@ -2957,14 +2957,14 @@ defineI18nPage(I18N["zh-TW"], "page-profile/repositories", () => ({ // 個人首
             "result for": "個結果在",
             "results for": "個結果在",
                 "Contributed by me": "我貢獻的", // 在 orgs/<org name>/repositories 頁
-                "Admin access": "管理員許可權", // 在 orgs/<org name>/repositories 頁
+                "Admin access": "管理員權限", // 在 orgs/<org name>/repositories 頁
                 "public": "公共",
                 "private": "私有",
                 "source": "原始碼",
                 "forked": "Fork",
-                "archived": "歸檔",
+                "archived": "封存",
                 "sponsorable": "可贊助",
-                "mirror": "映象",
+                "mirror": "鏡像",
                 "template": "範本",
             "repositories matching": "儲存庫中匹配了",
             "result for repositories matching": "個結果在儲存庫中匹配了",
@@ -2986,7 +2986,7 @@ defineI18nPage(I18N["zh-TW"], "page-profile/repositories", () => ({ // 個人首
             // [/([^ ]+) doesn’t have any repositories that match./, "$1 沒有任何匹配的儲存庫"],
             "This organization doesn’t have any repositories that match.": "該組織沒有任何匹配的儲存庫。", // 組織儲存庫
 
-            "This organization has no public repositories.": "該組織沒有公共儲存庫。", //組織儲存庫
+            "This organization has no public repositories.": "該組織沒有公開儲存庫。", //組織儲存庫
             "No repositories matched your search.": "沒有與您的搜尋匹配的儲存庫。", // 無匹配儲存庫
 
 
@@ -3010,11 +3010,11 @@ defineI18nPage(I18N["zh-TW"], "page-profile/repositories", () => ({ // 個人首
                         "Total good-first issues": "好的首發議題總數",
                         "Has": "包含檔案",
                         "Total help-wanted issues": "求助議題總數",
-                        "License": "許可證",
-                        "Mirror": "映象",
+                        "License": "授權",
+                        "Mirror": "鏡像",
                         "Size (Kb)": "大小 (Kb)",
                         "Sponsorable": "可接受贊助",
-                        "Text": "文本",
+                        "Text": "文字",
                         "Total topics": "主題總數",
                         "Total stars": "星號總數",
                         "Template": "範本",
@@ -3037,7 +3037,7 @@ defineI18nPage(I18N["zh-TW"], "page-profile/repositories", () => ({ // 個人首
                         "equal to": "等於",
                     "Value": "值",
                         "Enter a number": "輸入數字",
-                        "Enter search text": "輸入搜尋文本",
+                        "Enter search text": "輸入搜尋文字",
                         "Make a selection": "進行選擇",
                             "Select items": "選擇專案",
                             "Select an item": "選擇專案",
@@ -3052,7 +3052,7 @@ defineI18nPage(I18N["zh-TW"], "page-profile/repositories", () => ({ // 個人首
                                         "Recently pushed (descending)": "最近推送（降序）",
                                         "Name (descending)": "名稱（降序）",
                                         "Language (descending)": "語言（降序）",
-                                        "License (descending)": "許可證（降序）",
+                                        "License (descending)": "授權（降序）",
                                         "Topics (ascending)": "主題（升序）",
                                         "Size (ascending)": "大小（降序）",
                                         "Total stars (ascending)": "星號總數（降序）",
@@ -3082,14 +3082,14 @@ defineI18nPage(I18N["zh-TW"], "page-profile/repositories", () => ({ // 個人首
         [/(\d+(k|M|B)?) repositor(y|ies)/, "$1 個儲存庫"],
         [/(\d+) members?/, "$1 成員"], // 組織 浮動資訊卡
         [/([^ ]+) doesn’t have any repositories that match./, "$1 沒有任何匹配的儲存庫"], // 儲存庫標籤卡
-        [/([^ ]+) doesn’t have any public repositories yet./, "$1 沒有任何公共儲存庫。"],
+        [/([^ ]+) doesn’t have any public repositories yet./, "$1 沒有任何公開儲存庫。"],
         [/Your repository \"([^ ]+)\" was successfully deleted./, "您的儲存庫 “$1” 已成功刪除。"],
         [/(\d+) issues? needs? help/, "$1 個議題需要幫助"],
         [/and (\d+) more/, "等 $1 人"],
         ...I18N["zh-TW"]["orgs-public"]["regexp"],
     ],
     "selector": [ // 元素篩選器規則
-        ["#type-options > summary > span:nth-child(1)", "型別"], // 個人主頁 --> 儲存庫標籤頁-->型別篩選器 Type
+        ["#type-options > summary > span:nth-child(1)", "型別"], // 個人主頁 --> 儲存庫分頁-->型別篩選器 Type
     ],
     "title": {
         "static": {
@@ -3107,18 +3107,18 @@ defineI18nPage(I18N["zh-TW"], "page-profile/projects", () => ({ // 個人首頁-
 
         // 專案標籤卡 ?tab=projects >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
             "There aren't any projects yet": "尚無任何專案",
-            "Provide quick access to relevant projects.": "提供快速訪問相關專案的途徑。",
+            "Provide quick access to relevant projects.": "提供快速存取相關專案的途徑。",
             "Add projects to view them here.": "將專案新增到此處檢視。",
 
-            "Welcome to projects": "歡迎訪問專案",
-            "Welcome to Projects": "歡迎訪問專案",
-            "Built like a spreadsheet, project tables give you a live canvas to filter, sort, and group issues and pull requests. Tailor them to your needs with custom fields and saved views.": "專案表格像電子表格一樣構建，為您提供即時畫布，可用於篩選、排序和分組議題與提取要求。您可以通過自訂欄位和儲存的檢視，按需定製專案。",
-            "Built to be flexible and adaptable, Projects gives you a live canvas to filter, sort, and group issues and pull requests in a table, board, or roadmap. Tailor them to your needs with custom fields, saved views, workflows, and insights.": "專案專為靈活適配而構建，為您提供即時畫布，可在表格、看板或路線圖中篩選、排序和分組議題與提取要求。您可以通過自訂欄位、儲存的檢視、工作流程和洞察，按需定製專案。",
+            "Welcome to projects": "歡迎存取專案",
+            "Welcome to Projects": "歡迎存取專案",
+            "Built like a spreadsheet, project tables give you a live canvas to filter, sort, and group issues and pull requests. Tailor them to your needs with custom fields and saved views.": "專案表格像電子表格一樣構建，為您提供即時畫布，可用於篩選、排序和分組議題與提取要求。您可以通過自訂欄位和儲存的檢視，按需自訂專案。",
+            "Built to be flexible and adaptable, Projects gives you a live canvas to filter, sort, and group issues and pull requests in a table, board, or roadmap. Tailor them to your needs with custom fields, saved views, workflows, and insights.": "專案專為靈活適配而構建，為您提供即時畫布，可在表格、看板或路線圖中篩選、排序和分組議題與提取要求。您可以通過自訂欄位、儲存的檢視、工作流程和洞察，按需自訂專案。",
 
             "Learn more about projects": "瞭解更多關於專案的資訊", // ?tab=projects
 
             "Create your first GitHub project": "建立您的第一個 GitHub 專案",
-            "Projects are a customizable, flexible tool for planning and tracking your work.": "專案是一個可定製的、靈活的工具，用於規劃和跟蹤您的工作。",
+            "Projects are a customizable, flexible tool for planning and tracking your work.": "專案是一個可自訂的、靈活的工具，用於規劃和跟蹤您的工作。",
 
             "Sort": "排序",
                 // 排序下拉選單
@@ -3152,7 +3152,7 @@ defineI18nPage(I18N["zh-TW"], "page-profile/projects", () => ({ // 個人首頁-
 
         // https://github.com/users/<user-name>/projects/<id>
             "New view": "建立檢視",
-            "Layout": "佈局",
+            "Layout": "版面配置",
             "Board": "面板",
             "Roadmap": "時間線",
             "Duplicate view": "複製檢視",
@@ -3199,7 +3199,7 @@ defineI18nPage(I18N["zh-TW"], "page-profile/projects", () => ({ // 個人首頁-
             "New field": "建立欄位",
             "Column by": "欄目",
             "Workflows": "工作流程",
-            "Archived items": "已歸檔專案",
+            "Archived items": "已封存專案",
             "Make a copy": "複製",
             "GitHub Projects": "GitHub 專案",
             "What’s new": "新功能",
@@ -3212,16 +3212,16 @@ defineI18nPage(I18N["zh-TW"], "page-profile/projects", () => ({ // 個人首頁-
             "This project is currently private.": "此專案當前為私有.",
             "Closing a project will disable its workflows & remove it from the list of open projects.": "關閉專案將停用其工作流程，並將其從開啟專案列表中刪除.",
             "Close this project": "關閉此專案",
-            "Manage access": "管理訪問許可權",
-            "Who has access": "誰有訪問許可權",
+            "Manage access": "管理存取權限",
+            "Who has access": "誰有存取權限",
             "Private project": "私有專案",
-            "Only those with access to this project can view it.": "只有有權訪問此專案的人才能檢視它.",
+            "Only those with access to this project can view it.": "只有有權存取此專案的人才能檢視它.",
             "Invite collaborators": "邀請協作者",
-            "Manage access": "管理訪問許可權",
+            "Manage access": "管理存取權限",
             "Custom fields": "自訂欄位",
             "Field name": "欄位名稱",
             "Field type": "欄位型別",
-            "Text": "文本",
+            "Text": "文字",
             "Number": "數字",
             "Date": "日期",
             "Single select": "單選",
@@ -3316,7 +3316,7 @@ defineI18nPage(I18N["zh-TW"], "page-profile/packages", () => ({ // 個人首頁 
             "A standard format for distributing Ruby programs and libraries used for the Ruby programming language.": "分發用於 Ruby 程式語言的 Ruby 程式和庫的標準格式。",
             "A package manager for JavaScript, included with Node.js. npm makes it easy for developers to share and reuse code.": "npm 是一個 JavaScript 的包管理器，包含在 Node.js 中。它使開發人員能夠輕鬆地分享和重用程式碼。",
             "Containers": "容器",
-            "A single place for your team to manage Docker images and decide who can see and access your images.": "為您的團隊提供一個管理 Docker 映象的單一場所，並決定誰可以看到和訪問您的映象。",
+            "A single place for your team to manage Docker images and decide who can see and access your images.": "為您的團隊提供一個管理 Docker 映像的單一場所，並決定誰可以看到和存取您的映像。",
 
             "Type:": "型別:",
                 // 下拉選單
@@ -3398,7 +3398,7 @@ defineI18nPage(I18N["zh-TW"], "page-profile/stars", () => ({ // 個人首頁 - �
             "Type: Private": "型別：私有",
             "Type: Sources": "型別：原始碼",
             "Type: Forks"  : "型別：Fork",
-            "Type: Mirrors": "型別：映象",
+            "Type: Mirrors": "類型：鏡像",
             "Type: Templates": "型別：範本",
                 "All"    : "全部",
                 "Public" : "公開",
@@ -3406,7 +3406,7 @@ defineI18nPage(I18N["zh-TW"], "page-profile/stars", () => ({ // 個人首頁 - �
                 "Sources": "原始碼",
                 "Forks"  : "Fork",
                 "Can be sponsored": "可贊助",
-                "Mirrors": "映象",
+                "Mirrors": "鏡像",
                 "Templates": "範本",
             "Language": "語言",
                 // 下拉選單
@@ -3430,8 +3430,8 @@ defineI18nPage(I18N["zh-TW"], "page-profile/stars", () => ({ // 個人首頁 - �
                 "source": "原始碼",
                 "forked": "Fork",
                 "sponsorable": "可贊助",
-                "archived": "歸檔",
-                "mirror": "映象",
+                "archived": "封存",
+                "mirror": "鏡像",
                 "template": "範本",
             "star matching": "個星號匹配", //?tab=stars
             "stars matching": "個星號匹配", //?tab=stars
@@ -3495,14 +3495,14 @@ defineI18nPage(I18N["zh-TW"], "page-profile/stars", () => ({ // 個人首頁 - �
     },
 }));
 
-defineI18nPage(I18N["zh-TW"], "confirm-access", () => ({ // “授權訪問” 對話方塊
+defineI18nPage(I18N["zh-TW"], "confirm-access", () => ({ // “授權存取” 對話方塊
     "static": { // 靜態翻譯
-        // 授權訪問 sudo 模式身份驗證
-            "Confirm access": "授權訪問",
-            "Signed in as": "登入身份為",
+        // 授權存取 sudo 模式身分驗證
+            "Confirm access": "授權存取",
+            "Signed in as": "登入身分為",
             "Authentication code": "驗證碼",
-                "More information about sudo mode authentication": "更多關於 sudo 模式身份驗證的資訊",
-            "Open your two-factor authenticator (TOTP) app or browser extension to view your authentication code.": "開啟您的雙因素身份驗證器 (TOTP) 應用或瀏覽器擴充套件以檢視您的身份驗證碼。",
+                "More information about sudo mode authentication": "更多關於 sudo 模式身分驗證的資訊",
+            "Open your two-factor authenticator (TOTP) app or browser extension to view your authentication code.": "開啟您的雙重身分驗證器 (TOTP) 應用或瀏覽器擴充套件以檢視您的身分驗證碼。",
             "Verify": "驗證",
             "Verify": "驗證",
             "Verifying…": "驗證中…",
@@ -3511,14 +3511,14 @@ defineI18nPage(I18N["zh-TW"], "confirm-access", () => ({ // “授權訪問” �
             "Having problems?": "有問題嗎？",
             "Use GitHub Mobile": "使用 GitHub Mobile",
             "Use your passkey": "使用您的通行金鑰",
-            "Use your authenticator app": "使用您的身份驗證器應用",
+            "Use your authenticator app": "使用您的身分驗證器應用",
             "Send a code via email": "通過電子郵件傳送驗證碼",
             "Use your password": "使用您的密碼",
 
             "GitHub Mobile": "GitHub Mobile",
             "Creating a verification request for your GitHub Mobile app.": "為您的 GitHub Mobile 應用建立驗證請求。",
             "We sent you a verification request on your GitHub Mobile app. Enter the digits shown below to enter sudo mode.": "我們向您的 GitHub Mobile 應用傳送了一個驗證請求。輸入下面顯示的數字以進入 sudo 模式。",
-            "We could not verify your identity": "我們無法核實您的身份",
+            "We could not verify your identity": "我們無法核實您的身分",
             "Retry": "請重試",
 
             "Password": "密碼",
@@ -3526,7 +3526,7 @@ defineI18nPage(I18N["zh-TW"], "confirm-access", () => ({ // “授權訪問” �
             "Confirm": "確認",
 
             "Passkey": "通行金鑰",
-            "When you are ready, authenticate using the button below.": "就緒後，請使用下面的按鈕進行身份驗證。",
+            "When you are ready, authenticate using the button below.": "就緒後，請使用下面的按鈕進行身分驗證。",
             "This browser or device does not fully support passkeys.": "此瀏覽器或裝置不完全支援通行金鑰。",
             "Use passkey": "使用通行金鑰",
 
@@ -3607,14 +3607,14 @@ defineI18nPage(I18N["zh-TW"], "payment-module", () => ({ // 通用帳單及支�
                 // 來自 https://github.com/marketplace/<app-name>/order/<order-id>?account=<account-name>
                     "Please confirm your billing details to continue. You only need to do this once.": "請確認您的帳單詳情以繼續。您只需確認一次。",
 
-        "payment method": "支付方式",
-        "Payment method": "支付方式",
-        "Payment Method": "支付方式",
-            "You have not added a payment method.": "您尚未新增支付方式。",
-            "Prepaid debit and credit cards are not accepted as a valid form of payment.": "不接受預付簽帳金融卡和預付信用卡作為有效支付方式。",
+        "payment method": "付款方式",
+        "Payment method": "付款方式",
+        "Payment Method": "付款方式",
+            "You have not added a payment method.": "您尚未新增付款方式。",
+            "Prepaid debit and credit cards are not accepted as a valid form of payment.": "不接受預付簽帳金融卡和預付信用卡作為有效付款方式。",
 
         "Payment information": "支付資訊",
-            "Pay with": "支付方式：",
+            "Pay with": "付款方式：",
                 "Loading payment information…": "正在載入支付資訊…",
 
                 "Credit or debit card": "信用卡或簽帳金融卡",
@@ -3641,7 +3641,7 @@ defineI18nPage(I18N["zh-TW"], "payment-module", () => ({ // 通用帳單及支�
                     "Your credit card has been successfully updated.": "您的信用卡已成功更新。",
 
                 "504 Gateway Time-out": "504 閘道器超時",
-                "We may place a temporary hold on your payment method to verify its validity. This is not a charge, and it will be released automatically after verification.": "我們可能會暫時凍結您的支付方式以驗證其有效性。這不是收費，驗證後將會自動解除。",
+                "We may place a temporary hold on your payment method to verify its validity. This is not a charge, and it will be released automatically after verification.": "我們可能會暫時凍結您的付款方式以驗證其有效性。這不是收費，驗證後將會自動解除。",
     },
 }));
 
@@ -3661,7 +3661,7 @@ defineI18nPage(I18N["zh-TW"], "settings-menu", () => ({ // 設定 - 公共部分
         "Accessibility": "無障礙",
         "Notifications": "通知",
 
-        "Access": "訪問",
+        "Access": "存取",
             "Billing and licensing": "帳單和許可",
                 "Usage": "使用情況",
                 "AI usage": "AI 用量",
@@ -3673,7 +3673,7 @@ defineI18nPage(I18N["zh-TW"], "settings-menu", () => ({ // 設定 - 公共部分
                 "Additional billing details": "其他帳單",
                 "Education benefits": "教育福利",
             "Emails": "電子郵件信箱",
-            "Password and authentication": "密碼和身份驗證",
+            "Password and authentication": "密碼和身分驗證",
             "Sessions": "會話",
             "SSH and GPG keys": "SSH 與 GPG 金鑰",
             "Credentials": "憑證",
@@ -3708,7 +3708,7 @@ defineI18nPage(I18N["zh-TW"], "settings-menu", () => ({ // 設定 - 公共部分
             "Applications": "應用",
             "Scheduled reminders": "定時提醒",
 
-        "Archives": "歸檔",
+        "Archives": "封存",
             "Security log": "安全記錄",
             "Sponsorship log": "贊助記錄",
 
@@ -3732,7 +3732,7 @@ defineI18nPage(I18N["zh-TW"], "orgs-settings-menu", () => ({ // 組織設定 公
         // 左側選單
             "General": "常規",
             "Policies": "策略",
-            "Access": "訪問",
+            "Access": "存取",
                 "Billing and licensing": "帳單和許可",
                     "Usage": "使用情況",
                     "Budgets and alerts": "預算和警報",
@@ -3744,7 +3744,7 @@ defineI18nPage(I18N["zh-TW"], "orgs-settings-menu", () => ({ // 組織設定 公
                     "Role management": "角色管理",
                     "Role assignments": "角色分配",
                 "Repository roles": "儲存庫角色",
-                "Member privileges": "成員許可權",
+                "Member privileges": "成員權限",
                 // "Team discussions": "團隊討論",
                 "Import/Export": "匯入/匯出",
                 "Moderation": "社群管理",
@@ -3765,15 +3765,15 @@ defineI18nPage(I18N["zh-TW"], "orgs-settings-menu", () => ({ // 組織設定 公
                     "Issue types": "議題型別",
                     "Issue fields": "議題欄位",
                 "Copilot": "GitHub Copilot",
-                    "Access": "訪問",
+                    "Access": "存取",
                     "Coding agent": "程式設計AI 代理",
                     "Code review": "程式碼審查",
-                    "Internet access": "訪問網際網路",
+                    "Internet access": "存取網際網路",
                     "Runner type": "執行器型別",
                 "Actions": "Actions",
                     "Runners": "執行器",
                     "Runner groups": "執行器組",
-                    "Custom images": "自訂映象",
+                    "Custom images": "自訂映像",
                     "Caches": "快取",
                 "Models": "模型",
                     "Development": "開發",
@@ -3783,7 +3783,7 @@ defineI18nPage(I18N["zh-TW"], "orgs-settings-menu", () => ({ // 組織設定 公
                 "Projects": "專案",
 
             "Security": "安全",
-                "Authentication security": "身份驗證安全",
+                "Authentication security": "身分驗證安全",
                 "Advanced Security": "高階安全",
                     "Configurations": "設定",
                     "Global settings": "全域設定",
@@ -3793,17 +3793,17 @@ defineI18nPage(I18N["zh-TW"], "orgs-settings-menu", () => ({ // 組織設定 公
                 "Secrets and variables": "機密和變數",
                     "Private registries": "私有登入檔",
 
-            "Third-party Access": "第三方訪問",
+            "Third-party Access": "第三方存取",
                 "GitHub Apps": "GitHub 應用",
                 "OAuth app policy": "OAuth 應用策略",
-                "Personal access tokens": "個人訪問權杖",
+                "Personal access tokens": "個人存取權杖",
                     "Active tokens": "活躍的權杖",
                     "Pending requests": "未決請求",
 
             "Integrations": "整合",
                 "Scheduled reminders": "定時提醒",
 
-            "Archive": "歸檔",
+            "Archive": "封存",
                 "Logs": "記錄",
                     "Sponsorship log": "贊助記錄",
                     "Audit log": "審計記錄",
@@ -3831,13 +3831,13 @@ defineI18nPage(I18N["zh-TW"], "settings/profile", () => ({ // 設定 - 個人資
                 "Edit": "編輯",
                 "Upload a photo…": "上傳圖片…",
                 "Remove photo": "刪除圖片",
-                "Are you sure you want to reset your current avatar?": "您確定要重置當前的頭像嗎？",
-                "Your profile picture has been reset. It may take a few minutes to update across the site.": "您的個人頭像已重置，整個網站的更新可能需要幾分鐘的時間。",
+                "Are you sure you want to reset your current avatar?": "您確定要重設當前的頭像嗎？",
+                "Your profile picture has been reset. It may take a few minutes to update across the site.": "您的個人頭像已重設，整個網站的更新可能需要幾分鐘的時間。",
                 "Your profile picture has been updated. It may take a few minutes to update across the site.": "您的個人頭像已更新，整個網站的更新可能需要幾分鐘的時間。",
                 // 裁剪個人頭像對話方塊
                 "Crop your new profile picture": "裁剪個人頭像",
                 "Set new profile picture": "設定新的個人頭像",
-            //"You can also drag and drop a picture from your computer.": "您也可以直接拖拽照片映象上傳.",
+            //"You can also drag and drop a picture from your computer.": "您也可以直接拖拽照片映像上傳.",
             "Name": "暱稱",
             "Your name may appear around GitHub where you contribute or are mentioned. You can remove it at any time.": "您的暱稱可能會出現在 GitHub 上，您的貢獻或被提及的地方。您可以隨時刪除它。",
             "Public email": "公開電子郵件信箱",
@@ -3847,9 +3847,9 @@ defineI18nPage(I18N["zh-TW"], "settings/profile", () => ({ // 設定 - 個人資
             "email settings": "電子郵件信箱設定",
             "and uncheck \"Keep my email address private.\"": "並取消 “保持我的電子郵件信箱地址的私密性”。",
             "You can manage verified email addresses in your": "您可以管理已驗證的電子郵件信箱地址在您的",
-            //"Don’t show my email address": "不顯示我的郵箱",
+            //"Don’t show my email address": "不顯示我的電子郵件信箱",
             //"You can add or remove verified email addresses in your": "您可以新增或刪除電子郵件地址在您的",
-            //"personal email settings": "郵箱設定",
+            //"personal email settings": "電子郵件信箱設定",
             "Bio": "個人簡介",
             "Tell us a little bit about yourself": "自我介紹一下您自己的相關資訊",
             "You can": "您可以",
@@ -3886,7 +3886,7 @@ defineI18nPage(I18N["zh-TW"], "settings/profile", () => ({ // 設定 - 個人資
 
             "Contributions & activity": "貢獻與活動",
                 "Make profile private and hide activity": "將個人資料設定為私密，並隱藏活動",
-                    "Enabling this will hide your contributions and activity from your GitHub profile and from social features like followers, stars, feeds, leaderboards and releases.": "啟用此功能後，您的貢獻和活動將會從您的 GitHub 個人資料中隱藏起來，也不會被關注者、觀星者、動態提要、排行榜和釋出等社交功能所發現。",
+                    "Enabling this will hide your contributions and activity from your GitHub profile and from social features like followers, stars, feeds, leaderboards and releases.": "啟用此功能後，您的貢獻和活動將會從您的 GitHub 個人資料中隱藏起來，也不會被追蹤者、觀星者、動態提要、排行榜和釋出等社交功能所發現。",
                 "Include private contributions on my profile": "在我的個人資料顯示私人貢獻",
                     "Your contribution graph, achievements, and activity overview will show your private contributions without revealing any repository or organization information.": "您的貢獻圖、成就和活動概覽將顯示您的私人貢獻，而不會透露任何儲存庫或組織資訊。",
                     "Read more": "瞭解更多",
@@ -3902,8 +3902,8 @@ defineI18nPage(I18N["zh-TW"], "settings/profile", () => ({ // 設定 - 個人資
             "GitHub Developer Program": "GitHub 開發者計劃",
                 "has guides, API and webhook references, information about creating GitHub Apps and other resources for building applications that integrate with GitHub. Make sure your contact information is up-to-date below. Thanks for being a member!": "包含指南、API 和 Web 鉤子、有關建立 GitHub 應用的資訊以及用於構建與 GitHub 整合的應用的其他資源。確保您的聯絡資訊是最新的。感謝您的加入！",
 
-                "Support email address": "技術支援電子電子郵件地址",
-                    "An email address where GitHub users can contact you for support.": "供 GitHub 使用者聯絡您尋求支援的電子電子郵件地址。",
+                "Support email address": "技術支援電子郵件地址",
+                    "An email address where GitHub users can contact you for support.": "供 GitHub 使用者聯絡您尋求支援的電子郵件地址。",
                 "Product or company website": "產品或公司網站",
                     "The URL for the product, company, or service that integrates with GitHub.": "與 GitHub 整合的產品、公司或服務的網址。",
                 "Update contact information": "更新聯絡資訊",
@@ -3913,7 +3913,7 @@ defineI18nPage(I18N["zh-TW"], "settings/profile", () => ({ // 設定 - 個人資
                 "Join the GitHub Developer Program": "加入 GitHub 開發者計劃",
                 ", or read more about it at our": "，或瞭解更多資訊在我們的",
                 "GitHub developer program": "GitHub 開發者計劃",
-                "Developer site": "開發者站點",
+                "Developer site": "開發者網站",
 
             "Jobs profile": "就業狀態",
             "Available for hire": "接受招聘邀約",
@@ -3933,7 +3933,7 @@ defineI18nPage(I18N["zh-TW"], "settings/profile", () => ({ // 設定 - 個人資
             "page.": "頁面。",
             "Save Trending settings": "儲存趨勢設定",
 
-            "ORCID provides a persistent identifier - an ORCID iD - that distinguishes you from other researchers. Learn more at": "ORCID iD 是一個持久識別符號，可將您與其他研究人員區分開來。瞭解更多資訊，請訪問",
+            "ORCID provides a persistent identifier - an ORCID iD - that distinguishes you from other researchers. Learn more at": "ORCID iD 是一個持久識別符號，可將您與其他研究人員區分開來。瞭解更多資訊，請存取",
             "Connect your ORCID iD": "關聯您的 ORCID iD",
             "Successfully connected your GitHub account with ORCID.": "已成功將您的 GitHub 帳戶與 ORCID 關聯。",
             "You have a connected ORCID iD": "您的 ORCID iD",
@@ -3966,9 +3966,9 @@ defineI18nPage(I18N["zh-TW"], "settings/admin", () => ({ // 設定 - 帳戶
                 "We": "我們",
                 "will not": "不會",
                 "will": "會",
-                "set up redirects for your old profile page.": "為您的舊資料頁設定重定向",
-                "set up redirects for Pages sites.": "為 GitHub Pages 站點設定重定向。",
-                "create redirects for your repositories (web and git access).": "為您的儲存庫設定重定向（ web 和 git 訪問）。",
+                "set up redirects for your old profile page.": "為您的舊資料頁設定重新導向",
+                "set up redirects for Pages sites.": "為 GitHub Pages 網站設定重新導向。",
+                "create redirects for your repositories (web and git access).": "為您的儲存庫設定重新導向（ web 和 git 存取）。",
                 "Renaming may take a few minutes to complete.": "重新命名可能需要幾分鐘的時間來完成。",
                 "I understand, let’s change my username": "我明白了，依然更改我的使用者名稱",
 
@@ -4042,7 +4042,7 @@ defineI18nPage(I18N["zh-TW"], "settings/admin", () => ({ // 設定 - 帳戶
                 "Are you sure you want to do this?": "您確定要這麼做嗎？",
                 "This is extremely important.": "這是極其重要的。",
                 "We will": "我們將",
-                ", along with all of your forks, wikis, issues, pull requests, and GitHub Pages sites.": "以及您所有的Fork、Wiki、議題、提取要求和 GitHub Pages 站點。",
+                ", along with all of your forks, wikis, issues, pull requests, and GitHub Pages sites.": "以及您所有的Fork、Wiki、議題、提取要求和 GitHub Pages 網站。",
                 "You will no longer be billed, and after 90 days your username will be available to anyone on GitHub.": "您將不再被收取費用，並且 90 天后您的使用者名稱將被 GitHub 上的任何人使用。",
                 "For more help, read our article \"": "如需更多幫助，請閱讀我們的文章 “",
                 "Deleting your user account": "刪除您的帳戶",
@@ -4053,7 +4053,7 @@ defineI18nPage(I18N["zh-TW"], "settings/admin", () => ({ // 設定 - 帳戶
                 "below:": "在下面：",
                 "Confirm your password:": "確認您的密碼：",
                 "Cancel plan and delete this account": "取消計劃並刪除此帳戶",
-                "You'll be prompted to verify your identity before account deletion.": "刪除帳戶前，系統會要求您驗證身份。",
+                "You'll be prompted to verify your identity before account deletion.": "刪除帳戶前，系統會要求您驗證身分。",
 
     },
     "regexp": [ // 正規表示式翻譯
@@ -4152,7 +4152,7 @@ defineI18nPage(I18N["zh-TW"], "settings/appearance", () => ({ // 設定 - 外觀
             "4 (Default)": "4 (預設)",
 
             "Markdown editor font preference": "Markdown 編輯器字型首選項",
-            "Font preference for plain text editors that support Markdown styling (e.g. pull request and issue descriptions, comments.)": "支援 Markdown 樣式的純文本編輯器的字型首選項（例如提取要求和議題描述、留言。）",
+            "Font preference for plain text editors that support Markdown styling (e.g. pull request and issue descriptions, comments.)": "支援 Markdown 樣式的純文字編輯器的字型首選項（例如提取要求和議題描述、留言。）",
             "Use a fixed-width (monospace) font when editing Markdown": "編輯 Markdown 時使用固定寬度（等寬）字型",
 
     },
@@ -4207,7 +4207,7 @@ defineI18nPage(I18N["zh-TW"], "settings/accessibility", () => ({ // 設定 - 無
 
             "Content": "內容",
                 "Link underlines": "連結下劃線",
-                    "Toggle the visibility of underlines on links that are adjacent to text.": "切換文本相鄰連結上下劃線的可見性。",
+                    "Toggle the visibility of underlines on links that are adjacent to text.": "切換文字相鄰連結上下劃線的可見性。",
                 "Hide link underlines": "隱藏連結下劃線",
                 "Show link underlines": "顯示連結下劃線",
                 "Save content preferences": "儲存內容首選項",
@@ -4228,9 +4228,9 @@ defineI18nPage(I18N["zh-TW"], "settings/accessibility", () => ({ // 設定 - 無
                 "Select if URLs should be formatted on paste. You can use": "選擇是否應在貼上時格式化 URL。您可以使用",
                 "to paste a link in the opposite way.": "以相反的方式貼上連結。",
                 "Formatted link": "格式化連結",
-                    "Pasting a URL while having text selected will format to a Markdown link": "在選擇了文本的情況下，貼上 URL 將格式化為 Markdown 連結",
-                "Plain text": "純文本",
-                    "Pasting a URL while having text selected will replace the text": "在選擇了文本的情況下，貼上 URL 將替換文本",
+                    "Pasting a URL while having text selected will format to a Markdown link": "在選擇了文字的情況下，貼上 URL 將格式化為 Markdown 連結",
+                "Plain text": "純文字",
+                    "Pasting a URL while having text selected will replace the text": "在選擇了文字的情況下，貼上 URL 將替換文字",
                 "Save editor settings": "儲存編輯器設定",
             // 頂部提醒
                     "Paste behavior preferences successfully saved.": "貼上行為首選項已成功儲存。",
@@ -4260,21 +4260,21 @@ defineI18nPage(I18N["zh-TW"], "settings/notifications", () => ({ // 設定 - 通
 
         // Notification center 通知 https://github.com/settings/notifications
             "Default notifications email": "預設郵件通知設定",
-                "Choose where you'd like emails to be sent. You can add more email addresses. Use custom routes to specify different email addresses to be used for individual organizations.": "請選擇希望接收通知郵件的郵箱。您可以新增多個郵箱地址。可藉助自訂路由為不同的組織指定不同的郵箱地址。",
+                "Choose where you'd like emails to be sent. You can add more email addresses. Use custom routes to specify different email addresses to be used for individual organizations.": "請選擇希望接收通知郵件的電子郵件信箱。您可以新增多個電子郵件地址。可藉助自訂路由為不同的組織指定不同的電子郵件地址。",
                 "Custom routing": "自訂路由",
 
-            "Automatically watch repositories": "自動關注儲存庫",
-                "When you're given push access to a repository, automatically receive notifications for it.": "當您給一個儲存庫推送許可權時，自動接收相關通知。",
-            "Automatically watch teams": "自動關注團隊",
+            "Automatically watch repositories": "自動追蹤儲存庫",
+                "When you're given push access to a repository, automatically receive notifications for it.": "當您給一個儲存庫推送權限時，自動接收相關通知。",
+            "Automatically watch teams": "自動追蹤團隊",
                 "Anytime you join a new team, you will automatically be subscribed to updates and receive notification when that team is @mentioned.": "當您加入新團隊時，您將自動訂閱更新，並在該團隊 @提及 時收到通知。",
 
                 "On": "開啟",
                 "Off": "關閉",
 
             "Subscriptions": "訂閱",
-                "Watching": "關注儲存庫",
-                    "Notifications for all repositories, teams, or conversations you're watching.": "所有您正在關注的儲存庫、團隊或對話所發出的通知。",
-                    "View watched repositories": "檢視正在關注的儲存庫",
+                "Watching": "追蹤儲存庫",
+                    "Notifications for all repositories, teams, or conversations you're watching.": "所有您正在追蹤的儲存庫、團隊或對話所發出的通知。",
+                    "View watched repositories": "檢視正在追蹤的儲存庫",
                     "Notify me:": "提醒我：",
                     "Select notification channels": "選擇通知渠道",
                     "on GitHub, Email, CLI": "在 GitHub、電子郵件、CLI 上",
@@ -4289,7 +4289,7 @@ defineI18nPage(I18N["zh-TW"], "settings/notifications", () => ({ // 設定 - 通
                     "Notifications for the conversations you are participating in, or if someone cites you with an @mention. Also for all activity when subscribed to specific events.": "您參與的對話、或有人 @您、以及您訂閱的特定事件所發出的通知。",
 
                 "Customize email updates": "自訂電子郵件更新",
-                    "Choose which additional events you'll receive emails for when participating or watching.": "選擇參與或關注時，您將收到哪些額外活動的電子郵件。",
+                    "Choose which additional events you'll receive emails for when participating or watching.": "選擇參與或追蹤時，您將收到哪些額外活動的電子郵件。",
                     "Select events": "選擇事件",
                     "Reviews": "審查",
                     "Reviews, Pushes": "審查、推送",
@@ -4316,7 +4316,7 @@ defineI18nPage(I18N["zh-TW"], "settings/notifications", () => ({ // 設定 - 通
             "Dependabot alerts: New vulnerabilities": "Dependabot 警報：新漏洞",
                 "When you're given access to": "當您獲得",
                 "Dependabot alerts": "Dependabot 警報",
-                "automatically receive notifications when a new vulnerability is found in one of your dependencies.": " 訪問許可權時，當您的某個依賴項中發現新的漏洞時，就會自動收到通知。",
+                "automatically receive notifications when a new vulnerability is found in one of your dependencies.": " 存取權限時，當您的某個依賴項中發現新的漏洞時，就會自動收到通知。",
 
             "Dependabot alerts: Email digest": "Dependabot 警報：電子郵件摘要",
                 "Email a regular summary of Dependabot alerts for up to 10 of your repositories.": "通過電子郵件傳送最多 10 個儲存庫的 Dependabot 警報定期摘要。",
@@ -4325,27 +4325,27 @@ defineI18nPage(I18N["zh-TW"], "settings/notifications", () => ({ // 設定 - 通
                 "Send daily": "每日傳送",
 
             "Security campaign emails": "安全活動電子郵件",
-                "Receive email notifications about security campaigns in repositories where you have access to security alerts.": "接收有關您有權訪問安全警報的儲存庫中的安全活動的電子郵件通知。",
+                "Receive email notifications about security campaigns in repositories where you have access to security alerts.": "接收有關您有權存取安全警報的儲存庫中的安全活動的電子郵件通知。",
 
             "\'Deploy key\' alert email": "“部署金鑰” 警報電子郵件",
-                "When you are given admin permissions to an organization, automatically receive notifications when a new deploy key is added.": "當您獲得組織的管理員許可權時，會在新增新部署金鑰時自動接收通知。",
+                "When you are given admin permissions to an organization, automatically receive notifications when a new deploy key is added.": "當您獲得組織的管理員權限時，會在新增新部署金鑰時自動接收通知。",
 
             "In-product messages": "產品訊息",
                 "Get tips, solutions and exclusive offers from GitHub about products, services and events we think you might find interesting.": "從 GitHub 獲取有關我們認為您可能感興趣的產品、服務和活動的提示、解決方案和獨家優惠。",
 
         // 通知 自訂路由 https://github.com/settings/notifications/custom_routing
                 "/ Custom Routing": "/ 自訂路由",
-                    "You can send notifications to different": "您可藉助自訂路由為不同的組織指定不同的郵箱地址",
-                    "verified": "（經驗證的郵箱）",
+                    "You can send notifications to different": "您可藉助自訂路由為不同的組織指定不同的電子郵件地址",
+                    "verified": "（經驗證的電子郵件信箱）",
                     "email addresses depending on the organization that owns the repository.": "。",
-                    "is your current default email for notifications.": "是您目前預設的通知郵箱。",
+                    "is your current default email for notifications.": "是您目前預設的通知電子郵件信箱。",
 
                     "No custom routes yet.": "尚無自訂路由",
                     "Add new route": "新增新路由",
                         "Pick organization": "挑選組織",
                             "Select an item": "選擇專案",
                         "Search organizations": "搜尋組織",
-                        "Select Email": "選擇郵箱",
+                        "Select Email": "選擇電子郵件信箱",
                         "Saved": "已儲存",
 
     },
@@ -4439,10 +4439,10 @@ defineI18nPage(I18N["zh-TW"], "settings/billing", () => ({ // 設定 - 帳單和
                         "consumed usage": "使用",
                         "discounts": "減免",
 
-                        "Billable spend for Actions and Actions Runners for the selected timeframe. Applicable discounts cover Actions usage in public repositories and included usage for Actions minutes and storage.": "在所選時間範圍內，Actions 和 Actions 執行器的可計費支出。適用的折扣涵蓋公共儲存庫中的 Actions 使用，以及包含的 Actions 分鐘數和儲存用量。",
+                        "Billable spend for Actions and Actions Runners for the selected timeframe. Applicable discounts cover Actions usage in public repositories and included usage for Actions minutes and storage.": "在所選時間範圍內，Actions 和 Actions 執行器的可計費支出。適用的折扣涵蓋公開儲存庫中的 Actions 使用，以及包含的 Actions 分鐘數和儲存用量。",
                         "Billable spend for Codespaces for the selected timeframe.": "所選時間範圍內程式碼空間的可計費支出。",
                         "Billable spend for Git LFS for the selected timeframe. Applicable discounts cover included usage for Git LFS bandwidth and storage.": "所選時間範圍內 Git LFS 的可計費支出。適用的折扣涵蓋 Git LFS 頻寬和儲存的包含用量。",
-                        "Billable spend for Packages for the selected timeframe. Applicable discounts cover Packages usage in public repositories and included usage for Packages data transfer and storage.": "所選時間範圍內套件的可計費支出。適用的折扣涵蓋公共儲存庫中的套件使用，以及包含的套件資料傳輸和儲存用量。",
+                        "Billable spend for Packages for the selected timeframe. Applicable discounts cover Packages usage in public repositories and included usage for Packages data transfer and storage.": "所選時間範圍內套件的可計費支出。適用的折扣涵蓋公開儲存庫中的套件使用，以及包含的套件資料傳輸和儲存用量。",
                     "Included usage": "包含",
                         "Manage budgets": "管理預算",
                         "Actions minutes": "Actions 分鐘數",
@@ -4451,7 +4451,7 @@ defineI18nPage(I18N["zh-TW"], "settings/billing", () => ({ // 設定 - 帳單和
                         "Git LFS storage": "Git LFS 儲存",
                         "Packages data transfer": "套件資料傳輸",
                         "Packages storage": "套件儲存",
-                        "Included usage limits reset in": "將重置於",
+                        "Included usage limits reset in": "將重設於",
                         "days": "天內",
                         "day": "天內",
                 "Chart options": "圖表選項",
@@ -4501,11 +4501,11 @@ defineI18nPage(I18N["zh-TW"], "settings/billing", () => ({ // 設定 - 帳單和
                         "Billable licenses info": "計費許可資訊",
                             "If a user stops consuming a license within the month, the adjustment will be reflected in your next month's bill.": "如果使用者在當月停止使用許可，相關調整將體現在您下個月的帳單中。",
                             "Billable licenses are only available for the 'Current month' timeframe.": "計費許可僅適用於“當前月”時間段。",
-                            "Learn more about billable licenses": "瞭解更多關於可計費許可證的資訊",
-                        "Showing total unique licenses billed for your enterprise. Actual billed amount for each license is prorated based on when it is added during the billing cycle.": "顯示您企業所計費的唯一許可證總數。每個許可證的實際計費金額將根據其在計費週期內新增的時間按比例分攤。",
+                            "Learn more about billable licenses": "瞭解更多關於可計費授權的資訊",
+                        "Showing total unique licenses billed for your enterprise. Actual billed amount for each license is prorated based on when it is added during the billing cycle.": "顯示您企業所計費的唯一授權總數。每個授權的實際計費金額將根據其在計費週期內新增的時間按比例分攤。",
                     "Copilot premium requests": "Copilot 高階請求",
                         "About Copilot premium requests": "關於 Copilot 高階請求",
-                        "If enabled, additional premium requests beyond the included amount for each license will be billed.": "若啟用此功能，每個許可證所包含額度之外的額外高階請求將另行計費。",
+                        "If enabled, additional premium requests beyond the included amount for each license will be billed.": "若啟用此功能，每個授權所包含額度之外的額外高階請求將另行計費。",
                         "Manage Copilot policy": "管理 Copilot 策略",
                     // 高階安全
                         "Advanced Security usage": "高階安全用量",
@@ -4527,7 +4527,7 @@ defineI18nPage(I18N["zh-TW"], "settings/billing", () => ({ // 設定 - 帳單和
             // 程式碼空間超限
             "You've used 90% of included services for GitHub Codespaces storage.": "您已使用 90% 程式碼空間儲存。",
             "You've used 100% of included services for GitHub Codespaces storage.": "您已使用 100% 程式碼空間儲存。",
-                "When your allotment is exhausted, you won't be able to use Codespaces until you set up a spending limit or your free Codespaces allotment is reset next month. If you want to access your in progress work from a codespace, you can": "當您的額度耗盡後，您將無法使用程式碼空間，直到您設定支出上限或下月重置您的免費額度。如果您想訪問程式碼空間中正在進行的工作，您可以",
+                "When your allotment is exhausted, you won't be able to use Codespaces until you set up a spending limit or your free Codespaces allotment is reset next month. If you want to access your in progress work from a codespace, you can": "當您的額度耗盡後，您將無法使用程式碼空間，直到您設定支出上限或下月重設您的免費額度。如果您想存取程式碼空間中正在進行的工作，您可以",
                 "export your unpushed work to a branch.": "將未推送的工作匯出到分支。",
                 "To see a full list of your usage, obtain a copy of your": "要檢視所有使用情況，請獲取您的",
                 "usage report": "使用報告",
@@ -4602,7 +4602,7 @@ defineI18nPage(I18N["zh-TW"], "settings/billing", () => ({ // 設定 - 帳單和
             "Metered usage grouped by repositories": "按儲存庫分組的計費用量",
                 "All other": "其他",
 
-            "For license-based products, the price/unit is a prorated portion of the monthly price.": "對於基於許可證的產品，每單位價格為月度價格按比例分攤的部分。",
+            "For license-based products, the price/unit is a prorated portion of the monthly price.": "對於基於授權的產品，每單位價格為月度價格按比例分攤的部分。",
 
             // 有上下文，後面重複部分直接省略
             "Actions usage": "Actions 用量",
@@ -4707,10 +4707,10 @@ defineI18nPage(I18N["zh-TW"], "settings/billing", () => ({ // 設定 - 帳單和
             "Edit monthly budget": "編輯每月預算", // edit
                 "Create a budget to track spending for a selected product and scope.": "建立預算以跟蹤選定產品和範圍的支出。",
                 "Create a budget to track spending for a selected product and scope": "為選定產品和範圍建立預算，以跟蹤支出",
-            // 缺失支付方式
-                "Payment method is missing":"支付方式缺失",
+            // 缺失付款方式
+                "Payment method is missing":"付款方式缺失",
                 "Please set up a valid payment method before creating or adjusting your budget.": "請在建立或調整預算前設定有效的付款方式。",
-                "Add payment method":"新增支付方式",
+                "Add payment method":"新增付款方式",
 
             "Budget type": "預算型別",
                 "Set budget for either a product or individual SKU within a product.": "為產品或產品中的單個 SKU 設定預算。",
@@ -4750,7 +4750,7 @@ defineI18nPage(I18N["zh-TW"], "settings/billing", () => ({ // 設定 - 帳單和
                         "Select repository": "選擇儲存庫",
                         "Select the": "選擇",
                         "to include in this": "包含在此",
-                        ". You can only add/remove the": "您只能新增/刪除您可以訪問的",
+                        ". You can only add/remove the": "您只能新增/刪除您可以存取的",
                         "that you have access to.": "。",
                         "Search repository": "搜尋儲存庫",
                         "Showing": "顯示",
@@ -4796,7 +4796,7 @@ defineI18nPage(I18N["zh-TW"], "settings/billing", () => ({ // 設定 - 帳單和
                 //"GitHub Pro": "GitHub 專業",
 
                 "The basics for organizations and developers": "組織和開發者的基本計劃", // 組織設定
-                "Unlimited public/private repos": "無限的公共/私有儲存庫",
+                "Unlimited public/private repos": "無限的公開及私人儲存庫",
                 "Unlimited collaborators": "無限協作者",
                 "2,000 Actions minutes/month": "每月 2,000 分鐘 GitHub Actions",
                 "500MB of Packages storage": "500MB 的 GitHub Packages 儲存空間",
@@ -4875,7 +4875,7 @@ defineI18nPage(I18N["zh-TW"], "settings/billing", () => ({ // 設定 - 帳單和
                     "For your security, do not include any confidential or financial information (like credit card numbers).": "為了您的安全，請勿包含任何機密或財務資訊（如信用卡號）。",
                     "To update the information that appears on": "要更新顯示在",
                         "invoices": "發票",
-                        "(if enabled), visit the": "上的資訊（如果已啟用），請訪問",
+                        "(if enabled), visit the": "上的資訊（如果已啟用），請存取",
                     "Full business name or address of record": "企業全稱或記錄地址",
                     "Save contact information": "儲存聯絡資訊",
                     "Saving contact information…": "正在儲存聯絡資訊…",
@@ -4940,12 +4940,12 @@ defineI18nPage(I18N["zh-TW"], "settings/billing", () => ({ // 設定 - 帳單和
 
                     // 編輯帳單電子郵件信箱對話方塊
                         "Edit billing email address": "編輯帳單電子郵件信箱",
-                        "Billing primary email": "帳單主帳戶郵箱",
+                        "Billing primary email": "帳單主帳戶電子郵件信箱",
                         "(Private)": "（私密）",
 
                     // 新增帳單接收者對話方塊
                         "Add billing recipient": "新增帳單接收者",
-                        "Add billing recipient email": "新增帳單接收者郵箱",
+                        "Add billing recipient email": "新增帳單接收者電子郵件信箱",
 
             "Sponsorships": "贊助",
                 "GitHub Sponsors": "GitHub 贊助者",
@@ -4963,23 +4963,23 @@ defineI18nPage(I18N["zh-TW"], "settings/billing", () => ({ // 設定 - 帳單和
                 "Advanced tools for private repos": "用於私人儲存庫的高階工具",
             // 具體內容
                 "Code management": "程式碼管理",
-                    "Public repositories": "公共儲存庫",
-                        "Host open source projects in public GitHub repositories, accessible via web or command line. Public repositories are accessible to anyone at GitHub.com.": "在 GitHub 公共儲存庫中託管開源專案，可通過網路或命令列訪問。任何人都可以訪問 GitHub.com 上的公共儲存庫。",
-                    "Private repositories": "私有儲存庫",
-                        "Host code in private GitHub repositories, accessible via appliance, web, and command line. Private repositories are only accessible to you and people you share them with.": "在私有 GitHub 儲存庫中託管程式碼，可通過裝置、網路和命令列訪問。只有您和與您共享的人才能訪問私有儲存庫。",
+                    "Public repositories": "公開儲存庫",
+                        "Host open source projects in public GitHub repositories, accessible via web or command line. Public repositories are accessible to anyone at GitHub.com.": "在 GitHub 公開儲存庫中託管開源專案，可通過網路或命令列存取。任何人都可以存取 GitHub.com 上的公開儲存庫。",
+                    "Private repositories": "私人儲存庫",
+                        "Host code in private GitHub repositories, accessible via appliance, web, and command line. Private repositories are only accessible to you and people you share them with.": "在私有 GitHub 儲存庫中託管程式碼，可通過裝置、網路和命令列存取。只有您和與您共享的人才能存取私人儲存庫。",
 
                 "Code workflow": "程式碼工作流程",
                     "GitHub Codespaces": "GitHub 程式碼空間",
                         "Spin up fully configured dev environments in the cloud with the power of your favorite editor. A \"core hour\" denotes compute usage. On a 2-core machine, you would get 60 hours free. On a 4-core machine, you would get 30 hours free, etc. Free hours are assigned to personal accounts, rather than free organizations.": "利用您喜愛的編輯器的強大功能，在雲中快速設定完整的開發環境。“核心小時” 表示計算使用量。在雙核機器上，您將獲得 60 小時的免費時長。在 4 核機器上，您將獲得 30 小時的免費時長，以此類推。免費時長數分配給個人帳戶，而不是免費組織。",
                     "GitHub Actions": "GitHub Actions",
-                        "Use execution minutes with GitHub Actions to automate your software development workflows. Write tasks and combine them to build, test, and deploy any code project on GitHub. Minutes are free for public repositories.": "利用 GitHub Actions 的幾分鐘執行時間，實現軟體開發工作流程自動化。編寫任務並組合它們，即可在 GitHub 上構建、測試和部署任何程式碼專案。對於公共儲存庫，執行時間是免費的。",
+                        "Use execution minutes with GitHub Actions to automate your software development workflows. Write tasks and combine them to build, test, and deploy any code project on GitHub. Minutes are free for public repositories.": "利用 GitHub Actions 的幾分鐘執行時間，實現軟體開發工作流程自動化。編寫任務並組合它們，即可在 GitHub 上構建、測試和部署任何程式碼專案。對於公開儲存庫，執行時間是免費的。",
                         "Learn more about billing": "瞭解更多關於帳單的資訊",
                     "GitHub Packages": "Github 套件",
-                        "Host your own software packages or use them as dependencies in other projects. Both private and public hosting available. Packages are free for public repositories.": "託管您的套件，或將其用作其他專案的依賴項。提供私有和公共託管。對於公共儲存庫，套件是免費的。",
+                        "Host your own software packages or use them as dependencies in other projects. Both private and public hosting available. Packages are free for public repositories.": "託管您的套件，或將其用作其他專案的依賴項。提供私有和公共託管。對於公開儲存庫，套件是免費的。",
                     "Code reviews": "程式碼審查",
                         "Review new code, see visual code changes, and confidently merge code changes with automated status checks.": "審查新程式碼，檢視視覺化的程式碼更改，並通過自動化狀態檢查自行地合併程式碼更改。",
                     // 提取要求
-                        "Allow contributors to easily notify you of changes they've pushed to a repository – with access limited to the contributors you specify. Easily merge changes you accept.": "允許貢獻者輕鬆通知您他們推送到儲存庫的更改，訪問許可權僅限於您指定的貢獻者。輕鬆合併您接受的更改。",
+                        "Allow contributors to easily notify you of changes they've pushed to a repository – with access limited to the contributors you specify. Easily merge changes you accept.": "允許貢獻者輕鬆通知您他們推送到儲存庫的更改，存取權限僅限於您指定的貢獻者。輕鬆合併您接受的更改。",
                     "Protected branches": "受保護的分支",
                     "Repository rules":"儲存庫規則",
                         "Enforce restrictions on how code branches are merged, including requiring reviews by selected collaborators, or allowing only specific contributors to work on a particular branch.": "對程式碼分支的合併方式實施限制，包括要求由選定的協作者進行審查，或僅允許特定的貢獻者在特定分支上工作。",
@@ -4998,13 +4998,13 @@ defineI18nPage(I18N["zh-TW"], "settings/billing", () => ({ // 設定 - 帳單和
                     "Environment protection rules": "環境保護規則",
                         "When a workflow job references an environment, the job won't start until all of the environment's protection rules pass.": "當工作流程作業引用環境時，只有環境的所有保護規則都通過後，作業才會啟動。",
                     "Environment deployment branches and secrets": "環境部署分支和機密",
-                        "A job cannot access secrets that are defined in an environment unless it is running on the specified branch.": "除非作業在指定的分支上執行，否則無法訪問環境中定義的機密。",
+                        "A job cannot access secrets that are defined in an environment unless it is running on the specified branch.": "除非作業在指定的分支上執行，否則無法存取環境中定義的機密。",
 
                 "Collaboration": "協作",
-                    "Collaborators for public repositories": "公共儲存庫協作者",
-                        "Invite any GitHub member, or all GitHub members, to work with you on code in a public repository you control – including making changes and opening issues.": "邀請任何 GitHub 成員或所有 GitHub 成員，在您控制的公共儲存庫上與您共同處理程式碼，包括進行更改和提出議題。",
-                    "Collaborators for private repositories": "私有儲存庫協作者",
-                        "Invite any GitHub member, or all GitHub members, to work with you on code in a private repository you control – including making changes and opening issues.": "邀請任何 GitHub 成員或所有 GitHub 成員，在您控制的私有儲存庫上與您共同處理程式碼，包括進行更改和提出議題。",
+                    "Collaborators for public repositories": "公開儲存庫協作者",
+                        "Invite any GitHub member, or all GitHub members, to work with you on code in a public repository you control – including making changes and opening issues.": "邀請任何 GitHub 成員或所有 GitHub 成員，在您控制的公開儲存庫上與您共同處理程式碼，包括進行更改和提出議題。",
+                    "Collaborators for private repositories": "私人儲存庫協作者",
+                        "Invite any GitHub member, or all GitHub members, to work with you on code in a private repository you control – including making changes and opening issues.": "邀請任何 GitHub 成員或所有 GitHub 成員，在您控制的私人儲存庫上與您共同處理程式碼，包括進行更改和提出議題。",
                     // 議題
                         "Track bugs, enhancements, and other requests, prioritize work, and communicate with stakeholders as changes are proposed and merged.": "跟蹤漏洞、增強功能和其他請求，確定工作的優先順序，並在提出和合併變更時與利益相關者溝通。",
                     // 專案
@@ -5013,14 +5013,14 @@ defineI18nPage(I18N["zh-TW"], "settings/billing", () => ({ // 設定 - 帳單和
                         "Track progress on groups of issues or pull requests in a repository, and map groups to overall project goals.": "跟蹤儲存庫中議題或提取要求組的進展，並將組對映到整體專案目標。",
                     // 團隊討論
                     "Team discussions": "團隊討論",
-                        "Discuss any topic, unattached to a specific project or issue. Control who has access, notify discussion participants with updates, and link from anywhere.": "討論任何主題，不與特定專案或議題相關。控制訪問許可權，通知討論參與者最新情況，並從任何地方進行連結。",
+                        "Discuss any topic, unattached to a specific project or issue. Control who has access, notify discussion participants with updates, and link from anywhere.": "討論任何主題，不與特定專案或議題相關。控制存取權限，通知討論參與者最新情況，並從任何地方進行連結。",
                     "Organization and team management": "組織和團隊管理",
-                        "Manage access to projects on a team-by-team, or individual user, basis.": "以團隊或個人使用者為基礎管理對專案的訪問。",
+                        "Manage access to projects on a team-by-team, or individual user, basis.": "以團隊或個人使用者為基礎管理對專案的存取。",
                     "Pages and wikis": "GitHub Pages 和 Wiki",
                         "Host documentation and simple websites for your project in a wiki format that contributors can easily edit either on the web or command line.": "以 Wiki 格式為您的專案託管文件和簡單網站，貢獻者可以輕鬆在網路或命令列上進行編輯。",
                     "Multiple issue assignees": "多個議題受理人",
                         "Assign more than one person to an issue.": "為議題指派多人受理",
-                    "GitHub organizations give you team-based access control and discussions.": "GitHub 組織為您提供基於團隊的訪問控制和討論。",
+                    "GitHub organizations give you team-based access control and discussions.": "GitHub 組織為您提供基於團隊的存取控制和討論。",
                         "Learn more about organizations": "瞭解更多關於組織的資訊",
 
                 "Platform security and compliance": "平臺安全性與合規性",
@@ -5031,10 +5031,10 @@ defineI18nPage(I18N["zh-TW"], "settings/billing", () => ({ // 設定 - 帳單和
                     "Artifact attestations": "附件證明",
                         "Ensure unfalsifiable provenance and integrity for your software.": "確保軟體的不可篡改性和完整性。",
                     "GitHub Security Advisories": "GitHub 安全公告",
-                    "Role-based access control": "基於角色的訪問控制",
-                        "Define users' level of access to your code, data and settings.": "定義使用者訪問程式碼、資料和設定的級別。",
-                    "Required 2FA": "雙因素身份驗證（2FA）",
-                        "Use an extra layer of security with two factor authentication (2FA) when logging into GitHub.": "登入 GitHub 時，使用雙因素身份驗證（2FA）作為額外的安全層。",
+                    "Role-based access control": "基於角色的存取控制",
+                        "Define users' level of access to your code, data and settings.": "定義使用者存取程式碼、資料和設定的級別。",
+                    "Required 2FA": "雙重身分驗證（2FA）",
+                        "Use an extra layer of security with two factor authentication (2FA) when logging into GitHub.": "登入 GitHub 時，使用雙重身分驗證（2FA）作為額外的安全層。",
                     // 審計記錄
                         "Quickly review the actions performed by members of your organization.": "快速審查組織成員執行的操作。",
                     "Enterprises can connect to advanced systems like LDAP and SAML single sign-on (SSO).": "企業可以連線到如 LDAP 和 SAML 單一登入 (SSO) 等高階系統。",
@@ -5064,9 +5064,9 @@ defineI18nPage(I18N["zh-TW"], "settings/billing", () => ({ // 設定 - 帳單和
                         "With policies and controls": "帶策略及限制",
                     "180 core-hours compute/month and 20GB storage": "每月 180 個核心小時計算和 20GB 儲存",
                     "2,000 minutes/month": "2000 分鐘/月",
-                        "Free for public repositories": "免費用於公共儲存庫",
+                        "Free for public repositories": "免費用於公開儲存庫",
                     "3,000 minutes/month": "3,000 分鐘/月",
-                    "Public repositories": "公共儲存庫",
+                    "Public repositories": "公開儲存庫",
 
         // 組織設定 邀請帳單管理員 '/organizations/<org-login>/billing_managers/new'
             "Billing": "帳單",
@@ -5078,7 +5078,7 @@ defineI18nPage(I18N["zh-TW"], "settings/billing", () => ({ // 設定 - 帳單和
             "will not": "不會",
             "have the ability to:": "具備以下能力：",
                 "Change the billing plan": "更改帳單計劃",
-                "Add, update, or remove payment methods": "新增、更新或刪除支付方式",
+                "Add, update, or remove payment methods": "新增、更新或刪除付款方式",
                 "View payment history": "檢視支付記錄",
                 "Download, and receive receipts": "下載並接收收據",
                 "View a list of billing managers": "檢視帳單管理員列表",
@@ -5086,14 +5086,14 @@ defineI18nPage(I18N["zh-TW"], "settings/billing", () => ({ // 設定 - 帳單和
                 "Remove other existing billing managers": "移除其他現有的帳單管理員",
                 "Start, modify, or cancel sponsorships": "開始、修改或取消贊助",
             "be able to:": "能夠：",
-                "Create or access repositories in your organization": "在您的組織中建立或訪問儲存庫",
+                "Create or access repositories in your organization": "在您的組織中建立或存取儲存庫",
                 "See private members of your organization": "檢視您組織的私人成員",
                 "Be seen in the list of organization members": "在組織成員列表中可見",
-                "Use the organization’s payment method": "使用組織的支付方式",
+                "Use the organization’s payment method": "使用組織的付款方式",
                 "Enable or manage Copilot": "啟用或管理 GitHub Copilot",
                 "Purchase, edit, or cancel Marketplace subscriptions": "購買、編輯或取消市場訂閱",
 
-            "Search by username, full name or email address": "搜尋使用者名稱、全名或郵箱地址",
+            "Search by username, full name or email address": "搜尋使用者名稱、全名或電子郵件地址",
             "Send invitation": "傳送邀請",
 
             // 載入
@@ -5106,7 +5106,7 @@ defineI18nPage(I18N["zh-TW"], "settings/billing", () => ({ // 設定 - 帳單和
     },
     "regexp": [ // 正規表示式翻譯
         // 高階請求分析（詞條打架調整位置） https://github.com/settings/billing/premium_requests_usage
-        [/. Monthly limit resets in (\d+) days? on (.+)./, "。將在 $1 天后（$2）重置。"],
+        [/. Monthly limit resets in (\d+) days? on (.+)./, "。將在 $1 天后（$2）重設。"],
         [/Usage for (.+) - (.+). Price per premium request is \$0.04./, (match, p1, p2) => {
             const dateRegExp = I18N["zh-TW"]["public"]["time-regexp"];
             const translatedP1 = dateRegExp.reduce((acc, [pattern, replacement]) => acc.replace(pattern, replacement), p1);
@@ -5147,7 +5147,7 @@ defineI18nPage(I18N["zh-TW"], "settings/billing", () => ({ // 設定 - 帳單和
                 const dateRegExp = I18N["zh-TW"]["public"]["time-regexp"];
                 const translatedP1 = dateRegExp.reduce((acc, [pattern, replacement]) => acc.replace(pattern, replacement), p1);
                 const translatedP2 = dateRegExp.reduce((acc, [pattern, replacement]) => acc.replace(pattern, replacement), p2);
-                return `統計時間段：${translatedP1}-${translatedP2}。本月配額將在${p3}天內重置。`;
+                return `統計時間段：${translatedP1}-${translatedP2}。本月配額將在${p3}天內重設。`;
             }],
             [/([\d,+]) included Actions minutes \(~(\$\d+\.\d+) off\*\)/, "$1 Actions 分鐘數（~$2 減免*）"],
             [/~(\$\d+\.\d+) off\*/, "~$1 減免*"],
@@ -5159,11 +5159,11 @@ defineI18nPage(I18N["zh-TW"], "settings/billing", () => ({ // 設定 - 帳單和
             [/(\d+) GB included Git LFS storage/, "$1 GB Git LFS 儲存"],
             [/(\d+) GB included Packages data transfer/, "$1 GB 套件資料傳輸"],
             [/(\d+) GB included Packages storage/, "$1 GB 套件儲存"],
-            [/Discount for usage in public repositories \((\d+%) off\)/, "公共儲存庫使用折扣（$1 減免）"],
+            [/Discount for usage in public repositories \((\d+%) off\)/, "公開儲存庫使用折扣（$1 減免）"],
             [/(\d+) GB included Codespaces storage/, "$1 GB 程式碼空間儲存"],
             [/(\d+) included Codespaces core hours/, "$1 程式碼空間核心小時數"],
             [/(\d+) requests/, "$1 請求"],
-            [/Cost calculated based on (\d+) Spark premium requests? that exceed the premium request usage included with your Copilot licenses./, "根據您的 Copilot 許可證中包含的高階請求使用量，計算出 $1 個超出部分的 Spark 高階請求費用。"],
+            [/Cost calculated based on (\d+) Spark premium requests? that exceed the premium request usage included with your Copilot licenses./, "根據您的 Copilot 授權中包含的高階請求使用量，計算出 $1 個超出部分的 Spark 高階請求費用。"],
             [/^Cost calculated based on (\d+(?:,\d{3})*(?:\.\d+)?) Spark AI credits that exceed the AI credits usage included with your Copilot licenses\.$/, "費用根據超出 Copilot 許可所含額度的 $1 個 Spark AI 額度計算。"],
             [/^(\$\d+(?:,\d{3})*(?:\.\d{2})?) off per month$/, "每月減免 $1"],
 
@@ -5229,11 +5229,11 @@ defineI18nPage(I18N["zh-TW"], "settings/billing", () => ({ // 設定 - 帳單和
         // [/The plan change was successful. @([^ ]+) has been updated to the pro yearly plan./, "計劃變更成功。@$1 已更新為專業版年度計費。"],
         // [/The plan change was successful. @([^ ]+) has been updated to the pro monthly plan./, "計劃變更成功。@$1 已更新為專業版月度計費。"],
         // [/We're preparing your report! We’ll send an email to ([^@]+@[^\n]+) when it’s ready./, "我們正在準備您的報告！就緒後，我們將傳送電子郵件至 $1。"], //頂部提醒
-        // [/Included minutes quota resets? in (\d+) days?./, "包含的分鐘配額將在 $1 天之內重置"],
-        // [/Data transfer quota resets? in (\d+) days?./, "資料傳輸配額將在 $1 天之內重置"],
+        // [/Included minutes quota resets? in (\d+) days?./, "包含的分鐘配額將在 $1 天之內重設"],
+        // [/Data transfer quota resets? in (\d+) days?./, "資料傳輸配額將在 $1 天之內重設"],
         // //[/Included minutes quota resets/, ""],
-        // [/Included quotas resets? in (\d+) days?./, "包含的配額將在 $1 天之內重置"],
-        // [/Bandwidth quota resets? in (\d+) days?./, "頻寬使用配額將在 $1 天之內重置"],
+        // [/Included quotas resets? in (\d+) days?./, "包含的配額將在 $1 天之內重設"],
+        // [/Bandwidth quota resets? in (\d+) days?./, "頻寬使用配額將在 $1 天之內重設"],
         // [/In addition to your personal account, you manage (\d+) organizations?./, "除了您的個人帳戶之外，您還管理 $1 個組織。"],
         // [/Leaving it at (\$\d+\.\d{2}) will avoid any extra expenses/, "將其限制在 $1 美元將避免任何額外的費用。"],
         // [/isn’t a GitHub member/, "不是 GitHub 成員"], // 組織設定
@@ -5331,7 +5331,7 @@ defineI18nPage(I18N["zh-TW"], "settings/education/benefits", () => ({  // 設定
         "GitHub Education": "GitHub 教育",
 
         "Free GitHub developer resources for students and teachers": "為學生和教師提供免費的 GitHub 開發者資源",
-            "Get Copilot for free, 180 monthly Codespaces hours for cloud coding, unlimited private repositories with GitHub Pro or Team, and dozens of premium tools in the Student Developer Pack.": "免費使用 Copilot，獲取每月 180 小時的程式碼空間雲端編碼時長、GitHub Pro 或 Team 提供的無限私有儲存庫，以及學生開發者禮包中的數十款高階工具。",
+            "Get Copilot for free, 180 monthly Codespaces hours for cloud coding, unlimited private repositories with GitHub Pro or Team, and dozens of premium tools in the Student Developer Pack.": "免費使用 Copilot，獲取每月 180 小時的程式碼空間雲端編碼時長、GitHub Pro 或 Team 提供的無限私人儲存庫，以及學生開發者禮包中的數十款高階工具。",
 
         "Education Benefits": "教育福利",
             "Complete a teacher or student application to unlock tools and resources for your educational journey.": "完成教師或學生申請，解鎖教育旅程所需的工具和資源。",
@@ -5349,15 +5349,15 @@ defineI18nPage(I18N["zh-TW"], "settings/education/benefits", () => ({  // 設定
 
                         "What is the name of your school? *": "學校名稱 *",
                             "If your school is not listed, then enter the full school name and continue. You will be asked to provide further information about your school on the next page. A minimum of two characters is required to find your school.": "如果您的學校未在列表中，請輸入完整的學校名稱並繼續。下一頁將要求您提供有關學校的更多資訊。查詢學校至少需要輸入兩個字元。",
-                            // 提醒設定學校郵箱
+                            // 提醒設定學校電子郵件信箱
                                 "We require applicants of": "我們要求申請者",
                                 "to use one of these school-issues email addresses to apply:": "使用以下學校發放的電子郵件信箱地址進行申請：",
                                 "add and verify your": "新增並驗證您的",
                                 "school-issued email address": "學校發放的電子郵件信箱地址",
-                                "in your account settings -- or a contact email if you do not have one. Once your email is verified, you can try applying again.": "在您的帳戶設定中——若未設定郵箱，請填寫聯絡郵箱。郵箱驗證通過後，即可重新嘗試申請。",
+                                "in your account settings -- or a contact email if you do not have one. Once your email is verified, you can try applying again.": "在您的帳戶設定中——若未設定電子郵件信箱，請填寫聯絡電子郵件信箱。電子郵件信箱驗證通過後，即可重新嘗試申請。",
 
-                        "What is your school email address?": "教育郵箱地址",
-                            "Have a different email address you use with your school?": "您是否有其他在校使用的電子電子郵件地址？",
+                        "What is your school email address?": "教育電子郵件地址",
+                            "Have a different email address you use with your school?": "您是否有其他在校使用的電子郵件地址？",
                             "Add it here.": "新增",
 
                         "You have verified the email address": "您已驗證郵件",
@@ -5378,7 +5378,7 @@ defineI18nPage(I18N["zh-TW"], "settings/education/benefits", () => ({  // 設定
                         "Poor": "無效",
                             "proof types are unlikely to be acceptable.": "的證明型別通常無法被接受。",
 
-                        "There was an error creating the discount request. Errors: Discount request could not be created. Discount request errors: School email must be verified on your GitHub account": "建立折扣請求時出錯。錯誤資訊：無法建立折扣請求。折扣請求錯誤：學校郵箱必須在您的 GitHub 帳戶中完成驗證",
+                        "There was an error creating the discount request. Errors: Discount request could not be created. Discount request errors: School email must be verified on your GitHub account": "建立折扣請求時出錯。錯誤資訊：無法建立折扣請求。折扣請求錯誤：學校電子郵件信箱必須在您的 GitHub 帳戶中完成驗證",
 
                 "Application Type:": "申請型別：",
 
@@ -5388,13 +5388,13 @@ defineI18nPage(I18N["zh-TW"], "settings/education/benefits", () => ({  // 設定
                     "Expires in almost 2 years": "有效期大約 2年",
                     "Your academic status has been verified. Congratulations!": "您的學術狀態已驗證。恭喜！",
                     "Your academic benefits, including Partner offers, will become available after 72 hours of your verification.": "您的學術福利，包括合作伙伴優惠，將在您資格稽核通過後的 72 小時內生效。",
-                    "Once the benefits become available, you will be able to access the Students Developer Pack offers": "權益生效後，您將可以訪問學生開發者禮包優惠在",
-                    "To redeem your Copilot Pro coupon, please sign up via this": "要兌換您的 Copilot Pro 優惠券，請訪問此",
+                    "Once the benefits become available, you will be able to access the Students Developer Pack offers": "權益生效後，您將可以存取學生開發者禮包優惠在",
+                    "To redeem your Copilot Pro coupon, please sign up via this": "要兌換您的 Copilot Pro 優惠券，請存取此",
                     "link": "連結",
                     "We hope you enjoy your GitHub Education benefits.": "希望您享受 GitHub 教育權益。",
                 // 結束
                     "Congratulations! Your application has been approved and the coupon code has been applied to your account.": "恭喜！您的申請已獲批准，優惠碼已成功應用到您的帳戶。",
-                    "Please visit the": "請訪問",
+                    "Please visit the": "請存取",
                     "Developer Pack": "開發者包",
                     "page to view your benefits.": "頁面檢視您的權益。",
                 "Your benefits will expire on": "您的福利過期時間：",
@@ -5405,7 +5405,7 @@ defineI18nPage(I18N["zh-TW"], "settings/education/benefits", () => ({  // 設定
 
                     "Please complete your": "請完善您的",
                     "GitHub billing information": "GitHub 帳單資訊",
-                    "with your full name exactly as it appears in your academic affiliation document. You do not have to add a payment method. You may need to log out and log back in to GitHub before reapplying. If you have only a single legal name, enter it in both the first and last name fields.": "，並確保其中的姓名與您學籍證明檔案中的姓名完全一致。您無需新增支付方式。您可能需要先登出 GitHub，然後重新登入後再申請。如果您只有一個法定姓名，請在名字和姓氏欄位中填寫相同的姓名。",
+                    "with your full name exactly as it appears in your academic affiliation document. You do not have to add a payment method. You may need to log out and log back in to GitHub before reapplying. If you have only a single legal name, enter it in both the first and last name fields.": "，並確保其中的姓名與您學籍證明檔案中的姓名完全一致。您無需新增付款方式。您可能需要先登出 GitHub，然後重新登入後再申請。如果您只有一個法定姓名，請在名字和姓氏欄位中填寫相同的姓名。",
 
                     "You are unlikely to be verified until you have completed your": "在您用學籍證明檔案上的全名完善",
                     "GitHub user profile": "GitHub 使用者資料",
@@ -5434,29 +5434,29 @@ defineI18nPage(I18N["zh-TW"], "settings/emails", () => ({ // 設定 - 電子郵�
                 "You have a single verified email associated with your GitHub account. Add an additional verified email address in case you lose access to your primary email.": "您的 GitHub 帳戶只有一個經過驗證的電子郵件信箱。新增另一個經過驗證的電子郵件信箱地址吧，那樣即使主電子郵件信箱無法使用也不要緊。",
             // 頂部提示資訊
                 "Emails you can use to sign in to your account. Verified emails can be used as the author or committer addresses for web-based Git operations, e.g. edits and merges.":"可用於登入帳戶的電子郵件信箱。經過驗證的電子郵件信箱可以用作基於網頁的 Git 操作（如編輯和合併）的作者或提交者地址。",
-            // [/Emails you can use to sign in to your account. Your emails will not be used as the 'from' address for web-based Git operations, e.g. edits and merges. All web-based Git operations will be linked to ([^@]+@users.noreply.github.com)/, "可用於登入帳戶的電子郵件信箱。這些郵箱不會用作基於網頁的 Git 操作（如編輯和合併）的 “發件人” 地址。所有基於網頁的 Git 操作都將關聯至 $1。"],
+            // [/Emails you can use to sign in to your account. Your emails will not be used as the 'from' address for web-based Git operations, e.g. edits and merges. All web-based Git operations will be linked to ([^@]+@users.noreply.github.com)/, "可用於登入帳戶的電子郵件信箱。這些電子郵件信箱不會用作基於網頁的 Git 操作（如編輯和合併）的 “發件人” 地址。所有基於網頁的 Git 操作都將關聯至 $1。"],
 
             "Primary": "主帳戶",
                 "Backup": "備用",
                 "This email address is the default for GitHub notifications, such as replies to issues, pull requests, and similar activity.": "此電子郵件信箱地址是 GitHub 通知的預設地址，例如對議題、提取要求和類似活動的回覆。",
-                // [/Manage email/, "管理郵箱地址"],
+                // [/Manage email/, "管理電子郵件地址"],
                 "Manage email preferences": "管理電子郵件首選項",
                 "Resend verification email": "重新發送驗證郵件",
                 // 刪除按鈕 提醒資訊
-                    "Are you sure you want to remove this email from your account? Once removed, commits attributed to this email address will no longer be associated with your account.": "您確定要從帳戶中移除此郵箱嗎？移除後，該郵箱地址關聯的提交記錄將不再與您的帳戶關聯。。",
-                    "Are you sure you want to remove this email from your account? Once removed, commits attributed to this email address will no longer be associated with your account. One of your other emails will become your primary address.": "您確定要從帳戶中移除此郵箱嗎？移除後，該郵箱地址關聯的提交記錄將不再與您的帳戶關聯。您其他郵箱中的一個將自動成為主要地址。",
+                    "Are you sure you want to remove this email from your account? Once removed, commits attributed to this email address will no longer be associated with your account.": "您確定要從帳戶中移除此電子郵件信箱嗎？移除後，該電子郵件地址關聯的提交記錄將不再與您的帳戶關聯。。",
+                    "Are you sure you want to remove this email from your account? Once removed, commits attributed to this email address will no longer be associated with your account. One of your other emails will become your primary address.": "您確定要從帳戶中移除此電子郵件信箱嗎？移除後，該電子郵件地址關聯的提交記錄將不再與您的帳戶關聯。您其他電子郵件信箱中的一個將自動成為主要地址。",
                     "At least one email is required.": "至少需要一個電子郵件信箱。",
                     "At least one verified email is required.": "至少需要一個已驗證的電子郵件信箱。",
                     // 頂部提醒
-                        // [/Removed email ([^@]+@[^\n]+) from your account./, "已將郵箱 $1 從您的帳戶中移除。"],
+                        // [/Removed email ([^@]+@[^\n]+) from your account./, "已將電子郵件信箱 $1 從您的帳戶中移除。"],
 
             "Add email address": "新增電子郵件信箱",
                 "Email address": "電子郵件信箱",
                     // 頂部提醒
-                        // [/We sent a verification email to ([^@]+@[^\s]+)\. Please follow the instructions in it\./, "我們已向 $1 傳送了驗證郵件，請登入郵箱已完成驗證。"],
+                        // [/We sent a verification email to ([^@]+@[^\s]+)\. Please follow the instructions in it\./, "我們已向 $1 傳送了驗證郵件，請登入電子郵件信箱已完成驗證。"],
 
             "Primary email address": "主電子郵件信箱",
-                "Select an email to be used for account-related notifications and can be used for password reset.": "選擇用於帳戶相關通知的電子電子郵件地址，並可用於密碼重置。",
+                "Select an email to be used for account-related notifications and can be used for password reset.": "選擇用於帳戶相關通知的電子郵件地址，並可用於密碼重設。",
                 // 頂部提醒
                     "Your primary email was changed to": "您的主電子郵件信箱已更改為",
                     ". Your default notification email address is still set to": "。您的預設通知電子郵件信箱仍然設定為",
@@ -5464,13 +5464,13 @@ defineI18nPage(I18N["zh-TW"], "settings/emails", () => ({ // 設定 - 電子郵�
                     "Yes, update my notification email": "是的，更新我的通知電子郵件信箱",
 
             "Backup email address": "備用電子郵件信箱",
-                "Your backup GitHub email address will be used as an additional destination for security-relevant account notifications and can also be used for password resets.": "您的備用 GitHub 電子郵件信箱將用作接收帳戶安全相關通知的額外方式，也可以用於密碼重置。",
+                "Your backup GitHub email address will be used as an additional destination for security-relevant account notifications and can also be used for password resets.": "您的備用 GitHub 電子郵件信箱將用作接收帳戶安全相關通知的額外方式，也可以用於密碼重設。",
                     "Allow all verified emails": "允許所有已驗證的電子郵件信箱",
                         // 頂部提醒
-                            "All verified emails can now be used for password resets.": "所有已驗證的電子郵件信箱現在均可用於密碼重置。",
+                            "All verified emails can now be used for password resets.": "所有已驗證的電子郵件信箱現在均可用於密碼重設。",
                     "Only allow primary email": "僅允許主電子郵件信箱",
                         // 頂部提醒
-                            "Only your primary email address can now be used for password resets.": "現在只有您的主電子郵件信箱可用於密碼重置。",
+                            "Only your primary email address can now be used for password resets.": "現在只有您的主電子郵件信箱可用於密碼重設。",
 
             "Keep my email addresses private": "保持我的電子郵件信箱地址的私密性",
                 "We’ll remove your public profile email and use": "我們將刪除您的公開個人資料中的電子郵件信箱，並使用",
@@ -5481,7 +5481,7 @@ defineI18nPage(I18N["zh-TW"], "settings/emails", () => ({ // 設定 - 電子郵�
                 "On": "啟用",
 
                 // 頂部提醒
-                    "Your primary email address is now public. To select which email to display on your profile, visit": "您的主電子郵件信箱地址現已公開。要選擇在您的個人資料中顯示哪個電子郵件信箱，請訪問",
+                    "Your primary email address is now public. To select which email to display on your profile, visit": "您的主電子郵件信箱地址現已公開。要選擇在您的個人資料中顯示哪個電子郵件信箱，請存取",
                     "profile settings.": "個人資料設定。",
                     "Your primary email address is now private. If you previously made your email public, we’ve removed it from your profile.": "您的主電子郵件信箱地址現已設為私密。如果您以前公開過您的電子郵件信箱，我們已經從您的個人資料中刪除了它。",
 
@@ -5504,26 +5504,26 @@ defineI18nPage(I18N["zh-TW"], "settings/emails", () => ({ // 設定 - 電子郵�
 
     },
     "regexp": [ // 正規表示式翻譯
-        [/Emails you can use to sign in to your account. Your emails will not be used as the 'from' address for web-based Git operations, e.g. edits and merges. All web-based Git operations will be linked to ([^@]+@users.noreply.github.com)./, "可用於登入帳戶的電子郵件信箱。該郵箱不會用作基於網頁的 Git 操作（如編輯和合併）的 “發件人” 地址。所有基於網頁的 Git 操作都將關聯至 $1。"],
-        [/Manage email/, "管理郵箱地址"],
-        [/We sent a verification email to ([^@]+@[^\s]+)\. Please follow the instructions in it\./, "我們已向 $1 傳送了驗證郵件，請登入郵箱已完成驗證。"],
+        [/Emails you can use to sign in to your account. Your emails will not be used as the 'from' address for web-based Git operations, e.g. edits and merges. All web-based Git operations will be linked to ([^@]+@users.noreply.github.com)./, "可用於登入帳戶的電子郵件信箱。該電子郵件信箱不會用作基於網頁的 Git 操作（如編輯和合併）的 “發件人” 地址。所有基於網頁的 Git 操作都將關聯至 $1。"],
+        [/Manage email/, "管理電子郵件地址"],
+        [/We sent a verification email to ([^@]+@[^\s]+)\. Please follow the instructions in it\./, "我們已向 $1 傳送了驗證郵件，請登入電子郵件信箱已完成驗證。"],
         [/Your primary email was changed to ([^@]+@[^\n]+)\./, "您的主電子郵件信箱已更改為 $1"],
         [/Subscription preferences for ([^@]+@[^\n]+)/, "$1 的訂閱偏好"],
-        [/Removed email ([^@]+@[^\n]+) from your account./, "已將郵箱 $1 從您的帳戶中移除。"],
+        [/Removed email ([^@]+@[^\n]+) from your account./, "已將電子郵件信箱 $1 從您的帳戶中移除。"],
     ],
     "title": {
         "static": {
-            "Email settings": "郵箱設定",
+            "Email settings": "電子郵件信箱設定",
         },
     },
 }));
 
-defineI18nPage(I18N["zh-TW"], "settings/security", () => ({ // 設定 - 密碼和身份身份驗證
+defineI18nPage(I18N["zh-TW"], "settings/security", () => ({ // 設定 - 密碼和身分身分驗證
     "static": { // 靜態翻譯
         ...I18N["zh-TW"]["settings-menu"]["static"],
         ...I18N["zh-TW"]["confirm-access"]["static"],
 
-        // 密碼和身份身份驗證 - 帳戶安全 https://github.com/settings/security
+        // 密碼和身分身分驗證 - 帳戶安全 https://github.com/settings/security
             "Change password": "更改密碼",
             "Old password": "舊密碼",
             "New password": "新密碼",
@@ -5536,8 +5536,8 @@ defineI18nPage(I18N["zh-TW"], "settings/security", () => ({ // 設定 - 密碼�
             "and a lowercase letter": "和小寫字母",
             "Password is too short (minimum is 8 characters)": "密碼太短（最少8個字元）",
             "Password is too short (minimum is 8 characters), needs at least 1 lowercase letter, and is in a list of passwords commonly used on other websites": "密碼太短（最少8個字元），至少需要1個小寫字母，而且已在其他網站常用密碼列表中",
-            "Password is too short (minimum is 8 characters), needs at least 1 lowercase letter, cannot include your login, and is in a list of passwords commonly used on other websites": "密碼太短（最少為8個字元），至少需要1個小寫字母，而且不能包括您的登入名，以及在其他網站常用的密碼列表中。",
-            "Password is too short (minimum is 8 characters), needs at least 1 number, cannot include your login, and is in a list of passwords commonly used on other websites": "密碼太短（最少8個字元），需要至少1個數字，不能包含您的登入名，以及在其他網站常用的密碼列表中",
+            "Password is too short (minimum is 8 characters), needs at least 1 lowercase letter, cannot include your login, and is in a list of passwords commonly used on other websites": "密碼太短（最少為8個字元），至少需要1個小寫字母，而且不能包括您的登入名稱，以及在其他網站常用的密碼列表中。",
+            "Password is too short (minimum is 8 characters), needs at least 1 number, cannot include your login, and is in a list of passwords commonly used on other websites": "密碼太短（最少8個字元），需要至少1個數字，不能包含您的登入名稱，以及在其他網站常用的密碼列表中",
             "Password is too short (minimum is 8 characters) and is in a list of passwords commonly used on other websites": "密碼太短（最少為8個字元），而且已在其他網站常用的密碼列表中。",
             "Password needs at least 1 lowercase letter and is in a list of passwords commonly used on other websites": "密碼需要至少 1 個小寫字母，而且已在其他網站常用的密碼列表中",
             "Password is in a list of passwords commonly used on other websites": "密碼在其他網站常用的密碼列表中",
@@ -5549,12 +5549,12 @@ defineI18nPage(I18N["zh-TW"], "settings/security", () => ({ // 設定 - 密碼�
 
             "Passkeys": "通行金鑰",
                 "Passwordless sign-in with passkeys": "使用通行金鑰進行無密碼登入",
-                "Passkeys are webauthn credentials that validate your identity using touch, facial recognition, a device password, or a PIN. They can be used as a password replacement or as a 2FA method. Passkeys can be used for sign-in as a simple and secure alternative to your password and two-factor credentials.": "通行金鑰是一種 WebAuthn 憑證，可以使用觸控、面部識別、裝置密碼或 PIN 碼驗證您的身份。它們可以作為密碼替代品或作為雙因素身份驗證（2FA）方法使用。通行金鑰可以作為一種簡單且安全的替代方式用於登入，替代您的密碼和雙因素身份驗證憑證。",
+                "Passkeys are webauthn credentials that validate your identity using touch, facial recognition, a device password, or a PIN. They can be used as a password replacement or as a 2FA method. Passkeys can be used for sign-in as a simple and secure alternative to your password and two-factor credentials.": "通行金鑰是一種 WebAuthn 憑證，可以使用觸控、面部識別、裝置密碼或 PIN 碼驗證您的身分。它們可以作為密碼替代品或作為雙重身分驗證（2FA）方法使用。通行金鑰可以作為一種簡單且安全的替代方式用於登入，替代您的密碼和雙重身分驗證憑證。",
                 "This browser or device does not fully support passkeys - you may be able to use a passkey from another device.": "此瀏覽器或裝置不完全支援通行金鑰 - 您可以嘗試使用來自其他裝置的通行金鑰。",
                 "This browser or device is reporting partial passkey support, but you may be able to use a passkey from a nearby device.": "此瀏覽器或裝置不完全支援通行金鑰 - 您可以嘗試使用來自其他裝置的通行金鑰。",
                 "Add a passkey": "新增通行金鑰",
 
-                "Passkeys are webauthn credentials that validate your identity using touch, facial recognition, a device password, or a PIN. They can be used as a password replacement or as a 2FA method.": "通行金鑰是一種 WebAuthn 憑證，可以使用觸控、面部識別、裝置密碼或 PIN 碼驗證您的身份。它們可以作為密碼替代品或作為雙因素身份驗證（2FA）方法使用。",
+                "Passkeys are webauthn credentials that validate your identity using touch, facial recognition, a device password, or a PIN. They can be used as a password replacement or as a 2FA method.": "通行金鑰是一種 WebAuthn 憑證，可以使用觸控、面部識別、裝置密碼或 PIN 碼驗證您的身分。它們可以作為密碼替代品或作為雙重身分驗證（2FA）方法使用。",
                 "Learn more about passkeys": "瞭解更多關於通行金鑰的資訊",
 
                 "Your passkeys": "您的通行金鑰",
@@ -5572,11 +5572,11 @@ defineI18nPage(I18N["zh-TW"], "settings/security", () => ({ // 設定 - 密碼�
                 "1 account connected": "已連線 1 個帳戶",
                 "Google sign in method dropdown": "Google 登入方法下拉選單",
 
-            // 雙因素身份驗證
+            // 雙重身分驗證
                 // 頂部提醒
-                    "You can now manage your two-factor authentication methods from this page.": "您現在可以從此頁面管理您的雙因素身份驗證方法。",
-                    "Two-factor authentication successfully disabled.": "成功停用雙因素身份驗證。",
-                    "SMS/Text message successfully configured.": "簡訊/文本資訊設定成功。",
+                    "You can now manage your two-factor authentication methods from this page.": "您現在可以從此頁面管理您的雙重身分驗證方法。",
+                    "Two-factor authentication successfully disabled.": "成功停用雙重身分驗證。",
+                    "SMS/Text message successfully configured.": "簡訊/文字資訊設定成功。",
                     "Authenticator app successfully reconfigured.": "驗證器重設定成功。",
 
             "Sign in methods": "登入方式",
@@ -5593,58 +5593,58 @@ defineI18nPage(I18N["zh-TW"], "settings/security", () => ({ // 設定 - 密碼�
                 // Apple
                     "Sign in with your Apple account": "使用 Apple 帳戶登入",
 
-            "Two-factor authentication": "雙因素身份驗證",
-                "Two-factor authentication is not enabled yet.": "尚未啟用雙因素身份驗證。",
-                "Enable two-factor authentication": "啟用雙因素身份驗證",
+            "Two-factor authentication": "雙重身分驗證",
+                "Two-factor authentication is not enabled yet.": "尚未啟用雙重身分驗證。",
+                "Enable two-factor authentication": "啟用雙重身分驗證",
 
-                "Because of your contributions on GitHub, two-factor authentication is required for your account. Thank you for helping keep the ecosystem safe!": "基於您在 GitHub 上的貢獻，您的帳戶需要雙因素身份驗證。感謝您幫助維護生態系統安全！",
+                "Because of your contributions on GitHub, two-factor authentication is required for your account. Thank you for helping keep the ecosystem safe!": "基於您在 GitHub 上的貢獻，您的帳戶需要雙重身分驗證。感謝您幫助維護生態系統安全！",
                 "Because of your contributions on GitHub, two-factor authentication will be required for your account starting": "基於您在 GitHub 上的貢獻，從",
-                ". Thank you for helping keep the ecosystem safe!": " 開始，您的帳戶將需要雙因素身份驗證，感謝您幫助維護生態系統的安全！",
-                "Learn more about our two-factor authentication initiative": "瞭解更多關於我們的雙因素身份驗證的倡議",
+                ". Thank you for helping keep the ecosystem safe!": " 開始，您的帳戶將需要雙重身分驗證，感謝您幫助維護生態系統的安全！",
+                "Learn more about our two-factor authentication initiative": "瞭解更多關於我們的雙重身分驗證的倡議",
 
-                "Two-factor authentication adds an additional layer of security to your account by requiring more than just a password to sign in.": "雙因素身份驗證不僅僅要求密碼登入，還為您的帳戶增加了一層額外的安全性。",
-                "Learn more about two-factor authentication": "瞭解更多關於雙因素身份驗證的資訊",
+                "Two-factor authentication adds an additional layer of security to your account by requiring more than just a password to sign in.": "雙重身分驗證不僅僅要求密碼登入，還為您的帳戶增加了一層額外的安全性。",
+                "Learn more about two-factor authentication": "瞭解更多關於雙重身分驗證的資訊",
 
 
                 "Enable": "啟用",
                 "Enabled": "啟用",
-                    "Two-factor authentication is required for at least one organization or enterprise account you're affiliated with.": "至少有一個您所屬的組織或企業帳戶需要進行雙因素身份驗證。",
+                    "Two-factor authentication is required for at least one organization or enterprise account you're affiliated with.": "至少有一個您所屬的組織或企業帳戶需要進行雙重身分驗證。",
                 "Disable": "停用",
 
             "Preferred 2FA method": "首選 2FA 方法",
-                "Set your preferred method to use for two-factor authentication when signing into GitHub.": "設定登入 GitHub 時用於雙因素身份驗證的首選方法。",
-                "Passkeys should be used primarily for standalone, password-less authentication.":"通行金鑰應主要用於獨立的無密碼身份驗證。",
+                "Set your preferred method to use for two-factor authentication when signing into GitHub.": "設定登入 GitHub 時用於雙重身分驗證的首選方法。",
+                "Passkeys should be used primarily for standalone, password-less authentication.":"通行金鑰應主要用於獨立的無密碼身分驗證。",
 
-            "Two-factor methods": "雙因素身份驗證方式",
+            "Two-factor methods": "雙重身分驗證方式",
                 "Configured": "已設定",
 
-                "Authenticator app": "身份驗證器應用",
-                    "Use an authentication app or browser extension to get two-factor authentication codes when prompted.": "在出現提示時，使用身份驗證器應用或瀏覽器擴充套件獲取雙因素身份驗證碼。",
-                    "Use an authentication app or browser extension to generate one-time codes.": "使用身份驗證應用或瀏覽器擴充套件生成一次性程式碼。",
+                "Authenticator app": "身分驗證器應用",
+                    "Use an authentication app or browser extension to get two-factor authentication codes when prompted.": "在出現提示時，使用身分驗證器應用或瀏覽器擴充套件獲取雙重身分驗證碼。",
+                    "Use an authentication app or browser extension to generate one-time codes.": "使用身分驗證應用或瀏覽器擴充套件生成一次性程式碼。",
 
-                    "Manage Authenticator app": "管理身份驗證器應用",
+                    "Manage Authenticator app": "管理身分驗證器應用",
 
-                    "Authenticator apps and browser extensions like": "身份驗證器應用和瀏覽器擴充套件，例如",
-                    ", etc. generate one-time passwords that are used as a second factor to verify your identity when prompted during sign-in.": "等生成一次性密碼，在登入過程中出現提示時用作第二驗證因素來驗證您的身份。",
+                    "Authenticator apps and browser extensions like": "身分驗證器應用和瀏覽器擴充套件，例如",
+                    ", etc. generate one-time passwords that are used as a second factor to verify your identity when prompted during sign-in.": "等生成一次性密碼，在登入過程中出現提示時用作第二驗證因素來驗證您的身分。",
 
-                    "Scan the QR code": "掃描二維碼",
-                    "Re-scan the QR code": "重新掃描二維碼",
-                    "Use an authenticator app or browser extension to scan.": "請使用身份驗證器應用或瀏覽器擴充套件進行掃描。",
+                    "Scan the QR code": "掃描QR 碼",
+                    "Re-scan the QR code": "重新掃描QR 碼",
+                    "Use an authenticator app or browser extension to scan.": "請使用身分驗證器應用或瀏覽器擴充套件進行掃描。",
                     "Learn more about enabling 2FA": "瞭解更多關於啟用 2FA 的資訊",
 
                     "Unable to scan? You can use the": "無法掃描？您可以使用",
                     "setup key": "設定金鑰",
-                    "to manually configure your authenticator app.": "手動設定您的身份驗證器應用。",
-                        "Your two-factor secret": "您的雙因素金鑰",
+                    "to manually configure your authenticator app.": "手動設定您的身分驗證器應用。",
+                        "Your two-factor secret": "您的雙重金鑰",
 
-                    "Verify the code from the app": "驗證來自身份驗證器應用的驗證碼",
-                    "Two-factor code verification failed. Please try again.": "雙因素身份驗證碼驗證失敗。請重試。",
+                    "Verify the code from the app": "驗證來自身分驗證器應用的驗證碼",
+                    "Two-factor code verification failed. Please try again.": "雙重身分驗證碼驗證失敗。請重試。",
 
                 "SMS/Text message": "簡訊/文字資訊",
                     "Manage SMS/Text message": "管理簡訊/文字資訊",
                     "Less secure": "不安全",
 
-                    "Get one-time codes sent to your phone via SMS to complete authentication requests. We strongly advise against using SMS because it is susceptible to interception, does not provide resistance against phishing attacks, and deliverability can be unreliable. It is recommended to use an Authenticator app instead of SMS.": "通過簡訊向您的手機送達一次性驗證碼，以完成身份驗證請求。我們強烈建議不要使用簡訊，因為簡訊容易受到攔截，無法抵禦釣魚攻擊，且送達率可能不可靠。建議使用身份驗證器應用代替簡訊。",
+                    "Get one-time codes sent to your phone via SMS to complete authentication requests. We strongly advise against using SMS because it is susceptible to interception, does not provide resistance against phishing attacks, and deliverability can be unreliable. It is recommended to use an Authenticator app instead of SMS.": "通過簡訊向您的手機送達一次性驗證碼，以完成身分驗證請求。我們強烈建議不要使用簡訊，因為簡訊容易受到攔截，無法抵禦釣魚攻擊，且送達率可能不可靠。建議使用身分驗證器應用代替簡訊。",
 
                     "Get authentication codes by SMS on your mobile phone when signing into GitHub. Make sure that": "登入 GitHub 時通過手機簡訊獲取驗證碼。確保",
                     "your country or region is supported": "支援您的國家/地區",
@@ -5660,7 +5660,7 @@ defineI18nPage(I18N["zh-TW"], "settings/security", () => ({ // 設定 - 密碼�
                     "Sent. It may take a minute for the SMS to arrive.": "已傳送。簡訊可能需要一分鐘時間才能送達。",
                     "Verify the code sent to your phone": "驗證傳送到您手機的驗證碼",
 
-                    // [/We strongly advise against using SMS because it is susceptible to interception, does not provide resistance against phishing attacks, and deliverability can be unreliable. Instead, we recommend configuring an authenticator app and disabling SMS as a 2FA method. You will receive one-time codes at this phone number:/, "我們強烈建議不要使用簡訊，因為簡訊容易受到攔截，無法抵禦釣魚攻擊，而且送達率可能不可靠。相反，我們建議設定一個身份驗證器應用，並停用簡訊作為雙因素身份驗證。您將通過以下電話號碼收到一次性驗證碼："], // 已設定簡訊/文字資訊
+                    // [/We strongly advise against using SMS because it is susceptible to interception, does not provide resistance against phishing attacks, and deliverability can be unreliable. Instead, we recommend configuring an authenticator app and disabling SMS as a 2FA method. You will receive one-time codes at this phone number:/, "我們強烈建議不要使用簡訊，因為簡訊容易受到攔截，無法抵禦釣魚攻擊，而且送達率可能不可靠。相反，我們建議設定一個身分驗證器應用，並停用簡訊作為雙重身分驗證。您將通過以下電話號碼收到一次性驗證碼："], // 已設定簡訊/文字資訊
 
                     // 頂部提醒
                         "SMS/Text message successfully disabled.": "簡訊/文字訊息已成功停用。",
@@ -5677,26 +5677,26 @@ defineI18nPage(I18N["zh-TW"], "settings/security", () => ({ // 設定 - 密碼�
                     "Try again": "請重試",
 
                 "GitHub Mobile": "GitHub Mobile",
-                    "GitHub Mobile can be used for two-factor authentication by installing the GitHub Mobile app and signing in to your account.": "通過安裝 GitHub Mobile 應用並登入帳戶，可以使用 GitHub Mobile 來進行雙因素身份驗證。",
+                    "GitHub Mobile can be used for two-factor authentication by installing the GitHub Mobile app and signing in to your account.": "通過安裝 GitHub Mobile 應用並登入帳戶，可以使用 GitHub Mobile 來進行雙重身分驗證。",
                     "Manage GitHub Mobile": "管理 GitHub Mobile",
 
-                    // [/(\d+) devices?/, "$1 裝置"], // 設定--> 密碼和身份驗證頁
+                    // [/(\d+) devices?/, "$1 裝置"], // 設定--> 密碼和身分驗證頁
                     "Show": "顯示",
 
             "Recovery options": "恢復選項",
-                "Your two-factor authentication recovery codes have not been downloaded or printed in the last one year. Make sure your recovery codes are up-to-date by viewing and downloading or printing them again.": "您的雙因素身份驗證恢復碼在過去一年中未被下載或列印。請通過檢視並再次下載或列印恢復碼，確保您的恢復碼是最新的。",
+                "Your two-factor authentication recovery codes have not been downloaded or printed in the last one year. Make sure your recovery codes are up-to-date by viewing and downloading or printing them again.": "您的雙重身分驗證復原碼在過去一年中未被下載或列印。請通過檢視並再次下載或列印復原碼，確保您的復原碼是最新的。",
 
-                "Recovery codes": "恢復碼",
-                    "Recovery codes can be used to access your account in the event you lose access to your device and cannot receive two-factor authentication codes.": "恢復碼可用於在您無法訪問裝置且無法接收雙因素身份驗證碼的情況下訪問您的帳戶。",
+                "Recovery codes": "復原碼",
+                    "Recovery codes can be used to access your account in the event you lose access to your device and cannot receive two-factor authentication codes.": "復原碼可用於在您無法存取裝置且無法接收雙重身分驗證碼的情況下存取您的帳戶。",
                     "Viewed": "已檢視",
 
     },
     "regexp": [ // 正規表示式翻譯
-        [/(\d+) devices?/, "$1 個裝置"], // 設定--> 密碼和身份驗證頁
-        [/We strongly advise against using SMS because it is susceptible to interception, does not provide resistance against phishing attacks, and deliverability can be unreliable. Instead, we recommend configuring an authenticator app and disabling SMS as a 2FA method. You will receive one-time codes at this phone number:/, "我們強烈建議不要使用簡訊，因為簡訊容易受到攔截，無法抵禦釣魚攻擊，而且送達率可能不可靠。相反，我們建議設定一個身份驗證器應用，並停用簡訊作為雙因素身份驗證。您將通過以下電話號碼收到一次性驗證碼："], // 已設定簡訊/文字資訊
+        [/(\d+) devices?/, "$1 個裝置"], // 設定--> 密碼和身分驗證頁
+        [/We strongly advise against using SMS because it is susceptible to interception, does not provide resistance against phishing attacks, and deliverability can be unreliable. Instead, we recommend configuring an authenticator app and disabling SMS as a 2FA method. You will receive one-time codes at this phone number:/, "我們強烈建議不要使用簡訊，因為簡訊容易受到攔截，無法抵禦釣魚攻擊，而且送達率可能不可靠。相反，我們建議設定一個身分驗證器應用，並停用簡訊作為雙重身分驗證。您將通過以下電話號碼收到一次性驗證碼："], // 已設定簡訊/文字資訊
         [/Delete `([^ ]+)` passkey/, "刪除 “$1” 通行金鑰"],
         [/Are you sure you want to delete your `([^ ]+)` passkey?/, "您確定要刪除您的 “$1” 通行金鑰嗎？"],
-        [/(\d+) verified emails? configured/, "已設定 $1 個已驗證的郵箱"],
+        [/(\d+) verified emails? configured/, "已設定 $1 個已驗證的電子郵件信箱"],
         // 1 passkey configured
         [/(\d+) passkeys? configured/, "已設定 $1 個通行金鑰"],
         [/Added (.*) \| Last used (.*)/, (match, p1, p2) => {
@@ -5716,27 +5716,27 @@ defineI18nPage(I18N["zh-TW"], "settings/security", () => ({ // 設定 - 密碼�
 defineI18nPage(I18N["zh-TW"], "settings/auth", () => ({
     "static": { // 靜態翻譯
 
-        // 檢視恢復碼 https://github.com/settings/auth/recovery-codes
+        // 檢視復原碼 https://github.com/settings/auth/recovery-codes
             // 頂部提醒
-                "New two-factor recovery codes successfully generated. Save them in a safe, durable location and discard your previous codes.": "已成功生成新的雙因素身份驗證恢復碼。將它們儲存在安全、耐用的位置，並丟棄以前的恢復碼。", // 生成新恢復碼
+                "New two-factor recovery codes successfully generated. Save them in a safe, durable location and discard your previous codes.": "已成功生成新的雙重身分驗證復原碼。將它們儲存在安全、耐用的位置，並丟棄以前的復原碼。", // 生成新復原碼
 
-            "Two-factor recovery codes": "雙因素身份驗證恢復碼",
-                "Recovery codes can be used to access your account in the event you lose access to your device and cannot receive two-factor authentication codes.": "恢復碼可用於在您無法訪問裝置且無法接收雙因素身份驗證碼的情況下訪問您的帳戶。",
-                "Your two-factor authentication recovery codes have not been downloaded or printed in the last one year. Make sure your recovery codes are up-to-date by downloading or printing them again.": "您的雙因素身份驗證恢復碼在過去一年中沒有下載或列印過。請重新下載或列印恢復程式碼，確保您的恢復程式碼是最新的。",
+            "Two-factor recovery codes": "雙重身分驗證復原碼",
+                "Recovery codes can be used to access your account in the event you lose access to your device and cannot receive two-factor authentication codes.": "復原碼可用於在您無法存取裝置且無法接收雙重身分驗證碼的情況下存取您的帳戶。",
+                "Your two-factor authentication recovery codes have not been downloaded or printed in the last one year. Make sure your recovery codes are up-to-date by downloading or printing them again.": "您的雙重身分驗證復原碼在過去一年中沒有下載或列印過。請重新下載或列印恢復程式碼，確保您的恢復程式碼是最新的。",
 
-            "Recovery codes": "恢復碼",
-                "Keep your recovery codes as safe as your password. We recommend saving them with a password manager such as": "保持您的恢復碼與您的密碼一樣安全。我們建議使用密碼管理器儲存它們，例如",
-                "Keep your recovery codes in a safe spot.": "將您的恢復碼儲存在一個安全的地方。",
-                "These new codes have replaced your old codes. Save them in a safe spot.": "這些新恢復碼已取代您的舊恢復。請將它們儲存在安全的地方。", // 生成新恢復碼
-                "These codes are the last resort for accessing your account in case you lose your password and second factors. If you cannot find these codes, you": "這些恢復碼是在您丟失密碼和第二驗證因素的情況下訪問您帳戶的最後手段。如果您找不到這些恢復碼，您",
+            "Recovery codes": "復原碼",
+                "Keep your recovery codes as safe as your password. We recommend saving them with a password manager such as": "保持您的復原碼與您的密碼一樣安全。我們建議使用密碼管理器儲存它們，例如",
+                "Keep your recovery codes in a safe spot.": "將您的復原碼儲存在一個安全的地方。",
+                "These new codes have replaced your old codes. Save them in a safe spot.": "這些新復原碼已取代您的舊恢復。請將它們儲存在安全的地方。", // 生成新復原碼
+                "These codes are the last resort for accessing your account in case you lose your password and second factors. If you cannot find these codes, you": "這些復原碼是在您丟失密碼和第二驗證因素的情況下存取您帳戶的最後手段。如果您找不到這些復原碼，您",
                 "will": "將",
-                "lose access to your account.": "無法訪問您的帳戶。",
+                "lose access to your account.": "無法存取您的帳戶。",
 
                 "Print": "列印",
 
-            "Generate new recovery codes": "生成新恢復碼",
-                "When you generate new recovery codes, you must download or print the new codes.": "當您生成新恢復碼時，您必須下載或列印新恢復碼。",
-                "Your old codes won't work anymore.": "您的舊恢復碼將失效。",
+            "Generate new recovery codes": "生成新復原碼",
+                "When you generate new recovery codes, you must download or print the new codes.": "當您生成新復原碼時，您必須下載或列印新復原碼。",
+                "Your old codes won't work anymore.": "您的舊復原碼將失效。",
 
             "Back to settings": "返回設定",
     },
@@ -5750,15 +5750,15 @@ defineI18nPage(I18N["zh-TW"], "settings/sessions", () => ({
 
         // 會話詳情 https://github.com/settings/sessions
             "Web sessions": "網路會話",
-            "GitHub Mobile can be used to verify your identity when signing in from a new device and as a two-factor authentication method.": "GitHub Mobile 可用於從新裝置登入時驗證您的身份，並作為一種雙因素身份驗證方法。",
-            "Learn more about authentication with GitHub Mobile.": "瞭解更多關於 GitHub Mobile 身份驗證的資訊。",
+            "GitHub Mobile can be used to verify your identity when signing in from a new device and as a two-factor authentication method.": "GitHub Mobile 可用於從新裝置登入時驗證您的身分，並作為一種雙重身分驗證方法。",
+            "Learn more about authentication with GitHub Mobile.": "瞭解更多關於 GitHub Mobile 身分驗證的資訊。",
             "To get started, install GitHub Mobile for": "首先，安裝 GitHub Mobile 適用於",
             "and sign in to your account.": "並登入您的帳戶。",
 
             "This is a list of devices that have logged into your account. Revoke any sessions that you do not recognize.": "這是已登入您帳戶的裝置列表。 撤銷任何您不認識的會話。",
             "See more": "檢視更多",
             "Your current session": "您當前的會話",
-            "Last accessed on": "最後訪問日期：",
+            "Last accessed on": "最後存取日期：",
             "active": "活躍",
             "stale": "閒置",
 
@@ -5768,8 +5768,8 @@ defineI18nPage(I18N["zh-TW"], "settings/sessions", () => ({
             "your GitHub Mobile app authorization to sign out of all your devices.": "您的 GitHub Mobile 應用授權，以登出您的所有裝置。",
             "Revoke": "撤消",
             "Registered -": "註冊於 -",
-            "Last accessed -": "最後訪問 -",
-            "Never accessed": "從未訪問",
+            "Last accessed -": "最後存取 -",
+            "Never accessed": "從未存取",
             "Last used for authentication -": "最後一次認證 -",
             "Never used": "未使用",
 
@@ -5799,14 +5799,14 @@ defineI18nPage(I18N["zh-TW"], "settings/credentials", () => ({ // 設定 - 憑�
             "Credentials": "憑證",
             "View and manage all the credentials generated or authorized by your personal account.": "檢視和管理您的個人帳戶生成或授權的所有憑證。",
 
-            "Fine-grained personal access tokens": "精細化的個人訪問權杖",
-                "Fine-grained personal access tokens generated by your personal account.": "您的個人帳戶生成的精細化個人訪問權杖。",
-            "Personal access tokens (classic)": "個人訪問權杖（經典）",
-                "Personal access tokens (classic) generated by your personal account.": "您的個人帳戶生成的個人訪問權杖（經典）。",
+            "Fine-grained personal access tokens": "精細化的個人存取權杖",
+                "Fine-grained personal access tokens generated by your personal account.": "您的個人帳戶生成的精細化個人存取權杖。",
+            "Personal access tokens (classic)": "個人存取權杖（經典）",
+                "Personal access tokens (classic) generated by your personal account.": "您的個人帳戶生成的個人存取權杖（經典）。",
             "Authorized OAuth apps": "授權的 OAuth 應用",
-                "OAuth apps that have been authorized to access your account.": "已獲授權訪問您帳戶的 OAuth 應用。",
+                "OAuth apps that have been authorized to access your account.": "已獲授權存取您帳戶的 OAuth 應用。",
             "Authorized GitHub Apps": "授權的 GitHub 應用",
-                "GitHub Apps that have been authorized to access your account.": "已獲授權訪問您帳戶的 GitHub 應用。",
+                "GitHub Apps that have been authorized to access your account.": "已獲授權存取您帳戶的 GitHub 應用。",
             "SSH keys": "SSH 金鑰",
                 "SSH keys associated with your account.": "與您帳戶關聯的 SSH 金鑰。",
     },
@@ -5848,7 +5848,7 @@ defineI18nPage(I18N["zh-TW"], "settings/keys", () => ({ // 設定 - SSH 與 GPG 
             "There are no GPG keys associated with your account.": "沒有與您的帳戶關聯的 GPG 金鑰。",
             "This is a list of GPG keys associated with your account. Remove any keys that you do not recognize.": "這是與您的帳戶相關的 GPG 金鑰的列表。刪除任何您無法識別的金鑰。",
 
-            "Email address:": "電子電子郵件地址：",
+            "Email address:": "電子郵件地址：",
             "Key ID:": "金鑰 ID：",
             "Subkeys:": "子金鑰：",
             "Added": "新增於",
@@ -5970,15 +5970,15 @@ defineI18nPage(I18N["zh-TW"], "settings/organizations", () => ({ // 設定 - 組
     },
     "regexp": [ // 正規表示式翻譯
         [/Turn ([^ ]+) into an organization/, "變更 $1 為組織"],
-        [/You will no longer be able to sign in to ([^ ]+) \(all administrative privileges will be bestowed upon the owners you choose\)/, "您將無法再登入 $1（所有管理許可權都將授予您選擇的所有者）"],
+        [/You will no longer be able to sign in to ([^ ]+) \(all administrative privileges will be bestowed upon the owners you choose\)/, "您將無法再登入 $1（所有管理權限都將授予您選擇的所有者）"],
         [/Any commits and comments credited to ([^ ]+) will no longer be linked to this GitHub account/, "任何歸功於 $1 的提交和留言將不再與此 GitHub 帳戶相關聯"],
         [/Any GitHub Apps installed on ([^ ]+) will be uninstalled/, "$1 上安裝的任何 GitHub 應用程式都將被解除安裝"],
         [/If you are using ([^ ]+) as a personal account, you should/, "如果您將 $1 用作個人帳戶，您應該在將 $1 轉變為組織之前先"],
         [/before transforming ([^ ]+) into an organization./, "。"],
         [/Outside collaborator on (\d+) repositor(y|ies)/, "$1 個儲存庫的外部協作者"], // 設定 - 組織
         [/Member and collaborator on (\d+) repositor(y|ies)/, "$1 個儲存庫的成員和協作者"],
-        [/Are you positive you want to leave ([^ ]+)\? You will lose access to all repositories and teams./, "您確定要離開 $1 嗎？您將失去對所有儲存庫和團隊的訪問權。"], // 設定 - 組織 離開按鈕 提醒
-        [/Are you positive you want to leave ([^ ]+)\? You will lose access to all repositories./, "您確定要離開 $1 嗎？您將失去對所有儲存庫的訪問權。"], // 設定 - 組織 離開按鈕 提醒
+        [/Are you positive you want to leave ([^ ]+)\? You will lose access to all repositories and teams./, "您確定要離開 $1 嗎？您將失去對所有儲存庫和團隊的存取權。"], // 設定 - 組織 離開按鈕 提醒
+        [/Are you positive you want to leave ([^ ]+)\? You will lose access to all repositories./, "您確定要離開 $1 嗎？您將失去對所有儲存庫的存取權。"], // 設定 - 組織 離開按鈕 提醒
         [/You left ([^ ]+)\. It may take a few minutes to process\./, "您已離開 $1。可能需要幾分鐘處理。"], //設定，離開組織後的提示
     ],
     "title": {
@@ -6018,13 +6018,13 @@ defineI18nPage(I18N["zh-TW"], "settings/blocked_users", () => ({ // 設定 - 黑
             "Block a user": "拉黑使用者",
             "Blocking a user prevents the following on all your repositories:": "拉黑使用者可以防止所有儲存庫中的以下操作：",
             "opening or commenting on issues or pull requests": "開啟或留言議題或提取要求",
-            "starring, forking, or watching": "加上星號、Fork、關注",
+            "starring, forking, or watching": "加上星號、Fork、追蹤",
             "adding or editing wiki pages": "新增或編輯 Wiki 頁面",
             "Additionally, blocked users are not able to:": "此外，被拉黑使用者無法：",
             "invite you as a collaborator to their repositories": "邀請您作為其儲存庫的協作者",
-            "follow your account’s public activity": "關注您的帳戶的公共活動",
-            "send you notifications by @mentioning your username in public repositories": "在公共儲存庫中通過 @您 向您傳送通知",
-            "Search by username, full name or email address": "搜尋使用者名稱、全名或郵箱地址",
+            "follow your account’s public activity": "追蹤您的帳戶的公共活動",
+            "send you notifications by @mentioning your username in public repositories": "在公開儲存庫中通過 @您 向您傳送通知",
+            "Search by username, full name or email address": "搜尋使用者名稱、全名或電子郵件地址",
                 "Learn more about blocking a user": "瞭解更多關於拉黑使用者的資訊",
             "Block user": "拉黑使用者",
             "You have not blocked any users.": "您還沒有拉黑任何使用者。",
@@ -6032,9 +6032,9 @@ defineI18nPage(I18N["zh-TW"], "settings/blocked_users", () => ({ // 設定 - 黑
             "Unblock user": "解除對使用者的拉黑",
             "Warn me when a blocked user is a prior contributor to a repository": "請警告我，當被拉黑的使用者是儲存庫的先前貢獻者時",
             "Warn me when blocked users have contributed to a repository": "當已拉黑的使用者為儲存庫做出過貢獻時提醒我",
-            "We will show this warning each time you visit a repository where someone you blocked has committed code, unless you own the repository or have also contributed a commit. This warning does not restrict your access.": "每次您訪問有已拉黑使用者提交過程式碼的儲存庫時，我們都會顯示此警告，除非您擁有該儲存庫或也曾向其提交過程式碼。此警告不會限制您的訪問。",
+            "We will show this warning each time you visit a repository where someone you blocked has committed code, unless you own the repository or have also contributed a commit. This warning does not restrict your access.": "每次您存取有已拉黑使用者提交過程式碼的儲存庫時，我們都會顯示此警告，除非您擁有該儲存庫或也曾向其提交過程式碼。此警告不會限制您的存取。",
             "On repositories you haven’t contributed to yet, we’ll warn you when a user you’ve blocked has previously made contributions.": "在您還沒有貢獻的儲存庫裡，當您拉黑的使用者之前有貢獻時，我們會警告您。",
-            "You can block a user to deny them access to repositories and more.": "您可以拉黑使用者，以拒絕他們訪問儲存庫和其他功能。",
+            "You can block a user to deny them access to repositories and more.": "您可以拉黑使用者，以拒絕他們存取儲存庫和其他功能。",
             "On repositories you haven't contributed to yet, we'll warn you when a user you've blocked has previously made contributions.": "在您還沒有貢獻的儲存庫裡，當您拉黑的使用者之前有貢獻時，我們會警告您。",
             "All blocked users": "所有被拉黑的使用者",
             "Currently blocked": "當前已拉黑的使用者",
@@ -6124,14 +6124,14 @@ defineI18nPage(I18N["zh-TW"], "settings/code_review_limits", () => ({ // 設定 
             "Code review limit settings saved.": "程式碼審查限制設定已儲存。",
 
         // Code review limits 程式碼審查限制 https://github.com/settings/code_review_limits
-            "Restrict users who are permitted to approve or request changes on pull requests in your public repositories.": "限制允許批准或請求更改公共儲存庫中提取要求的使用者。",
+            "Restrict users who are permitted to approve or request changes on pull requests in your public repositories.": "限制允許批准或請求更改公開儲存庫中提取要求的使用者。",
             "Code review limits may already be specified by individual repositories. Any changes here will override those limits until unset.": "程式碼審查限制可能已經由各個儲存庫指定。此處的任何更改都將覆蓋這些限制，直至取消設定。",
-            "Code review limits are currently managed individually for all repositories. Enable limits to permit only users who have explicitly been granted access to each repository to submit reviews that \"approve\" or \"request changes\". Remove limits to allow all users to submit pull request reviews. All users able to submit comment pull request reviews will continue to be able to do so.": "目前，所有儲存庫程式碼審查限制均單獨管理。啟用限制則僅允許每個儲存庫的被明確授予訪問權的使用者發表 “批准” 或 “請求更改” 的審查意見。移除限制則允許所有使用者對提取要求發表審查意見。所有能夠對提取要求留言性審查意見的使用者將繼續能夠這樣做。",
+            "Code review limits are currently managed individually for all repositories. Enable limits to permit only users who have explicitly been granted access to each repository to submit reviews that \"approve\" or \"request changes\". Remove limits to allow all users to submit pull request reviews. All users able to submit comment pull request reviews will continue to be able to do so.": "目前，所有儲存庫程式碼審查限制均單獨管理。啟用限制則僅允許每個儲存庫的被明確授予存取權的使用者發表 “批准” 或 “請求更改” 的審查意見。移除限制則允許所有使用者對提取要求發表審查意見。所有能夠對提取要求留言性審查意見的使用者將繼續能夠這樣做。",
             "Code review limits are currently": "目前，所有儲存庫都",
             "enabled": "啟用",
             "disabled": "停用",
-            "for all repositories. Only users explicitly granted access to these repositories may submit pull request reviews that \"approve\" or \"request changes\". All users able to submit comment pull request reviews continue to be able to do so.": "程式碼審查限制。只有被明確授予訪問這些儲存庫許可權的使用者才能提交 “批准” 或 “請求更改” 的提取要求審查。所有能夠提交留言提取要求審查的使用者仍可繼續提交。",
-            "for all repositories. All users are able to submit pull request reviews, including those that \"approve\" or \"request changes\". Limit reviews to only permit users who have explicitly been granted access to each repository to submit reviews that \"approve\" or \"request changes\".": "程式碼審查限制。所有使用者都可以提交提取要求審查，包括那些 “批准” 或 “請求更改” 的審查。限制審查，只允許明確授予每個儲存庫訪問權的使用者提交 “批准” 或 “請求更改” 的審查。",
+            "for all repositories. Only users explicitly granted access to these repositories may submit pull request reviews that \"approve\" or \"request changes\". All users able to submit comment pull request reviews continue to be able to do so.": "程式碼審查限制。只有被明確授予存取這些儲存庫權限的使用者才能提交 “批准” 或 “請求更改” 的提取要求審查。所有能夠提交留言提取要求審查的使用者仍可繼續提交。",
+            "for all repositories. All users are able to submit pull request reviews, including those that \"approve\" or \"request changes\". Limit reviews to only permit users who have explicitly been granted access to each repository to submit reviews that \"approve\" or \"request changes\".": "程式碼審查限制。所有使用者都可以提交提取要求審查，包括那些 “批准” 或 “請求更改” 的審查。限制審查，只允許明確授予每個儲存庫存取權的使用者提交 “批准” 或 “請求更改” 的審查。",
             "Unset": "撤銷",
             "Limit reviews on all repositories": "限制對所有儲存庫的審查",
             "Remove review limits from all repositories": "取消對所有儲存庫的審查限制",
@@ -6205,7 +6205,7 @@ defineI18nPage(I18N["zh-TW"], "settings/deleted_repositories", () => ({ // 設�
             // 恢復儲存庫 對話方塊
             // [/Are you sure you want to restore ([^ ]+)?/, "您確定要恢復 $1 嗎？"],
             "This repository will be in a private state when it is restored. To change this state, go to settings once the repo is restored.": "此儲存庫在恢復時將處於私有狀態。要更改此狀態，請在儲存庫恢復後轉到設定。",
-            "Any team or collaborator permissions that previously existed for this repository will not be restored. If you require specific team or collaborator permissions, you will need to configure them in settings.": "此儲存庫以前存在的任何團隊或協作者的許可權將不會被恢復。如果您需要特定的團隊或協作者許可權，則需要在設定中設定。",
+            "Any team or collaborator permissions that previously existed for this repository will not be restored. If you require specific team or collaborator permissions, you will need to configure them in settings.": "此儲存庫以前存在的任何團隊或協作者的權限將不會被恢復。如果您需要特定的團隊或協作者權限，則需要在設定中設定。",
             "I understand, restore this repository": "我明白了，依然恢復該儲存庫。",
 
     },
@@ -6275,16 +6275,16 @@ defineI18nPage(I18N["zh-TW"], "settings/issue-fields", () => ({ // 設定 - 議�
         "Description": "描述",
         "What is this field for?": "此欄位用於什麼？",
         "Field type": "欄位型別",
-        "Text": "文本",
+        "Text": "文字",
         "Single Select": "單選",
         "Multi Select": "多選",
         "Date": "日期",
         "Number": "數字",
         "Add option": "新增選項",
         "Add option…": "新增選項…",
-        "Label text": "標籤文本",
+        "Label text": "標籤文字",
         "Field Visibility": "欄位可見性",
-        "Permissions": "許可權",
+        "Permissions": "權限",
         "Choose who should be able to see this field and its value": "選擇可以檢視此欄位及其值的人員",
         "Restricted": "受限",
         "Field is visible to you and any repository collaborators": "您和所有儲存庫協作者均可檢視此欄位",
@@ -6332,7 +6332,7 @@ defineI18nPage(I18N["zh-TW"], "settings/codespaces", () => ({ // 設定 - 程式
             "Secrets": "機密",
             "Codespace user secrets": "程式碼空間使用者機密",
             "New secret": "建立機密",
-            "Development environment secrets are environment variables that are encrypted. They are available to any codespace you create using repositories with access to that secret.": "開發環境機密是加密的環境變數。它們可用於您可訪問該機密的儲存庫建立的任何程式碼空間。",
+            "Development environment secrets are environment variables that are encrypted. They are available to any codespace you create using repositories with access to that secret.": "開發環境機密是加密的環境變數。它們可用於您可存取該機密的儲存庫建立的任何程式碼空間。",
             "There are no Codespace secrets.": "尚無程式碼空間機密",
             "Secrets created at the user level can be shared with specified repositories.": "在使用者級別建立的機密可以與指定的儲存庫共享。",
 
@@ -6367,13 +6367,13 @@ defineI18nPage(I18N["zh-TW"], "settings/codespaces", () => ({ // 設定 - 程式
 
                 "Submit": "確定",
 
-            "Access and security": "訪問和安全",
+            "Access and security": "存取和安全",
             "Deprecated": "棄用",
-            "Codespaces you create for your personal account can either be restricted to accessing the repository it was opened for, or granted read access to other repositories you own.": "您為您個人帳戶建立的程式碼空間可以限制訪問已啟用的儲存庫或您其他被賦予讀取許可權的儲存庫",
+            "Codespaces you create for your personal account can either be restricted to accessing the repository it was opened for, or granted read access to other repositories you own.": "您為您個人帳戶建立的程式碼空間可以限制存取已啟用的儲存庫或您其他被賦予讀取權限的儲存庫",
             "Disabled": "已停用",
-            "Limit access of personal Codespaces to the repository they were opened for": "限制個人程式碼空間只能訪問對其開啟的儲存庫",
-            "All Codespaces can access other repositories I own": "所有程式碼空間都可以訪問我擁有的其它儲存庫",
-            "Personal Codespaces created for specific repositories can access other repositories I own": "為特定儲存庫建立的個人程式碼空間可以訪問我擁有的其它儲存庫",
+            "Limit access of personal Codespaces to the repository they were opened for": "限制個人程式碼空間只能存取對其開啟的儲存庫",
+            "All Codespaces can access other repositories I own": "所有程式碼空間都可以存取我擁有的其它儲存庫",
+            "Personal Codespaces created for specific repositories can access other repositories I own": "為特定儲存庫建立的個人程式碼空間可以存取我擁有的其它儲存庫",
 
             "Editor preference": "編輯器偏好",
                 // VS code
@@ -6387,7 +6387,7 @@ defineI18nPage(I18N["zh-TW"], "settings/codespaces", () => ({ // 設定 - 程式
 
                 // "JetBrains Gateway": "",
                     "Connect to the cloud from your local desktop client. Requires the": "從本地桌面客戶端連線到雲。要求",
-                    "plugin, and a JetBrains license.": "外掛和 JetBrains 許可證。",
+                    "plugin, and a JetBrains license.": "外掛和 JetBrains 授權。",
 
                 // JupyterLab
                     "Edit and run notebooks from the browser with JupyterLab.": "使用 JupyterLab 從瀏覽器編輯和執行筆記本。",
@@ -6403,9 +6403,9 @@ defineI18nPage(I18N["zh-TW"], "settings/codespaces", () => ({ // 設定 - 程式
                 "Learn about retention setting": "瞭解關於保留時間的設定",
                 "days": "天",
 
-            "Host image version preference": "主機映象版本偏好",
-                "The host image defines the operating system in which development containers run. These images receive periodic upgrades for security, functionality, and performance. GitHub Codespaces offers early access to beta images to ensure compatibility with existing development container configurations. Any codespace created or resumed after changing this setting will use the specified image configuration.": "主機映象定義了開發容器執行的作業系統。這些映象會定期進行安全、功能和效能升級。GitHub 程式碼空間提供對測試版映象的早期訪問，以確保與現有開發容器設定的相容性。更改此設定後建立或恢復的程式碼空間都將使用指定的映象設定。",
-                "Learn more about host images": "瞭解更多關於主機映象的資訊",
+            "Host image version preference": "主機映像版本偏好",
+                "The host image defines the operating system in which development containers run. These images receive periodic upgrades for security, functionality, and performance. GitHub Codespaces offers early access to beta images to ensure compatibility with existing development container configurations. Any codespace created or resumed after changing this setting will use the specified image configuration.": "主機映像定義了開發容器執行的作業系統。這些映像會定期進行安全、功能和效能升級。GitHub 程式碼空間提供對測試版映像的早期存取，以確保與現有開發容器設定的相容性。更改此設定後建立或恢復的程式碼空間都將使用指定的映像設定。",
+                "Learn more about host images": "瞭解更多關於主機映像的資訊",
                 "Stable": "穩定版",
                     "Always use the latest stable configuration.": "始終使用最新的穩定版。",
                 "Beta": "測試版",
@@ -6441,7 +6441,7 @@ defineI18nPage(I18N["zh-TW"], "settings/codespaces", () => ({ // 設定 - 程式
                 "Secret name is required and must not start with GITHUB": "機密名稱是必需的，並且不能以 GITHUB 開頭",
             "Value": "值",
 
-            "Repository access": "儲存庫許可權",
+            "Repository access": "儲存庫權限",
             "Available to": "適用於",
             "repository": "儲存庫",
             "This secret will not be active until at least 1 repository is selected.": "至少選擇 1 個儲存庫，否則此機密不會處於活動狀態。",
@@ -6477,8 +6477,8 @@ defineI18nPage(I18N["zh-TW"], "settings/models", () => ({
             "If enabled, usage beyond the free tier will be billed per token based on model pricing from your Models budget.": "如果啟用，超出免費額度的使用將根據您模型預算中的模型定價按 Token 計費。",
             "Models pricing": "模型價格",
 
-            "To enable Models paid usage, a payment method is needed.": "要啟用付費模型，需要新增支付方式。",
-                "Add payment method": "新增支付方式",
+            "To enable Models paid usage, a payment method is needed.": "要啟用付費模型，需要新增付款方式。",
+                "Add payment method": "新增付款方式",
 
             "You currently have": "您當前有",
                 "free rate limits": "免費額度",
@@ -6498,7 +6498,7 @@ defineI18nPage(I18N["zh-TW"], "settings/packages", () => ({ // 設定 - 套件
         ...I18N["zh-TW"]["orgs-settings-menu"]["static"], // 組織設定
 
         // Packages 套件 https://github.com/settings/packages
-            "Packages permissions": "套件許可權",
+            "Packages permissions": "套件權限",
 
             // 組織設定
                 "Package creation": "包的建立",
@@ -6506,14 +6506,14 @@ defineI18nPage(I18N["zh-TW"], "settings/packages", () => ({ // 設定 - 套件
                 "Public": "公開",
                     "Members will be able to create public packages, visible to anyone.": "成員將能夠建立公共包，對任何人都可見。",
                 "Private": "私有",
-                    "Members will be able to create private packages, visible to organization members with permission.": "成員將能夠建立私有包，對具有許可權的組織成員可見。",
+                    "Members will be able to create private packages, visible to organization members with permission.": "成員將能夠建立私有包，對具有權限的組織成員可見。",
                 "Internal": "內部",
                     "Members will be able to create internal packages, visible to all organization/enterprise members.": "成員將能夠建立內部包，對所有組織/企業成員可見。",
 
             "Default Package Setting": "預設套件設定",
             "Default package settings": "預設套件設定", // 組織
             "This setting will be applied to new Container, npm, rubygems and NuGet packages.": "此設定將應用於新的容器、npm、rubygems 和 NuGet 套件。",
-            "Inherit access from source repository": "從源儲存庫繼承訪問許可權",
+            "Inherit access from source repository": "從源儲存庫繼承存取權限",
             "Save": "儲存",
 
             "Deleted Packages": "刪除的套件",
@@ -6554,21 +6554,21 @@ defineI18nPage(I18N["zh-TW"], "settings/copilot", () => ({ // 設定 - GitHub Co
         ...I18N["zh-TW"]["settings-menu"]["static"],
 
         // GitHub Copilot https://github.com/settings/copilot/features
-            "Cloud Sandbox paid usage": "雲沙箱付費用量",
-            "When enabled, you will be charged for Cloud Sandbox usage that exceeds your included usage.": "啟用後，超出套餐包含用量的雲沙箱使用量將產生費用。",
+            "Cloud Sandbox paid usage": "雲端沙箱付費用量",
+            "When enabled, you will be charged for Cloud Sandbox usage that exceeds your included usage.": "啟用後，超出方案包含用量的雲端沙箱使用量將產生費用。",
             "Set a budget to control your maximum spend.": "設定預算以控制最高支出。",
             "Trained on billions of lines of code,": "經過數十億行程式碼的訓練，",
             "turns natural language prompts into coding suggestions across dozens of languages.": "將自然語言提示轉換為多種語言的編碼建議。",
             "Start free trial": "開始免費試用",
             "After that $10/month": "結束試用後 $10 / 月",
             "Get Copilot from an organization": "從組織中獲取 GitHub Copilot",
-            "Organizations can provide their members (including you) and their teams access to GitHub Copilot.": "組織可以為其成員（包括您）及其團隊提供使用 GitHub Copilot 的許可權。",
+            "Organizations can provide their members (including you) and their teams access to GitHub Copilot.": "組織可以為其成員（包括您）及其團隊提供使用 GitHub Copilot 的權限。",
             "Organizations owned by enterprise accounts": "企業帳戶擁有的組織",
             "are not currently listed.": "目前未包含在此計劃中。",
             "You do not belong to any organizations.": "您不屬於任何組織。",
             "Create an organization": "建立一個組織",
 
-            "Ask admin for access": "向管理員請求訪問許可權",
+            "Ask admin for access": "向管理員請求存取權限",
             "Requesting...": "請求中…",
             "Remove request": "撤銷請求",
             "Cancelling...": "撤銷中…",
@@ -6578,7 +6578,7 @@ defineI18nPage(I18N["zh-TW"], "settings/copilot", () => ({ // 設定 - GitHub Co
 
             "Getting started": "開始使用",
                 "More editors": "更多編輯器",
-                    "(opens in new tab)": "（在新標籤頁中開啟）",
+                    "(opens in new tab)": "（在新分頁中開啟）",
                 "complete": "完成",
                 "Done": "已完成",
                 "Remove section":"移除區域",
@@ -6598,15 +6598,15 @@ defineI18nPage(I18N["zh-TW"], "settings/copilot", () => ({ // 設定 - GitHub Co
             "GitHub Copilot Free": "GitHub Copilot 免費版",
             "You are using Copilot for free": "您正在使用 Copilot 免費版",
                 "Responses are limited to 2,000 code completions and 50 chat messages per month.": "回覆上限為每月 2,000 次程式碼完成和 50 條聊天資訊。",
-                // "Upgrade for higher limits, premium models, AI reviews. Free responses reset in 20 days.": "升級以獲得限制放寬、高階模型和 AI 審查。免費版的會話將在 20 天后重置。", // 見正規表示式翻譯
+                // "Upgrade for higher limits, premium models, AI reviews. Free responses reset in 20 days.": "升級以獲得限制放寬、高階模型和 AI 審查。免費版的會話將在 20 天后重設。", // 見正規表示式翻譯
             "Get unlimited usage with Copilot Pro": "通過 Copilot Pro 無限制使用",
                 "Inline suggestions": "行內建議",
                 "Included credits": "包含的積分",
                 "0% used": "0% 已使用",
                 "Upgrade plan": "升級計劃",
                 "Unlimited messages and interactions": "資訊和互動無限制",
-                "Access to the latest models": "訪問最新模型",
-                "Customize conversations to your private codebase and extensions": "為您的私人程式碼庫和擴充套件定製會話",
+                "Access to the latest models": "存取最新模型",
+                "Customize conversations to your private codebase and extensions": "為您的私人程式碼庫和擴充套件自訂會話",
                 "Start a free trial": "免費試用",
                 "Code completions":"程式碼補全",
                 "Chat messages":"聊天資訊",
@@ -6636,7 +6636,7 @@ defineI18nPage(I18N["zh-TW"], "settings/copilot", () => ({ // 設定 - GitHub Co
                     "Allow GitHub to collect and use my Inputs, Outputs, and associated context to train and improve AI models. Read more in the": "允許 GitHub 收集並使用我的輸入、輸出、互動上下文以訓練並提升 AI 模型。更多資訊在",
                     "Cookie and similar technologies section": "Cookie 和類似技術部分",
                     "Cookies and similar technologies section": "Cookie 和類似技術部分",
-                "Semantic indexing for Non-GitHub Repositories": "非 GitHub 儲存庫的語義索引",
+                "Semantic indexing for Non-GitHub Repositories": "非 GitHub 儲存庫的語意索引",
                     "If enabled you can use": "啟用後，您可以使用",
                 "Evaluation models in Copilot auto model selection": "Copilot 自動模型選擇中的評估模型",
                     "evaluation models": "評估模型",
@@ -6648,8 +6648,8 @@ defineI18nPage(I18N["zh-TW"], "settings/copilot", () => ({ // 設定 - GitHub Co
                     "GitHub Copilot will answer questions about new trends and give improved answers": "GitHub Copilot 將回答有關新趨勢的問題並給出改進的答案",
                     "GitHub Copilot won't answer questions about new trends and give improved answers": "GitHub Copilot 將不會回答有關新趨勢的問題並給出改進的答案",
                     "Select an option": "選擇",
-                        "You will have access to the feature": "您將能夠訪問此功能",
-                        "You won’t have access to the feature": "您將不能訪問此功能",
+                        "You will have access to the feature": "您將能夠存取此功能",
+                        "You won’t have access to the feature": "您將不能存取此功能",
                 "Learn more about how GitHub Copilot serves OpenAI GPT-5-Codex and confirm compatibility with your IDE in our documentation.": "瞭解更多關於 GitHub Copilot 如何為 OpenAI GPT-5-Codex 提供服務，並確認與您的 IDE 的相容性。",
                 "Dashboard Entry Point": "儀表板入口",
                     "Allows instant chatting when landing on GitHub.com": "允許登入 GitHub.com 時即時聊天",
@@ -6689,14 +6689,14 @@ defineI18nPage(I18N["zh-TW"], "settings/copilot", () => ({ // 設定 - GitHub Co
 
             // 使用情況
             "Included usage": "套內用量",
-                "AI credits included with your plan, reset monthly. Enable additional usage to continue with pay-as-you-go credits once you run out of your included usage.": "AI 額度包含在您的計劃中，每月重置。一旦用套內用量，可以啟用超套用量以繼續使用按需付費的額度。",
+                "AI credits included with your plan, reset monthly. Enable additional usage to continue with pay-as-you-go credits once you run out of your included usage.": "AI 額度包含在您的計劃中，每月重設。一旦用套內用量，可以啟用超套用量以繼續使用按需付費的額度。",
                 "No usage yet": "尚未使用",
             "Additional usage": "超套用量",
                 "Not enabled": "未啟用",
 
             "Plan upgrades are temporarily unavailable.": "計劃升級暫時不可用。",
             "Upgrade your Copilot plan for higher usage limits, premium models, AI reviews and more.": "升級 Copilot 計劃，獲得更高的使用限額、高階模型、AI 審查等功能。",
-            "Free responses reset": "免費響應額度將在",
+            "Free responses reset": "免費回應額度將在",
             "Read more.": "瞭解更多。",
             "Read more": "瞭解更多",
 
@@ -6710,7 +6710,7 @@ defineI18nPage(I18N["zh-TW"], "settings/copilot", () => ({ // 設定 - GitHub Co
                 // "Copilot in github.com": "在 github.com 中使用 Copilot",
                     //"You can use Copilot Chat in Github.com, Copilot for pull requests, and all of the preview features.": "您可以在 Github.com 中使用 Copilot Chat，也可以使用 Copilot 提取要求和所有預覽功能。",
                     "You can use Copilot Chat in GitHub.com, Copilot for pull requests, and all of the preview features.": "您可以在 GitHub.com 中使用 Copilot Chat，Copilot 提取要求和所有預覽功能。",
-                    "You can use Copilot Chat in GitHub.com and Copilot for pull requests. Copilot code review and preview features are only available for paid licenses.": "您可以在 GitHub.com 上使用 Copilot Chat，也可以在提取要求中使用 Copilot。Copilot 的程式碼審查和預覽功能僅對付費許可證使用者開放。",
+                    "You can use Copilot Chat in GitHub.com and Copilot for pull requests. Copilot code review and preview features are only available for paid licenses.": "您可以在 GitHub.com 上使用 Copilot Chat，也可以在提取要求中使用 Copilot。Copilot 的程式碼審查和預覽功能僅對付費授權使用者開放。",
 
                 // "Copilot in the CLI": "在終端中使用",
                     "Copilot CLI": "Copilot CLI",
@@ -6743,7 +6743,7 @@ defineI18nPage(I18N["zh-TW"], "settings/copilot", () => ({ // 設定 - GitHub Co
                     "Connect MCP servers to Copilot in all Copilot editors and Coding Agent.": "在所有 Copilot 編輯器和程式設計AI 代理中連線 MCP 伺服器。",
                     "Connect MCP servers to Copilot in all Copilot editors and Copilot cloud agent.": "在所有 Copilot 編輯器和 Copilot 雲端AI 代理中連線 MCP 伺服器。",
                 // Grok
-                    "If enabled, you can access and send data to xAI Grok Code Fast 1.": "若啟用，您可以訪問 xAI Grok Code Fast 1 併發送資料。",
+                    "If enabled, you can access and send data to xAI Grok Code Fast 1.": "若啟用，您可以存取 xAI Grok Code Fast 1 併發送資料。",
                 "Copilot-generated commit messages" : "Copilot 生成的提交訊息",
                     "Allow Copilot to suggest commit messages when you make changes on GitHub.com.": "允許 Copilot 在您於 GitHub.com 上進行更改時提供提交訊息建議。",
                     "Learn more about Copilot-generated commit messages.": "瞭解更多關於 Copilot 生成的提交訊息。",
@@ -6751,8 +6751,8 @@ defineI18nPage(I18N["zh-TW"], "settings/copilot", () => ({ // 設定 - GitHub Co
                     "If enabled, you can view and create": "若啟用，您可以檢視和建立",
                     "Copilot Spaces": "Copilot 空間",
                     ". When disabled, you cannot view or create any Copilot Spaces.": "。當停用時，您無法檢視或建立任何 Copilot 空間。",
-                "Choose which repositories Copilot coding agent should be enabled in. Copilot coding agent will only be available where it is enabled for the repository and in the Copilot license policies.": "選擇要在其中啟用 Copilot 程式設計AI 代理的儲存庫。Copilot 程式設計AI 代理僅在為該儲存庫啟用並符合 Copilot 許可證政策的情況下可用。",
-                "Copilot Spaces Individual Access":"Copilot Spaces 個人訪問許可權",
+                "Choose which repositories Copilot coding agent should be enabled in. Copilot coding agent will only be available where it is enabled for the repository and in the Copilot license policies.": "選擇要在其中啟用 Copilot 程式設計AI 代理的儲存庫。Copilot 程式設計AI 代理僅在為該儲存庫啟用並符合 Copilot 授權政策的情況下可用。",
+                "Copilot Spaces Individual Access":"Copilot Spaces 個人存取權限",
                     "If enabled, you can create individually owned":"若啟用，您可以建立個人擁有的",
                     "Copilot Spaces": "Copilot 空間",
                     ". When disabled, you cannot create individual spaces.":"。當停用時，您無法建立個人空間。",
@@ -6767,22 +6767,22 @@ defineI18nPage(I18N["zh-TW"], "settings/copilot", () => ({ // 設定 - GitHub Co
             // 頂部提示
                 "Cloud agent": "雲端AI 代理",
                 "Copilot cloud agent": "Copilot 雲端AI 代理",
-                "You can enable Copilot cloud agent for other users, but you won't be able to assign tasks to Copilot because you don't have a Copilot Pro, Copilot Pro+, Copilot Business or Copilot Enterprise license.": "您可以為其他使用者啟用 Copilot 雲端AI 代理，但由於您沒有 Copilot Pro、Copilot Pro+、Copilot Business 或 Copilot Enterprise 許可證，因此無法向 Copilot 分配任務。",
-                "You can enable Copilot coding agent for other users, but you won't be able to assign tasks to Copilot because you don't have a Copilot Pro+ or Copilot Enterprise license.": "您可以為其他使用者啟用 Copilot 程式設計AI 代理，但由於您沒有 Copilot Pro+ 或 Copilot 企業版許可證，因此無法向 Copilot 分配任務。",
+                "You can enable Copilot cloud agent for other users, but you won't be able to assign tasks to Copilot because you don't have a Copilot Pro, Copilot Pro+, Copilot Business or Copilot Enterprise license.": "您可以為其他使用者啟用 Copilot 雲端AI 代理，但由於您沒有 Copilot Pro、Copilot Pro+、Copilot Business 或 Copilot Enterprise 授權，因此無法向 Copilot 分配任務。",
+                "You can enable Copilot coding agent for other users, but you won't be able to assign tasks to Copilot because you don't have a Copilot Pro+ or Copilot Enterprise license.": "您可以為其他使用者啟用 Copilot 程式設計AI 代理，但由於您沒有 Copilot Pro+ 或 Copilot 企業版授權，因此無法向 Copilot 分配任務。",
                 "You can enable Copilot coding agent for other users, but you won't be able to assign tasks to Copilot because the Copilot coding agent policy has been disabled by an administrator.":  "您可以為其他使用者啟用 Copilot 程式設計AI 代理，但由於管理員已停用 Copilot 程式設計AI 代理策略，您將無法向 Copilot 分配任務。",
-                "You can enable Copilot coding agent for other users, but you won't be able to assign tasks to Copilot because you don't have a Copilot Pro, Copilot Pro+, Copilot Business or Copilot Enterprise license.": "雖然您可以為其他使用者啟用 Copilot 程式設計AI 代理，但由於您未持有 Copilot Pro、Copilot Pro+、Copilot Business、Copilot Enterprise 許可證，因此無法向 Copilot 分配任務。",
+                "You can enable Copilot coding agent for other users, but you won't be able to assign tasks to Copilot because you don't have a Copilot Pro, Copilot Pro+, Copilot Business or Copilot Enterprise license.": "雖然您可以為其他使用者啟用 Copilot 程式設計AI 代理，但由於您未持有 Copilot Pro、Copilot Pro+、Copilot Business、Copilot Enterprise 授權，因此無法向 Copilot 分配任務。",
 
             "With Coding agent, you can delegate tasks to Copilot, freeing you to focus on the creative, complex, and high-impact work that matters most. Simply assign an issue to Copilot, wait for the agent to request your review, then leave feedback on the pull request to iterate.": "使用程式設計AI 代理，您可以將任務委派給 Copilot，從而讓您專注於最具創造性的、複雜且影響深遠的工作。只需將問題分配給 Copilot，等待AI 代理請求您審查，然後在提取要求中留言意見回饋以供迭代。",
             "With Copilot cloud agent, you can delegate tasks to Copilot, freeing you to focus on the creative, complex, and high-impact work that matters most. Simply assign an issue to Copilot, wait for the agent to request your review, then leave feedback on the pull request to iterate.": "使用 Copilot 雲端AI 代理，您可以將任務委託給 Copilot，從而專注於最具創造性、複雜性和高影響力的重要工作。只需將議題分配給 Copilot，等待AI 代理請求您審查，然後在提取要求中留下意見回饋以繼續迭代。",
             "From researching a repository to reviewing and merging a pull request, Copilot works in a secure, isolated cloud environment. Delegate work to an agent, freeing you to focus on the creative, complex, and high-impact work that matters most.": "從研究儲存庫到審查和合併提取要求，Copilot 都在安全、隔離的雲端環境中工作。將工作委託給AI 代理，讓您騰出精力，專注於最重要的創造性、複雜且影響重大的工作。",
                 "Learn more in the docs.": "詳情",
 
-            "Repository access": "儲存庫訪問",
+            "Repository access": "儲存庫存取",
                 "Your repositories": "您的儲存庫",
                 "Selected repositories...": "選定的儲存庫…",
                 "Choose which repositories Copilot in the cloud should be enabled in. Cloud will only be an environment option where it is enabled for the repository and in the Copilot license policies.": "選擇要啟用雲端 Copilot 的儲存庫。只有在儲存庫和 Copilot 許可策略中均啟用後，雲端才會作為可選環境出現。",
-                "Choose which repositories Coding agent should be enabled in. Coding agent will only be available where it is enabled for the repository and in the Copilot license policies.": "選擇要啟用程式設計AI 代理的儲存庫。程式設計AI 代理僅在為該儲存庫啟用並符合 Copilot 許可證政策的情況下可用。",
-                "Choose which repositories Copilot cloud agent should be enabled in. Copilot cloud agent will only be available where it is enabled for the repository and in the Copilot license policies.": "選擇要啟用 Copilot 雲端AI 代理的儲存庫。Copilot 雲端AI 代理僅在為該儲存庫啟用並符合 Copilot 許可證政策的情況下可用。",
+                "Choose which repositories Coding agent should be enabled in. Coding agent will only be available where it is enabled for the repository and in the Copilot license policies.": "選擇要啟用程式設計AI 代理的儲存庫。程式設計AI 代理僅在為該儲存庫啟用並符合 Copilot 授權政策的情況下可用。",
+                "Choose which repositories Copilot cloud agent should be enabled in. Copilot cloud agent will only be available where it is enabled for the repository and in the Copilot license policies.": "選擇要啟用 Copilot 雲端AI 代理的儲存庫。Copilot 雲端AI 代理僅在為該儲存庫啟用並符合 Copilot 授權政策的情況下可用。",
                 "Choose which repositories Copilot cloud agent should be enabled in. You can select up to 500 repositories or enable all repositories. Copilot cloud agent will only be available where it is enabled for the repository and in the Copilot license policies.": "選擇要啟用 Copilot 雲端AI 代理的儲存庫。您最多可選擇 500 個儲存庫，也可為所有儲存庫啟用。只有在儲存庫和 Copilot 許可策略中均已啟用時，才能使用 Copilot 雲端AI 代理。",
             "With Agent Merge, Copilot can watch your pull requests, get them ready to merge and keep them ready to merge.": "藉助 Agent Merge，Copilot 可以監控您的提取要求，使其達到並保持可合併狀態。",
             "Enable Agent Merge automatically for pull requests I create": "為我建立的提取要求自動啟用 Agent Merge",
@@ -6799,10 +6799,10 @@ defineI18nPage(I18N["zh-TW"], "settings/copilot", () => ({ // 設定 - GitHub Co
                     "Applies only to specifically selected repositories": "僅適用於您選擇的儲存庫",
 
                     "Search or filter": "搜尋或篩選",
-                        "Mirror": "映象",
+                        "Mirror": "鏡像",
                         "Custom properties": "自訂屬性",
                         "Language": "語言",
-                        "License": "許可證",
+                        "License": "授權",
                         "Exclude": "排除",
 
                     "Select all": "全選",
@@ -6821,14 +6821,14 @@ defineI18nPage(I18N["zh-TW"], "settings/copilot", () => ({ // 設定 - GitHub Co
         [/^(\d+(?:\.\d+)?)% used$/, "已使用 $1%"],
         [/Outside collaborator on (\d+) repositor(y|ies)/, "$1 個儲存庫的外部協作者"],
         [/Member and collaborator on (\d+) repositor(y|ies)/, "$1 個儲存庫的成員和協作者"],
-        [/Upgrade for higher limits, premium models, AI reviews. Free responses reset in (\d+) days.?/, "升級以獲得限制放寬、高階模型和 AI 審查。免費額度將在 $1 天內重置。"], // 免費版額度
+        [/Upgrade for higher limits, premium models, AI reviews. Free responses reset in (\d+) days.?/, "升級以獲得限制放寬、高階模型和 AI 審查。免費額度將在 $1 天內重設。"], // 免費版額度
         [/You can use the latest (.+) model\./, "您可以使用最新的 $1 模型。"],
         [/Learn more about how GitHub Copilot serves (.+)\./, "瞭解更多關於 GitHub Copilot 如何為 $1 提供服務。"],
         [/Your GitHub Copilot subscription will renew in (\d+) days?./, "您的 GitHub Copilot 訂閱將在 $1 天后續訂。"],
-        [/Free responses reset\s+(\d+)\s+天之內\.\s*Plan upgrades are temporarily unavailable\./, "免費響應額度將在 $1 天后重置。計劃升級暫時不可用。"],
-        [/Free responses reset (\d+) 天之內\. Plan upgrades are temporarily unavailable\. Read more。?/, "免費響應額度將在 $1 天后重置。計劃升級暫時不可用。瞭解更多。"],
-        [/Free responses reset in (\d+) days?\. Plan upgrades are temporarily unavailable\./, "免費響應額度將在 $1 天后重置。計劃升級暫時不可用。"],
-        [/Free responses reset in (\d+) days?\. Plan upgrades are temporarily unavailable\. Read more\.?/, "免費響應額度將在 $1 天后重置。計劃升級暫時不可用。瞭解更多。"],
+        [/Free responses reset\s+(\d+)\s+天之內\.\s*Plan upgrades are temporarily unavailable\./, "免費回應額度將在 $1 天后重設。計劃升級暫時不可用。"],
+        [/Free responses reset (\d+) 天之內\. Plan upgrades are temporarily unavailable\. Read more。?/, "免費回應額度將在 $1 天后重設。計劃升級暫時不可用。瞭解更多。"],
+        [/Free responses reset in (\d+) days?\. Plan upgrades are temporarily unavailable\./, "免費回應額度將在 $1 天后重設。計劃升級暫時不可用。"],
+        [/Free responses reset in (\d+) days?\. Plan upgrades are temporarily unavailable\. Read more\.?/, "免費回應額度將在 $1 天后重設。計劃升級暫時不可用。瞭解更多。"],
         // 使用情況
         [/((\d+) \/ (\d+)) AI credits/, "$1 AI 額度"],
         [/((\$\d+(\.\d+)?) \/ (\$\d+(\.\d+)?)) budget/, "$1 預算"],
@@ -6902,7 +6902,7 @@ defineI18nPage(I18N["zh-TW"], "settings/replies", () => ({ // 設定 - 快捷回
         "Filter saved replies": "篩選快捷回覆",
 
         // Saved replies 快捷回覆 https://github.com/settings/replies
-            "Saved replies are re-usable text snippets that you can use throughout GitHub comment fields. Saved replies can save you time if you’re often typing similar responses.": "快捷回覆是可重複使用的文本片段，您可以在整個 GitHub 留言區使用。如果您經常輸入類似的回覆，快捷回覆可以節省您的時間。",
+            "Saved replies are re-usable text snippets that you can use throughout GitHub comment fields. Saved replies can save you time if you’re often typing similar responses.": "快捷回覆是可重複使用的文字片段，您可以在整個 GitHub 留言區使用。如果您經常輸入類似的回覆，快捷回覆可以節省您的時間。",
             "Learn more about working with saved replies": "瞭解更多關於使用快捷回覆的資訊",
             "No saved replies yet.": "暫時沒有快捷回覆。",
             "Add a saved reply": "新增快捷回覆",
@@ -6930,7 +6930,7 @@ defineI18nPage(I18N["zh-TW"], "settings/security_analysis", () => ({ // 設定 -
         ...I18N["zh-TW"]["settings-menu"]["static"],
 
         // 程式碼安全性與分析 https://github.com/settings/security_analysis
-            "Security and analysis features help keep your repositories secure and updated. By enabling these features, you're granting us permission to perform read-only analysis on your repositories.": "安全和分析功能有助於確保您的儲存庫安全和更新。通過啟用這些功能，您授予我們對您的儲存庫執行唯讀分析的許可權。",
+            "Security and analysis features help keep your repositories secure and updated. By enabling these features, you're granting us permission to perform read-only analysis on your repositories.": "安全和分析功能有助於確保您的儲存庫安全和更新。通過啟用這些功能，您授予我們對您的儲存庫執行唯讀分析的權限。",
 
             "User": "使用者",
                 "Security and analysis features help keep you secure and updated, wherever you are.": "無論您身在何處，安全和分析功能都可以幫助您保持安全並及時更新。",
@@ -6942,11 +6942,11 @@ defineI18nPage(I18N["zh-TW"], "settings/security_analysis", () => ({ // 設定 -
                 "Push protection for yourself": "啟用推送保護",
                     "Block commits that contain": "阻止提交，包含",
                     "supported secrets": "受支援的機密",
-                    "across all public repositories on GitHub.": "涵蓋 GitHub 上的所有公共儲存庫。",
+                    "across all public repositories on GitHub.": "涵蓋 GitHub 上的所有公開儲存庫。",
 
                     // 對話方塊
                         "Enable push protection for yourself": "為自己啟用推送保護",
-                            "Pushes that contain secrets will be blocked on public repositories. You'll have the option to bypass the block.": "包含機密的推送將在公共儲存庫中被阻止。您可以選擇繞過該阻止。",
+                            "Pushes that contain secrets will be blocked on public repositories. You'll have the option to bypass the block.": "包含機密的推送將在公開儲存庫中被阻止。您可以選擇繞過該阻止。",
                             "Enable push protection": "啟用推送保護",
 
                         "Disable push protection for yourself": "為自己停用推送保護",
@@ -6965,27 +6965,27 @@ defineI18nPage(I18N["zh-TW"], "settings/security_analysis", () => ({ // 設定 -
             "Private vulnerability reporting": "私下漏洞報告",
                 "Allow your community to privately report potential security vulnerabilities to maintainers and repository owners.": "允許您的社群向維護者和儲存庫所有者私下報告潛在的安全漏洞。",
                 "Learn more about private vulnerability reporting": "瞭解更多關於私下漏洞報告的資訊",
-                "Automatically enable for new public repositories": "為新公共儲存庫自動啟用",
+                "Automatically enable for new public repositories": "為新公開儲存庫自動啟用",
 
                 // 對話方塊
                     "Disable private vulnerability reporting": "停用私下漏洞報告",
-                        // [/You're about to disable private vulnerability reporting on all public repositories in ([^ ]+)./, "您即將在 $1 的所有公共儲存庫中停用私下漏洞報告。"],
-                        "Enable by default for new public repositories": "預設啟用新公共儲存庫",
+                        // [/You're about to disable private vulnerability reporting on all public repositories in ([^ ]+)./, "您即將在 $1 的所有公開儲存庫中停用私下漏洞報告。"],
+                        "Enable by default for new public repositories": "預設啟用新公開儲存庫",
 
                     "Enable private vulnerability reporting": "啟用私下漏洞報告",
-                        // [/You're about to enable private vulnerability reporting on all public repositories in ([^ ]+)./, "您即將在 $1 的所有公共儲存庫中啟用私下漏洞報告。"],
+                        // [/You're about to enable private vulnerability reporting on all public repositories in ([^ ]+)./, "您即將在 $1 的所有公開儲存庫中啟用私下漏洞報告。"],
 
             "Dependency graph": "依賴關係圖",
                 "Understand your dependencies.": "瞭解您的依賴項。",
-                "Automatically enable for new private repositories": "為新私有儲存庫自動啟用",
+                "Automatically enable for new private repositories": "為新私人儲存庫自動啟用",
 
                 // 對話方塊
                     "Enable dependency graph": "啟用依賴項關係圖",
-                        "You're about to enable dependency graph on all your private repositories.": "您即將啟用您所有私有儲存庫上的依賴項關係圖。",
-                        "Enable by default for new private repositories": "預設為新私有儲存庫啟用",
+                        "You're about to enable dependency graph on all your private repositories.": "您即將啟用您所有私人儲存庫上的依賴項關係圖。",
+                        "Enable by default for new private repositories": "預設為新私人儲存庫啟用",
 
                     "Disable dependency graph": "停用依賴項關係圖",
-                        "You're about to disable dependency graph on all your private repositories. This will also disable Dependabot alerts and Dependabot security updates on those repositories.": "您即將停用您所有私有儲存庫上的依賴項關係圖。這也將停用這些儲存庫的 Dependabot 警報和 Dependabot 安全更新。",
+                        "You're about to disable dependency graph on all your private repositories. This will also disable Dependabot alerts and Dependabot security updates on those repositories.": "您即將停用您所有私人儲存庫上的依賴項關係圖。這也將停用這些儲存庫的 Dependabot 警報和 Dependabot 安全更新。",
 
             // Dependabot
                 "Keep your dependencies secure and up-to-date.": "保持您的依賴項的安全和最新",
@@ -7049,12 +7049,12 @@ defineI18nPage(I18N["zh-TW"], "settings/security_analysis", () => ({ // 設定 -
 
             "Secret scanning": "機密掃描",
                 "Receive alerts on GitHub for detected secrets, keys, or other tokens.": "在 GitHub 上接收有關檢測到的機密、金鑰或其他權杖的警報。",
-                "GitHub will always send alerts to partners for detected secrets in public repositories.": "GitHub 會隨時向合作伙伴傳送公共儲存庫中檢測到的機密警報。",
+                "GitHub will always send alerts to partners for detected secrets in public repositories.": "GitHub 會隨時向合作伙伴傳送公開儲存庫中檢測到的機密警報。",
                 "Learn more about partner patterns": "瞭解更多關於合作伙伴模式的資訊",
 
                 // 對話方塊
                     "Enable secret scanning for eligible repositories?": "啟用符合條件的儲存庫的機密掃描？",
-                        "This will turn on secret scanning for all public repositories.": "這將為所有公共儲存庫啟用機密掃描。",
+                        "This will turn on secret scanning for all public repositories.": "這將為所有公開儲存庫啟用機密掃描。",
                         "Enable for eligible repositories": "啟用符合條件的儲存庫",
                     "Disable secret scanning?": "停用機密掃描？",
 
@@ -7076,8 +7076,8 @@ defineI18nPage(I18N["zh-TW"], "settings/security_analysis", () => ({ // 設定 -
 
     },
     "regexp": [ // 正規表示式翻譯
-        [/You're about to disable private vulnerability reporting on all public repositories in ([^ ]+)./, "您即將在 $1 的所有公共儲存庫中停用私下漏洞報告。"],
-        [/You're about to enable private vulnerability reporting on all public repositories in ([^ ]+)./, "您即將在 $1 的所有公共儲存庫中啟用私下漏洞報告。"],
+        [/You're about to disable private vulnerability reporting on all public repositories in ([^ ]+)./, "您即將在 $1 的所有公開儲存庫中停用私下漏洞報告。"],
+        [/You're about to enable private vulnerability reporting on all public repositories in ([^ ]+)./, "您即將在 $1 的所有公開儲存庫中啟用私下漏洞報告。"],
         [/Security settings updated for ([^ ]+)\'s repositories./, "更新了$1 的儲存庫的安全設定。"],
     ],
     "title": {
@@ -7105,7 +7105,7 @@ defineI18nPage(I18N["zh-TW"], "settings/installations", () => ({ // 設定 - 應
 
             // "Installed GitHub Apps": "安裝的 GitHub 應用",
                 "GitHub Apps augment and extend your workflows on GitHub with commercial, open source, and homegrown tools.": "GitHub 應用通過商業、開源和自主開發的工具來增強和擴充套件您在 GitHub 上的工作流程。",
-                "Permission updates requested.": "待處理的 GitHub 許可權請求",
+                "Permission updates requested.": "待處理的 GitHub 權限請求",
 
             "Pending GitHub Apps installation requests": "未決的 GitHub 應用安裝請求", // 組織設定
                 "Members in your organization can request that GitHub Apps be installed. Pending requests are listed below.": "您組織中的成員可以請求安裝 GitHub 應用。下面列出了未決請求。",
@@ -7114,7 +7114,7 @@ defineI18nPage(I18N["zh-TW"], "settings/installations", () => ({ // 設定 - 應
             "You have no GitHub Apps installed on this account.": "此帳戶上沒有安裝任何 GitHub 應用。",
             "Configure": "設定",
             "Suspended": "已暫停",
-            "Visit Marketplace": "訪問市場",
+            "Visit Marketplace": "存取市場",
             "My GitHub Apps": "我的 GitHub 應用",
 
         // 安裝的 GitHub 應用設定 https://github.com/settings/installations/<id>
@@ -7125,76 +7125,76 @@ defineI18nPage(I18N["zh-TW"], "settings/installations", () => ({ // 設定 - 應
             "Installed": "安裝於",
             "Developed by": "開發者",
             "App settings": "應用設定",
-            "Permissions": "許可權",
-                // [/is requesting an update to its permissions./, "正在請求更新其許可權。"],
+            "Permissions": "權限",
+                // [/is requesting an update to its permissions./, "正在請求更新其權限。"],
                 "Read": "讀取",
                 "write": "寫入",
-                "access to metadata": "後設資料的許可權",
+                "access to metadata": "後設資料的權限",
                 "Review request": "審查請求",
-                "Access public information (read-only)": "訪問公開資訊（唯讀）",
-                "Access user email addresses (read-only)": "訪問使用者電子電子郵件地址（唯讀）",
+                "Access public information (read-only)": "存取公開資訊（唯讀）",
+                "Access user email addresses (read-only)": "存取使用者電子郵件地址（唯讀）",
                 "Read all user profile data": "讀取所有使用者個人資料資料",
                 "Create gists": "建立程式碼片段",
-                "Full control of private repositories": "完全控制私有儲存庫",
+                "Full control of private repositories": "完全控制私人儲存庫",
                 "Update github action workflows": "更新 GitHub Action 工作流程",
                 "Update all user data": "更新所有使用者資料",
                 "Full control of codespaces": "完全控制 Codespaces",
                 "Read all user profile data": "讀取所有使用者個人資料資料",
 
-            "Repository access": "儲存庫訪問許可權",
+            "Repository access": "儲存庫存取權限",
             "All repositories": "所有儲存庫",
-                "This applies to all current and future repositories owned by the resource owner. Also includes public repositories (read-only).": "這適用於資源所有者擁有的所有當前和未來的儲存庫。還包括公共儲存庫（唯讀）。",
+                "This applies to all current and future repositories owned by the resource owner. Also includes public repositories (read-only).": "這適用於資源所有者擁有的所有當前和未來的儲存庫。還包括公開儲存庫（唯讀）。",
             "Only select repositories": "僅選定的儲存庫",
-                "Select at least one repository. Also includes public repositories (read-only).": "至少選擇一個儲存庫。還包括公共儲存庫（唯讀）。",
+                "Select at least one repository. Also includes public repositories (read-only).": "至少選擇一個儲存庫。還包括公開儲存庫（唯讀）。",
                 // [/Selected (\d+) repositor(y|ies)./, "選擇了 $1 個儲存庫。"],
             "Select repositories": "選擇儲存庫",
             "Search for a repository": "搜尋儲存庫",
 
             "Danger zone": "危險區",
             "Suspend your installation": "暫停使用",
-            "This will block the app access to your resources.": "這將阻止應用訪問您的資源。",
+            "This will block the app access to your resources.": "這將阻止應用存取您的資源。",
             "Suspend": "暫停",
                 // 取消按鈕 提醒資訊
                 "Are you sure you want to suspend this GitHub App?": "您確定要暫停此 GitHub 應用嗎？",
-            "This will remove the app and revoke access to all resources.": "這將刪除應用並撤銷對所有資源的訪問許可權。",
+            "This will remove the app and revoke access to all resources.": "這將刪除應用並撤銷對所有資源的存取權限。",
             // [/Uninstall "(.*)"/, "解除安裝 “$1”"],
             "Uninstall": "解除安裝",
                 // 取消按鈕 提醒資訊
                 // [/This action cannot be undone. Are you sure you want to uninstall this GitHub App from (\d+) repositor(y|ies)?/, "此操作無法撤消。您確定要從 1 個儲存庫中解除安裝此 GitHub 應用嗎？"],
             "Unsuspend your installation": "取消暫停",
-                "This grant the app access to your resources.": "這將授予應用訪問您的資源。",
+                "This grant the app access to your resources.": "這將授予應用存取您的資源。",
                 "Unsuspend": "取消暫停",
 
             "Report abuse": "舉報濫用",
             "Revoke": "撤銷",
-            "Read more about connecting with third-party applications at": "瞭解更多關於與第三方應用連線的資訊，請訪問",
+            "Read more about connecting with third-party applications at": "瞭解更多關於與第三方應用連線的資訊，請存取",
             "GitHub Help": "GitHub 幫助",
 
         // 安裝的 GitHub 應用授權更新 https://github.com/settings/installations/<id>/permissions/update
             // [/The (.*) app by/, "$1 應用（由"],
-            "is requesting updated permissions": "建立）正在請求更新許可權",
+            "is requesting updated permissions": "建立）正在請求更新權限",
 
-            "Read and write": "讀寫許可權",
-            "Read-only": "唯讀許可權",
+            "Read and write": "讀寫權限",
+            "Read-only": "唯讀權限",
             "Admin": "管理員",
             "access to": "針對",
             "New request": "新請求",
-            "Show unchanged permissions": "顯示未更改的許可權",
-            "Hide unchanged permissions": "隱藏未更改的許可權",
-            "Accept new permissions": "接受新許可權",
-            // [/The (.*) app will retain its current permissions if you choose not to accept the new permissions./, "如果您選擇不接受新許可權，“$1” 應用將保留其當前許可權。"],
+            "Show unchanged permissions": "顯示未更改的權限",
+            "Hide unchanged permissions": "隱藏未更改的權限",
+            "Accept new permissions": "接受新權限",
+            // [/The (.*) app will retain its current permissions if you choose not to accept the new permissions./, "如果您選擇不接受新權限，“$1” 應用將保留其當前權限。"],
 
         // 授權的 GitHub 應用 https://github.com/settings/apps/authorizations
             // "Authorized GitHub Apps": "授權的 GitHub 應用",
             "No authorized applications": "無授權申請",
-            "You have no applications authorized to access your account.": "您沒有授權訪問您的帳戶的應用。",
+            "You have no applications authorized to access your account.": "您沒有授權存取您的帳戶的應用。",
 
         // 授權的 OAuth 應用 https://github.com/settings/applications
             // "Authorized OAuth Apps": "授權的 OAuth 應用",
             "You have granted": "您已經授權",
             "You have authorized": "您已授權",
-            "access to your account.": "訪問您的帳戶。",
-            "to access your account.": "訪問您的帳戶。",
+            "access to your account.": "存取您的帳戶。",
+            "to access your account.": "存取您的帳戶。",
             "Revoke all": "撤銷全部",
             "Sort": "排序",
             "Sort by": "排序方式",
@@ -7211,21 +7211,21 @@ defineI18nPage(I18N["zh-TW"], "settings/installations", () => ({ // 設定 - 應
 
             // 撤銷對話方塊
             "Are you sure you want to revoke authorization?": "您確定要撤銷授權嗎？",
-            "I understand, revoke access": "我明白了，依然撤銷訪問",
+            "I understand, revoke access": "我明白了，依然撤銷存取",
 
             // 全部撤銷對話方塊
-            "Are you sure you want to revoke access for all applications?": "您確定要撤銷對所有應用的訪問許可權嗎？",
-            "This will revoke access for": "這將撤銷訪問",
+            "Are you sure you want to revoke access for all applications?": "您確定要撤銷對所有應用的存取權限嗎？",
+            "This will revoke access for": "這將撤銷存取",
             "all third-party": "所有第三方",
             "OAuth applications. This action cannot be undone.": "OAuth 應用。此操作無法撤消。",
             "Any SSH keys created on your behalf by applications will also be deleted.": "任何由應用代表您建立的 SSH 金鑰也將被刪除。",
             "Type your username to confirm.": "輸入您的使用者名稱進行確認。",
-            "I understand, revoke access for everything": "我明白了，依然撤銷對一切的訪問",
+            "I understand, revoke access for everything": "我明白了，依然撤銷對一切的存取",
 
             // 舉報濫用對話方塊
             "Report Abuse": "舉報濫用",
             "More options": "更多選項",
-            "Revoking will deny future access to your account": "撤銷授權，將拒絕今後訪問您的帳戶",
+            "Revoking will deny future access to your account": "撤銷授權，將拒絕今後存取您的帳戶",
 
         // 授權的 GitHub 應用授權設定 https://github.com/settings/connections/applications/<client-id>
         // 授權的 OAuth 應用授權設定 https://github.com/settings/connections/applications/<id>
@@ -7233,52 +7233,52 @@ defineI18nPage(I18N["zh-TW"], "settings/installations", () => ({ // 設定 - 應
             "Last used within the last week": "最後一次使用是最近一週之內",
 
             "Developed by": "開發者:",
-            "Permissions": "許可權",
+            "Permissions": "權限",
             "Revoke access": "撤銷授權",
                 "Are you sure you want to revoke authorization?": "您確定要撤銷授權嗎？",
-                    // [/(.+) will no longer be able to access the GitHub API. You cannot undo this action./, "$1 將無法再訪問 GitHub API。您無法撤銷此操作。"],
+                    // [/(.+) will no longer be able to access the GitHub API. You cannot undo this action./, "$1 將無法再存取 GitHub API。您無法撤銷此操作。"],
                 "I understand, revoke access": "我明白了，依然撤銷授權",
                     "Revoking…": "撤消中…",
 
-            "Applications act on your behalf to access your data based on the permissions you grant them. Organizations control which applications are allowed to access their private data. Applications you authorize will always have access to public data in your organizations.": "應用根據您授予的許可權代表您訪問資料。組織可控制允許哪些應用訪問其私人資料。您授權的應用始終可以訪問您組織中的公共資料。",
-            "Read about third-party access.": "瞭解關於第三方訪問的資訊。",
+            "Applications act on your behalf to access your data based on the permissions you grant them. Organizations control which applications are allowed to access their private data. Applications you authorize will always have access to public data in your organizations.": "應用根據您授予的權限代表您存取資料。組織可控制允許哪些應用存取其私人資料。您授權的應用始終可以存取您組織中的公共資料。",
+            "Read about third-party access.": "瞭解關於第三方存取的資訊。",
 
-            "Organization access": "組織許可權",
+            "Organization access": "組織權限",
                 "Grant": "批准",
-                "This organization allows the application to access organization data as described in the permissions above.": "該組織允許應用訪問上述許可權中所述的組織資料。",
+                "This organization allows the application to access organization data as described in the permissions above.": "該組織允許應用存取上述權限中所述的組織資料。",
                 "Request": "請求",
-                    "Until access is granted by an owner, the application cannot access the organization’s private data or modify its public data.": "在所有者授予訪問許可權之前，應用無法訪問組織的私有資料或修改其公共資料。",
+                    "Until access is granted by an owner, the application cannot access the organization’s private data or modify its public data.": "在所有者授予存取權限之前，應用無法存取組織的私有資料或修改其公共資料。",
 
         // 組織 OAuth 應用策略設定 /orgs/<orgs-name>/policies/applications/<id>
             "approval requested by": "請求批准:",
             "Currently:": "當前",
-                "No private access": "無法訪問私有",
+                "No private access": "無法存取私有",
                 "Approved": "已批准",
-            "Review third-party application access request": "審查第三方應用訪問請求",
-                "Grant access": "批准訪問",
-                "Granting access will give this application the ability to request access to private data in the": "授權該應用訪問私有資料在",
+            "Review third-party application access request": "審查第三方應用存取請求",
+                "Grant access": "批准存取",
+                "Granting access will give this application the ability to request access to private data in the": "授權該應用存取私有資料在",
                 "organization.": "組織。",
 
-                "Deny access": "拒絕訪問",
-                "Denying access will remove this application’s ability to request access to private data in the": "拒絕該應用訪問資料在",
+                "Deny access": "拒絕存取",
+                "Denying access will remove this application’s ability to request access to private data in the": "拒絕該應用存取資料在",
 
             // 頂部提醒
-                // [/(.*) is authorized to access this organization’s resources/, "$1 已獲授權訪問該組織的資源"],
-                // [/(.*) is denied access this organization’s resources/, "$1 被拒絕訪問該組織的資源"],
+                // [/(.*) is authorized to access this organization’s resources/, "$1 已獲授權存取該組織的資源"],
+                // [/(.*) is denied access this organization’s resources/, "$1 被拒絕存取該組織的資源"],
 
-            "Applications act on your behalf to access your data based on the permissions you grant them. Organizations control which applications are allowed to access their private data. Applications authorized by members will always have access to public data in your organization.": "應用根據您授予的許可權代表您訪問資料。組織可控制允許哪些應用訪問其私有資料。成員授權的應用始終可以訪問組織中的公共資料。",
-            "Read about organization OAuth app access restrictions.": "瞭解有關組織 OAuth 應用訪問限制的資訊。",
+            "Applications act on your behalf to access your data based on the permissions you grant them. Organizations control which applications are allowed to access their private data. Applications authorized by members will always have access to public data in your organization.": "應用根據您授予的權限代表您存取資料。組織可控制允許哪些應用存取其私有資料。成員授權的應用始終可以存取組織中的公共資料。",
+            "Read about organization OAuth app access restrictions.": "瞭解有關組織 OAuth 應用存取限制的資訊。",
 
     },
     "regexp": [ // 正規表示式翻譯
         [/Your installation was suspended by you on/, "您的安裝已暫停於"],
         [/This action cannot be undone. Are you sure you want to uninstall this GitHub App from (\d+) repositor(y|ies)?/, "此操作無法撤消。您確定要從 $1 個儲存庫中解除安裝此 GitHub 應用嗎？"],
         [/Uninstall "(.*)"/, "解除安裝 “$1”"],
-        [/You will no longer be able to sign in to ([^ ]+) \(all administrative privileges will be bestowed upon the owners you choose\)/, "您將無法再登入 $1（所有管理許可權都將授予您選擇的所有者）"],
-        [/You have authorized (\d+) applications? to access your account\./, "您已授權 $1 個應用訪問您的帳戶。"],
-        [/You have granted (\d+) applications? access to your account\./, "您已經授權 $1 個應用訪問您的帳戶。"],
+        [/You will no longer be able to sign in to ([^ ]+) \(all administrative privileges will be bestowed upon the owners you choose\)/, "您將無法再登入 $1（所有管理權限都將授予您選擇的所有者）"],
+        [/You have authorized (\d+) applications? to access your account\./, "您已授權 $1 個應用存取您的帳戶。"],
+        [/You have granted (\d+) applications? access to your account\./, "您已經授權 $1 個應用存取您的帳戶。"],
         [/(\d+) applications?/, "$1 個應用"],
-        [/([^ ]+) will no longer be able to access your GitHub account. You cannot undo this action./, "$1 將無法再訪問您的 GitHub 帳戶。您無法撤消此操作。"],
+        [/([^ ]+) will no longer be able to access your GitHub account. You cannot undo this action./, "$1 將無法再存取您的 GitHub 帳戶。您無法撤消此操作。"],
         [/([^ ]+) has been revoked from your account./, "$1 已經從您的帳戶中被撤銷了。"],
         [/Last used within the last (\d+) weeks? · Owned by/, "最後一次使用是最近 $1 周之內 · 作者"],
         [/Last used within the last (\d+) months? · Owned by/, "最後一次使用是最近 $1 月之內 · 作者"],
@@ -7294,12 +7294,12 @@ defineI18nPage(I18N["zh-TW"], "settings/installations", () => ({ // 設定 - 應
         [/Last used within the last (\d+) weeks?/, "最後一次使用是最近 $1 周之內"],
         [/Last used within the last (\d+) months?/, "最後一次使用是最近 $1 月之內"],
         [/Owned by (.+)/, "作者 $1"],
-        [/(.+) will no longer be able to access the GitHub API. You cannot undo this action./, "$1 將無法再訪問 GitHub API。您無法撤銷此操作。"],
-        [/is requesting an update to its permissions./, "正在請求更新其許可權。"],
+        [/(.+) will no longer be able to access the GitHub API. You cannot undo this action./, "$1 將無法再存取 GitHub API。您無法撤銷此操作。"],
+        [/is requesting an update to its permissions./, "正在請求更新其權限。"],
         [/The (.*) app by/, "$1 應用（由"],
-        [/The (.*) app will retain its current permissions if you choose not to accept the new permissions./, "如果您選擇不接受新許可權，“$1” 應用將保留其當前許可權。"],
-        [/(.*) is authorized to access this organization’s resources/, "$1 已獲授權訪問該組織的資源"],
-        [/(.*) is denied access this organization’s resources/, "$1 被拒絕訪問該組織的資源"],
+        [/The (.*) app will retain its current permissions if you choose not to accept the new permissions./, "如果您選擇不接受新權限，“$1” 應用將保留其當前權限。"],
+        [/(.*) is authorized to access this organization’s resources/, "$1 已獲授權存取該組織的資源"],
+        [/(.*) is denied access this organization’s resources/, "$1 被拒絕存取該組織的資源"],
         ...I18N["zh-TW"]["orgs-public"]["regexp"],
     ],
     "title": {
@@ -7351,7 +7351,7 @@ defineI18nPage(I18N["zh-TW"], "settings/reminders", () => ({ // 設定 - 定時�
             "Enable real-time alerts": "啟用即時警報",
                 "Receive immediate Slack messages when certain events happen": "當某些事件發生時，會立即收到 Slack 訊息",
 
-            "You will only receive notifications from public repositories in this organization because the current plan for": "您將只收到來自該組織中公共儲存庫的通知，因為目前",
+            "You will only receive notifications from public repositories in this organization because the current plan for": "您將只收到來自該組織中公開儲存庫的通知，因為目前",
             "does not support reminders for private repositories.": "的計劃不支援私人儲存庫的提醒。",
             "Upgrade to Team": "升級為團隊",
             "Create reminder": "建立提醒者",
@@ -7378,7 +7378,7 @@ defineI18nPage(I18N["zh-TW"], "settings/security-log", () => ({ // 設定 - 安�
                 "Repository management": "儲存庫管理",
                 "Billing updates": "帳單更新",
                 "Copilot activity": "Copilot 活動",
-                "Personal access token activity": "個人訪問權杖活動",
+                "Personal access token activity": "個人存取權杖活動",
                 "View advanced search syntax": "檢視高階搜尋語法",
             "Filter by Member": "按使用者篩選",
             "Filter by Action": "按事件篩選",
@@ -7403,7 +7403,7 @@ defineI18nPage(I18N["zh-TW"], "settings/security-log", () => ({ // 設定 - 安�
             "New Device Used": "使用新裝置",
             "Created the repository": "建立了儲存庫",
             "Deleted the repository": "刪除了儲存庫",
-            "Created GitHub Pages site in": "建立了 GitHub Pages 站點：",
+            "Created GitHub Pages site in": "建立了 GitHub Pages 網站：",
             "Modified GitHub Pages source in": "修改了 GitHub Pages 原始碼：",
             "Changed GitHub Pages visibility to public": "將 GitHub Pages 可見性更改為公開",
             "Created environment": "建立環境",
@@ -7417,7 +7417,7 @@ defineI18nPage(I18N["zh-TW"], "settings/security-log", () => ({ // 設定 - 安�
             "repository": "儲存庫",
                 "organization with": "組織，使用",
                 "read": "讀取",
-                "permission": "許可權",
+                "permission": "權限",
             "Added the following repositories to the": "新增以下儲存庫到",
             "Removed the following repositories from the": "刪除以下儲存庫到",
             "integration:": "整合：",
@@ -7486,7 +7486,7 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
         "Developer Settings": "開發者設定",
         "GitHub Apps": "GitHub 應用",
         "OAuth Apps": "OAuth 應用",
-        "Personal access tokens": "個人訪問權杖",
+        "Personal access tokens": "個人存取權杖",
             "Fine-grained tokens": "精細化的權杖",
             "Tokens (classic)": "權杖（經典）",
 
@@ -7517,16 +7517,16 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
                 "The full URL to your GitHub App’s website.": "GitHub 應用網站的主頁地址",
 
             "Identifying and authorizing users": "識別並授權使用者",
-                "The full URL to redirect to after a user authorizes an installation.": "使用者授權安裝後重定向到的完整地址。",
+                "The full URL to redirect to after a user authorizes an installation.": "使用者授權安裝後重新導向到的完整地址。",
                 "Callback URL documentation": "回撥地址文件",
                 "Add Callback URL": "新增回調地址",
 
                 "Callback URL": "回撥地址",
                 "Expire user authorization tokens": "使用者授權權杖",
                     "This will provide a": "這將提供一個",
-                    "which can be used to request an updated access token when this access token expires.": "，用於在此訪問權杖到期時，請求更新訪問權杖。",
+                    "which can be used to request an updated access token when this access token expires.": "，用於在此存取權杖到期時，請求更新存取權杖。",
                 "Request user authorization (OAuth) during installation": "在安裝期間請求使用者授權 (OAuth)",
-                    "Requests that the installing user grants access to their identity during installation of your App": "請求使用者在安裝應用期間授予其身份訪問許可權。",
+                    "Requests that the installing user grants access to their identity during installation of your App": "請求使用者在安裝應用期間授予其身分存取權限。",
                     "Identifying and authorizing users for GitHub Apps documentation": "關於 GitHub 應用識別並授權使用者的文件",
                 "Enable Device Flow": "啟用裝置流",
                     "Allow this GitHub App to authorize users via the Device Flow.": "允許此 GitHub 應用通過裝置流程授權使用者。",
@@ -7535,12 +7535,12 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
 
             "Post installation": "安裝完成後",
                 "Setup URL (optional)": "設定網址 (可選)",
-                    "Users will be redirected to this URL after installing your GitHub App to complete additional setup.": "使用者在安裝完 GitHub 應用後，會被重定向到這個網址，以完成額外的設定。",
+                    "Users will be redirected to this URL after installing your GitHub App to complete additional setup.": "使用者在安裝完 GitHub 應用後，會被重新導向到這個網址，以完成額外的設定。",
                     "Unavailable when requesting OAuth during installation.": "安裝過程中請求 OAuth 時不可用。",
-                    "Users will be redirected to the 'User authorization callback URL' to complete additional setup.": "使用者將被重定向到 “使用者授權回撥網址” 以完成其他設定。",
-                "Redirect on update": "更新時重定向",
-                    "Redirect users to the 'Setup URL' after installations are updated (E.g. repositories added/removed).": "在安裝後更新時將使用者重定向到 “設定網址”（例如: 新增/刪除儲存庫）。",
-                    "Redirect users to the 'User authorization callback URL' after installations are updated (E.g repositories added/removed).": "在安裝後更新時將使用者重定向到 “使用者授權回撥網址”（例如: 新增/刪除儲存庫）。",
+                    "Users will be redirected to the 'User authorization callback URL' to complete additional setup.": "使用者將被重新導向到 “使用者授權回呼網址” 以完成其他設定。",
+                "Redirect on update": "更新時重新導向",
+                    "Redirect users to the 'Setup URL' after installations are updated (E.g. repositories added/removed).": "在安裝後更新時將使用者重新導向到 “設定網址”（例如: 新增/刪除儲存庫）。",
+                    "Redirect users to the 'User authorization callback URL' after installations are updated (E.g repositories added/removed).": "在安裝後更新時將使用者重新導向到 “使用者授權回呼網址”（例如: 新增/刪除儲存庫）。",
 
             "Webhook": "Web 鉤子",
                 "Active": "活躍",
@@ -7553,15 +7553,15 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
                     "Read our": "閱讀我們",
                     "webhook secret documentation": "Web 鉤子機密文件",
 
-            "Permissions": "許可權",
-                "User permissions are granted on an individual user basis as part of the": "使用者許可權的授予是以單個使用者為基礎的，是一個環節",
+            "Permissions": "權限",
+                "User permissions are granted on an individual user basis as part of the": "使用者權限的授予是以單個使用者為基礎的，是一個環節",
                 "User authorization flow": "使用者授權流程",
-                "permissions documentation": "許可權文件",
-                "for information about specific permissions.": "以瞭解關於特定許可權的資訊。",
+                "permissions documentation": "權限文件",
+                "for information about specific permissions.": "以瞭解關於特定權限的資訊。",
 
-                "Access:": "訪問許可權：",
-                "Select an access level": "選擇訪問級別",
-                "No access": "禁止訪問",
+                "Access:": "存取權限：",
+                "Select an access level": "選擇存取級別",
+                "No access": "禁止存取",
                 "Read-only": "唯讀",
                 "Read and write": "讀寫",
                 "Admin": "管理員",
@@ -7569,8 +7569,8 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
                   "Selected": "項被選中",
                   "mandatory": "強制",
 
-                "Repository permissions": "儲存庫許可權",
-                    "Repository permissions permit access to repositories and related resources.": "儲存庫許可權允許訪問儲存庫和相關資源。",
+                "Repository permissions": "儲存庫權限",
+                    "Repository permissions permit access to repositories and related resources.": "儲存庫權限允許存取儲存庫和相關資源。",
 
                     "Actions": "Actions",
                         "Workflows, workflow runs and artifacts.": "工作流程、工作流程的執行和工件。",
@@ -7587,7 +7587,7 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
                     "Codespaces lifecycle admin": "程式碼空間的生命週期管理",
                         "Manage the lifecycle of Codespaces, including starting and stopping.": "管理程式碼空間的生命週期，包括啟動和停止。",
                     "Codespaces metadata": "程式碼空間後設資料",
-                        "Access Codespaces metadata including the devcontainers and machine type.": "訪問程式碼空間後設資料，包括開發容器和機器型別。",
+                        "Access Codespaces metadata including the devcontainers and machine type.": "存取程式碼空間後設資料，包括開發容器和機器型別。",
                     "Codespaces secrets": "程式碼空間機密",
                         "Restrict Codespaces user secrets modifications to specific repositories.": "限制程式碼空間的使用者機密對特定儲存庫的修改。",
                     "Commit statuses": "提交狀態",
@@ -7611,7 +7611,7 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
                     "Merge queues": "合併列隊",
                         "Manage a repository's merge queues": "管理儲存庫的合併佇列。",
                     "Metadata": "後設資料",
-                        "Search repositories, list collaborators, and access repository metadata.": "搜尋儲存庫、列出協作者，訪問儲存庫後設資料。",
+                        "Search repositories, list collaborators, and access repository metadata.": "搜尋儲存庫、列出協作者，存取儲存庫後設資料。",
                     "Packages": "套件",
                         "Packages published to the GitHub Package Platform.": "釋出套件到 GitHub Package 平臺。",
                     "Pages": "GitHub Pages",
@@ -7629,7 +7629,7 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
                     "Single file": "單個檔案",
                         "Manage just a single file.": "只管理單個檔案。",
                         "Path": "路徑",
-                        "The content paths to single files your app can access.": "應用可以訪問的單個檔案的內容路徑。",
+                        "The content paths to single files your app can access.": "應用可以存取的單個檔案的內容路徑。",
                     "Variables": "變數",
                         "Manage Actions repository variables.": "管理 Actions 儲存庫變數。",
                     "Webhooks": "Web 鉤子",
@@ -7637,13 +7637,13 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
                     "Workflows": "工作流程",
                         "Update GitHub Action workflow files.": "更新 GitHub Actions 工作流程檔案。",
 
-                "Organization permissions": "組織許可權",
-                    "Organization permissions permit access to organization related resources.": "組織許可權允許訪問組織相關資源。",
+                "Organization permissions": "組織權限",
+                    "Organization permissions permit access to organization related resources.": "組織權限允許存取組織相關資源。",
 
                     "API Insights": "API 洞察",
                         "View statistics on how the API is being used for an organization.": "檢視有關組織如何使用 API 的統計資訊。",
                     // 管理
-                        "Manage access to an organization.": "管理對組織的訪問。",
+                        "Manage access to an organization.": "管理對組織的存取。",
                     "Blocking users": "拉黑使用者",
                         "View and manage users blocked by the organization.": "檢視和管理被組織拉黑的使用者。",
                     "Custom organization roles": "自訂組織角色",
@@ -7672,10 +7672,10 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
                         "Manage Dependabot organization secrets.": "管理 Dependabot 組織的機密。",
                     "Organization private registries": "組織私有登入檔",
                         "Manage private registries for an organization.": "管理組織的私有登入檔。",
-                    "Personal access token requests": "個人訪問權杖請求",
-                        "Manage personal access token requests from organization members.": "管理來自組織成員的個人訪問權杖請求。",
-                    "Personal access tokens": "個人訪問權杖",
-                        "View and revoke personal access tokens that have been granted access to an organization.": "檢視和撤銷已被授予組織訪問許可權的個人訪問權杖。",
+                    "Personal access token requests": "個人存取權杖請求",
+                        "Manage personal access token requests from organization members.": "管理來自組織成員的個人存取權杖請求。",
+                    "Personal access tokens": "個人存取權杖",
+                        "View and revoke personal access tokens that have been granted access to an organization.": "檢視和撤銷已被授予組織存取權限的個人存取權杖。",
                     "Plan": "計劃",
                         "View an organization's plan.": "檢視組織的計劃。",
                     // 專案
@@ -7691,23 +7691,23 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
                     // Web 鉤子
                         "Manage the post-receive hooks for an organization.": "管理組織的接收後鉤子。",
 
-                "Account permissions": "帳戶許可權",
-                    "These permissions are granted on an individual user basis as part of the User authorization flow.": "這些許可權是在單個使用者的基礎上授予的，作為使用者授權流程的一部分",
+                "Account permissions": "帳戶權限",
+                    "These permissions are granted on an individual user basis as part of the User authorization flow.": "這些權限是在單個使用者的基礎上授予的，作為使用者授權流程的一部分",
 
                     "Block another user": "拉黑其他使用者",
                         "View and manage users blocked by the user.": "檢視和管理被使用者拉黑的使用者。",
                     "Codespaces user secrets": "程式碼空間使用者機密",
                         "Manage Codespaces user secrets.": "管理程式碼空間使用者機密。",
                     "Copilot Chat ": "",
-                        "This application will receive your GitHub ID, your GitHub Copilot Chat session messages (not including messages sent to another application), and timestamps of provided GitHub Copilot Chat session messages. This permission must be enabled for Copilot Extensions.": "此應用將接收您的 GitHub ID、GitHub Copilot Chat 會話訊息（不包括髮送到其他應用的訊息）以及所提供的 GitHub Copilot Chat 會話訊息的時間戳。Copilot 擴充套件必須啟用此許可權。",
+                        "This application will receive your GitHub ID, your GitHub Copilot Chat session messages (not including messages sent to another application), and timestamps of provided GitHub Copilot Chat session messages. This permission must be enabled for Copilot Extensions.": "此應用將接收您的 GitHub ID、GitHub Copilot Chat 會話訊息（不包括髮送到其他應用的訊息）以及所提供的 GitHub Copilot Chat 會話訊息的時間戳。Copilot 擴充套件必須啟用此權限。",
                     "Copilot Editor Context": "Copilot 編輯器語境",
                         "This application will receive bits of Editor Context (e.g. currently opened file) whenever you send it a message through Copilot Chat.": "每當您通過 Copilot Chat 嚮應用傳送訊息時，該應用都會收到一些編輯器上下文（例如當前開啟的檔案）。",
                     "Email addresses": "電子郵件信箱地址",
                         "Manage a user's email addresses.": "管理使用者的電子郵件信箱地址。",
                     // 活動
                         "View events triggered by a user's activity.": "檢視使用者活動觸發的事件。",
-                    // 關注者
-                        "A user's followers": "使用者的關注者",
+                    // 追蹤者
+                        "A user's followers": "使用者的追蹤者",
                     "GPG keys": "GPG 金鑰",
                         "View and manage a user's GPG keys.": "檢視和管理使用者的 GPG 金鑰。",
                     // Gist
@@ -7723,13 +7723,13 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
                         "View and manage a user's SSH signing keys.": "檢視和管理使用者的 SSH 簽名金鑰。",
                     "Starring": "星號",
                         "List and manage repositories a user is starring.": "列出和管理使用者加上星號的儲存庫。",
-                    "Watching": "關注",
+                    "Watching": "追蹤",
                         "List and change repositories a user is subscribed to.": "列出和更改使用者訂閱的儲存庫。",
 
             // 以下的事件 與 鉤子頁面 一致
             // 新增鉤子 頁面 /<user-name>/<repo-name>/settings/hooks/new
             "Subscribe to events": "訂閱事件",
-                "Based on the permissions you’ve selected, what events would you like to subscribe to?": "根據您選擇的許可權，您想訂閱哪些事件？",
+                "Based on the permissions you’ve selected, what events would you like to subscribe to?": "根據您選擇的權限，您想訂閱哪些事件？",
                 "Installation target": "安裝目標",
                     "A GitHub App installation target is renamed.": "GitHub 應用安裝目標已重新命名。",
                 "Meta": "後設資料",
@@ -7773,9 +7773,9 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
                 "Deployment status": "部署狀態",
                     "Deployment status updated from the API.": "通過 API 更新部署狀態。",
                 "Exemption request push ruleset": "推送規則集豁免請求",
-                    "Push ruleset bypass request was created, cancelled, completed, received a response, or a response was dismissed. Note: Delegated bypass for push rules is currently in beta and subject to change.": "推送規則集旁路請求已建立、取消、完成、收到響應或駁回響應。注：推送規則的委託旁路目前處於測試階段，可能會有更改。",
+                    "Push ruleset bypass request was created, cancelled, completed, received a response, or a response was dismissed. Note: Delegated bypass for push rules is currently in beta and subject to change.": "推送規則集旁路請求已建立、取消、完成、收到回應或駁回回應。注：推送規則的委託旁路目前處於測試階段，可能會有更改。",
                 "Exemption request secret scanning": "秘密掃描豁免請求",
-                    "Secret scanning push protection bypass request was created, cancelled, completed, received a response, or a response was dismissed. Note: Delegated bypass for push protection is currently in beta and subject to change.": "秘密掃描推送保護旁路請求已建立、取消、完成、收到響應或駁回響應。注：推送保護的授權旁路目前處於測試階段，可能會有更改。",
+                    "Secret scanning push protection bypass request was created, cancelled, completed, received a response, or a response was dismissed. Note: Delegated bypass for push protection is currently in beta and subject to change.": "秘密掃描推送保護旁路請求已建立、取消、完成、收到回應或駁回回應。注：推送保護的授權旁路目前處於測試階段，可能會有更改。",
                 //"Fork": "",
                     "Repository forked.": "儲存庫Fork。",
                 "Gollum": "咕嚕",
@@ -7789,7 +7789,7 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
                 "Milestone": "里程碑",
                     "Milestone created, closed, opened, edited, or deleted.": "里程碑的建立、關閉、開啟、編輯或刪除。",
                 "Member": "成員",
-                    "Collaborator added to, removed from, or has changed permissions for a repository.": "協作者新增到儲存庫、從儲存庫中刪除或更改了儲存庫的許可權。",
+                    "Collaborator added to, removed from, or has changed permissions for a repository.": "協作者新增到儲存庫、從儲存庫中刪除或更改了儲存庫的權限。",
                 "Membership": "團隊成員",
                     "Team membership added or removed.": "團隊成員的新增或刪除。",
                 "Merge group": "合併組",
@@ -7799,9 +7799,9 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
                 "Organization": "組織",
                     "Organization deleted, renamed, member invited, member added, or member removed.": "組織的刪除、重新命名以及成員的邀請、新增或刪除。",
                 "Page build": "構建 GitHub Pages",
-                    "Pages site built.": "GitHub Pages 站點的建立。",
-                "Personal access token request": "個人訪問權杖請求",
-                    "Personal access token request created, approved, denied, or cancelled.": "個人訪問權杖請求的建立、批准、拒絕或取消。",
+                    "Pages site built.": "GitHub Pages 網站的建立。",
+                "Personal access token request": "個人存取權杖請求",
+                    "Personal access token request created, approved, denied, or cancelled.": "個人存取權杖請求的建立、批准、拒絕或取消。",
                 "Project": "專案",
                     "Project created, updated, or deleted.": "專案的建立、更新或刪除。",
                 "Project card": "專案面板卡",
@@ -7809,7 +7809,7 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
                 "Project column": "專案欄目",
                     "Project column created, updated, moved or deleted.": "專案欄目的建立、更新、移動或刪除。",
                 "Projects v2 item": "專案 v2 條目",
-                    "Project item created, edited, deleted, archived, restored, converted, or reordered.": "專案條目的建立、編輯、刪除、歸檔、恢復、轉換或重新排序。",
+                    "Project item created, edited, deleted, archived, restored, converted, or reordered.": "專案條目的建立、編輯、刪除、封存、恢復、轉換或重新排序。",
                 "Projects v2": "專案 v2",
                     "Project created, updated, deleted, closed, or reopened.": "專案的建立、更新、刪除、關閉或重新開啟。",
                 "Projects v2 status update": "專案 v2 狀態更新",
@@ -7831,7 +7831,7 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
                 "Release": "發行版本",
                     "Release created, edited, published, unpublished, or deleted.": "發行版本的建立、編輯、釋出、取消釋出或刪除。",
                 "Repository": "儲存庫",
-                    "Repository created, deleted, archived, unarchived, publicized, privatized, edited, renamed, or transferred.": "儲存庫的建立、刪除、歸檔、取消歸檔、公開、私有化、編輯、重新命名或轉讓。",
+                    "Repository created, deleted, archived, unarchived, publicized, privatized, edited, renamed, or transferred.": "儲存庫的建立、刪除、封存、取消封存、公開、私有化、編輯、重新命名或轉讓。",
                 "Repository dispatch": "儲存庫排程",
                     "When a message is dispatched from a repository.": "當資訊從儲存庫發出時。",
                 "Repository ruleset": "儲存庫規則集",
@@ -7854,7 +7854,7 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
                     "Sub-issues added or removed, and parent issues added or removed.": "子議題和父議題的新增或刪除。",
                 "Team add": "團隊新增",
                     "Team added or modified on a repository.": "儲存庫團隊的新增或修改。",
-                "Watch": "關注",
+                "Watch": "追蹤",
                     "User stars a repository.": "使用者加上星號儲存庫。",
                 "Workflow dispatch": "工作流程排程",
                     "A manual workflow run is requested.": "請求手動執行工作流程。",
@@ -7891,7 +7891,7 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
             "Developer settings": "開發者設定",
             // 左側欄
                 "General": "常規",
-                "Permissions & events": "許可權與事件",
+                "Permissions & events": "權限與事件",
                 "Install App": "安裝應用",
                 "Advanced": "高階",
                 "Optional features": "可選功能",
@@ -7921,7 +7921,7 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
 
             "Client secrets": "客戶端機密",
                 "Generate a new client secret": "生成客戶端機密",
-                "You need a client secret to authenticate as the application to the API.": "您需要一個客戶端機密，才能以應用的身份驗證 API。",
+                "You need a client secret to authenticate as the application to the API.": "您需要一個客戶端機密，才能以應用的身分驗證 API。",
 
             "Basic information": "基本資訊",
 
@@ -7956,7 +7956,7 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
 
             "Private keys": "私鑰",
                 "Generate a private key": "生成私鑰",
-                "You need a private key to sign access token requests.": "您需要私鑰來簽署訪問權杖請求。",
+                "You need a private key to sign access token requests.": "您需要私鑰來簽署存取權杖請求。",
 
                 "Learn more about private keys": "瞭解更多關於私鑰的資訊",
                 "Private key": "私鑰",
@@ -7975,18 +7975,18 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
                 "Check IP address": "檢查 IP 地址",
                     "Enter an IP address to check whether it is permitted by enabled entries on the IP allow list.": "輸入 IP 地址，檢查 IP 允許列表中的啟用條目是否允許該地址。",
 
-        // 某個 GitHub 應用 - 許可權 https://github.com/settings/apps/<app-name>/permissions
-            "Changes to permissions will be applied to all future installations. Current users will be prompted to accept any changes and enable the new permissions on their installation.": "對許可權的更改將應用於今後的所有安裝。系統將提示當前使用者接受任何更改，並在其安裝中啟用新許可權。",
+        // 某個 GitHub 應用 - 權限 https://github.com/settings/apps/<app-name>/permissions
+            "Changes to permissions will be applied to all future installations. Current users will be prompted to accept any changes and enable the new permissions on their installation.": "對權限的更改將應用於今後的所有安裝。系統將提示當前使用者接受任何更改，並在其安裝中啟用新權限。",
 
             "Add a note to users": "為使用者新增註釋",
-                "This note will be displayed on the permissions update approval page.": "該註釋將顯示在許可權更新批准審查頁面上。",
+                "This note will be displayed on the permissions update approval page.": "該註釋將顯示在權限更新批准審查頁面上。",
                     "Add a note to your users explaining why you are requesting these changes.": "向您的使用者新增註釋，解釋您請求這些更改的原因。",
 
-                "Are you sure you want to update permissions?": "您確定要更新許可權嗎？",
-                    "Current users will be prompted to accept these changes and enable the new permissions on their installation.": "系統將提示當前使用者接受這些更改，並在其安裝中啟用新許可權。",
+                "Are you sure you want to update permissions?": "您確定要更新權限嗎？",
+                    "Current users will be prompted to accept these changes and enable the new permissions on their installation.": "系統將提示當前使用者接受這些更改，並在其安裝中啟用新權限。",
 
         // 某個 GitHub 應用 - AI 代理 https://github.com/settings/apps/<app-name>/agent
-            "A Copilot configuration allows your GitHub App to integrate with Copilot. Learn more about building GitHub Copilot Extensions in the": "Copilot 設定允許您的 GitHub 應用與 Copilot 整合。瞭解更多關於構建 GitHub Copilot 擴充套件的資訊，請訪問",
+            "A Copilot configuration allows your GitHub App to integrate with Copilot. Learn more about building GitHub Copilot Extensions in the": "Copilot 設定允許您的 GitHub 應用與 Copilot 整合。瞭解更多關於構建 GitHub Copilot 擴充套件的資訊，請存取",
             "documentation": "文件",
 
             "Accept the Marketplace Developer agreement to create your Copilot Extension": "接受市場開發者協議以建立您的 Copilot 擴充套件",
@@ -7998,7 +7998,7 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
                 "Accept Terms": "接受條款",
 
             "To enable Copilot functionality, you must first accept the Marketplace Developer agreement": "要啟用 Copilot 功能，您必須首先接受市場開發者協議",
-            "To enable Copilot functionality, you must first grant your app permission to read Copilot Messages. To do so, navigate to Permissions & Events > Account Permissions > Read-only for Copilot Chat": "要啟用 Copilot 功能，必須先授予應用讀取 Copilot 訊息的許可權。為此，請導覽至許可權和事件 > 帳戶許可權 > Copilot 聊天 - 唯讀",
+            "To enable Copilot functionality, you must first grant your app permission to read Copilot Messages. To do so, navigate to Permissions & Events > Account Permissions > Read-only for Copilot Chat": "要啟用 Copilot 功能，必須先授予應用讀取 Copilot 訊息的權限。為此，請導覽至權限和事件 > 帳戶權限 > Copilot 聊天 - 唯讀",
 
         // 某個 GitHub 應用 - 安裝 https://github.com/settings/apps/<app-name>/installations
             // [/Install (.*)/, "安裝 $1"],
@@ -8050,11 +8050,11 @@ defineI18nPage(I18N["zh-TW"], "settings/apps", () => ({ // 設定 - 開發者設
             // [/Activate optional features for (.*)/, "啟用 $1 的可選功能"],
             // [/Choose a feature to activate for (.*):/, "選擇要為 $1 啟用的功能："],
 
-            "User-to-server token expiration": "使用者到伺服器訪問權杖過期",
-                "User-to-server access tokens will expire after 8 hours. A Refresh Token will be provided which can be exchanged for a new access token.": "使用者到伺服器訪問權杖將在 8 小時後過期。我們將提供一個重新整理權杖，使用者可以用它換取新的訪問權杖。",
+            "User-to-server token expiration": "使用者到伺服器存取權杖過期",
+                "User-to-server access tokens will expire after 8 hours. A Refresh Token will be provided which can be exchanged for a new access token.": "使用者到伺服器存取權杖將在 8 小時後過期。我們將提供一個重新整理權杖，使用者可以用它換取新的存取權杖。",
                 "Opt-out": "選擇退出",
                 "Opt-in": "選擇加入",
-                    "Disable user-to-server token expiration for this app.": "停用此應用的使用者到伺服器訪問權杖過期。",
+                    "Disable user-to-server token expiration for this app.": "停用此應用的使用者到伺服器存取權杖過期。",
 
     },
     "regexp": [ // 正規表示式翻譯
@@ -8086,18 +8086,18 @@ defineI18nPage(I18N["zh-TW"], "settings/developers", () => ({ // 設定 - 開發
             "Developer Settings": "開發者設定",
             "GitHub Apps": "GitHub 應用",
             "OAuth Apps": "OAuth 應用",
-            "Personal access tokens": "個人訪問權杖",
+            "Personal access tokens": "個人存取權杖",
                 "Fine-grained tokens": "精細化的權杖",
                 "Tokens (classic)": "權杖（經典）",
 
         // OAuth 應用 https://github.com/settings/developers
             "No OAuth applications": "沒有 OAuth 應用",
-            "OAuth applications are used to access the GitHub API.": "OAuth 應用用於訪問 GitHub API。",
+            "OAuth applications are used to access the GitHub API.": "OAuth 應用用於存取 GitHub API。",
             "Read the docs": "閱讀文件",
             "to find out more.": "以瞭解更多情況。",
             "Register a new application": "註冊新 OAuth 應用",
             "No OAuth apps": "無 OAuth 應用",
-            "OAuth apps are used to access the GitHub API. Read the docs to find out more.": "OAuth 應用程式用於訪問 GitHub API。閱讀文件瞭解詳情。",
+            "OAuth apps are used to access the GitHub API. Read the docs to find out more.": "OAuth 應用程式用於存取 GitHub API。閱讀文件瞭解詳情。",
             "New OAuth App": "建立 OAuth 應用",
 
             "View documentation": "檢視文件",
@@ -8143,20 +8143,20 @@ defineI18nPage(I18N["zh-TW"], "settings/applications/new", () => ({ // 設定 - 
 }));
 defineI18nAlias(I18N["zh-TW"], "orgs/settings/applications/new", "settings/applications/new");
 
-defineI18nPage(I18N["zh-TW"], "settings/personal-access-tokens", () => ({ // 設定 - 開發者設定/個人訪問權杖
+defineI18nPage(I18N["zh-TW"], "settings/personal-access-tokens", () => ({ // 設定 - 開發者設定/個人存取權杖
     "static": { // 靜態翻譯
             "Developer Settings": "開發者設定",
             "GitHub Apps": "GitHub 應用",
             "OAuth Apps": "OAuth 應用",
-            "Personal access tokens": "個人訪問權杖",
+            "Personal access tokens": "個人存取權杖",
                 "Fine-grained tokens": "精細化的權杖",
                 "Tokens (classic)": "權杖（經典）",
 
-        // 開發者設定 - 精細化的個人訪問權杖 https://github.com/settings/personal-access-tokens
-            "Fine-grained personal access tokens": "精細化的個人訪問權杖",
+        // 開發者設定 - 精細化的個人存取權杖 https://github.com/settings/personal-access-tokens
+            "Fine-grained personal access tokens": "精細化的個人存取權杖",
             // 未建立時
-                "No fine-grained tokens created": "沒有建立精細化的個人訪問權杖",
-                "Need an API token for scripts or testing? Generate a personal access token for quick access to the GitHub API.": "需要用於指令碼或測試的 API 權杖？生成個人訪問權杖，快速訪問 GitHub API。",
+                "No fine-grained tokens created": "沒有建立精細化的個人存取權杖",
+                "Need an API token for scripts or testing? Generate a personal access token for quick access to the GitHub API.": "需要用於指令碼或測試的 API 權杖？生成個人存取權杖，快速存取 GitHub API。",
 
             "These are fine-grained, repository-scoped tokens suitable for personal": "這些都是精細化的、儲存庫域的權杖，適合個人",
             "use and for using Git over HTTPS.": "使用和通過 HTTPS 使用 Git。",
@@ -8172,18 +8172,18 @@ defineI18nPage(I18N["zh-TW"], "settings/personal-access-tokens", () => ({ // 設
             "Regenerate": "重新生成",
 
             // 生成權杖後提醒複製
-                "Make sure to copy your personal access token now as you will not be able to see this again.": "請務必立即複製您的個人訪問權杖，因為您將無法再次看到它。",
+                "Make sure to copy your personal access token now as you will not be able to see this again.": "請務必立即複製您的個人存取權杖，因為您將無法再次看到它。",
 
             // 刪除權杖對話方塊
                 "Are you sure you want to delete this token?": "您確定要刪除此權杖嗎？",
-                "Any applications or scripts using this token will no longer be able to access the GitHub API. You cannot undo this action.": "任何使用此權杖的應用或指令碼將無法再訪問 GitHub API。您無法撤消此操作。",
+                "Any applications or scripts using this token will no longer be able to access the GitHub API. You cannot undo this action.": "任何使用此權杖的應用或指令碼將無法再存取 GitHub API。您無法撤消此操作。",
                 "I understand, delete this token": "我明白了，依然刪除該權杖。",
 
             // 頂部提醒
-                "Deleted personal access token": "已刪除個人訪問權杖",
+                "Deleted personal access token": "已刪除個人存取權杖",
 
-        // 建立精細化個人訪問權杖 https://github.com/settings/personal-access-tokens/new
-            "New fine-grained personal access token": "建立精細化個人訪問權杖",
+        // 建立精細化個人存取權杖 https://github.com/settings/personal-access-tokens/new
+            "New fine-grained personal access token": "建立精細化個人存取權杖",
             "Create a fine-grained, repository-scoped token suitable for personal API use and for using Git over HTTPS.": "建立精細化的、儲存庫域的權杖，適合個人 API 使用和通過 HTTPS 使用 Git。",
 
             "Token name": "權杖名稱",
@@ -8194,10 +8194,10 @@ defineI18nPage(I18N["zh-TW"], "settings/personal-access-tokens", () => ({ // 設
                 "Name has already been taken": "名稱已被佔用",
             "Description": "描述",
             "Resource owner": "資源所有者",
-                "The token will only be able to make changes to resources owned by the selected resource owner. Tokens can always read all public repositories.": "該權杖只能修改所選資源所有者擁有的資源。權杖始終可以讀取所有公共儲存庫。",
+                "The token will only be able to make changes to resources owned by the selected resource owner. Tokens can always read all public repositories.": "該權杖只能修改所選資源所有者擁有的資源。權杖始終可以讀取所有公開儲存庫。",
 
                     "Select resource owner": "選擇資源所有者",
-                        "You may only select resource owners with fine-grained PATs enabled.": "您只能選擇已啟用精細化個人訪問權杖（PAT）的資源所有者。",
+                        "You may only select resource owners with fine-grained PATs enabled.": "您只能選擇已啟用精細化個人存取權杖（PAT）的資源所有者。",
             "Authorizing...": "授權中…",
 
             "Expiration": "有效期",
@@ -8215,41 +8215,41 @@ defineI18nPage(I18N["zh-TW"], "settings/personal-access-tokens", () => ({ // 設
                 "The token will expire on the selected date": "此權杖將在指定日期過期",
                 "GitHub strongly recommends that you set an expiration date for your token to help keep your information secure.": "GitHub 強烈建議您為權杖設定有效期，以幫助確保您的資訊安全。",
 
-            "Repository access": "儲存庫訪問",
-                "Select the repositories this token can access. Personal access tokens can always read from all public repositories on GitHub.com": "選擇此權杖可以訪問的儲存庫。個人訪問權杖始終可以讀取 GitHub.com 上所有公共儲存庫中的內容。", // 更新模式下
+            "Repository access": "儲存庫存取",
+                "Select the repositories this token can access. Personal access tokens can always read from all public repositories on GitHub.com": "選擇此權杖可以存取的儲存庫。個人存取權杖始終可以讀取 GitHub.com 上所有公開儲存庫中的內容。", // 更新模式下
 
-                "Public repositories": "公共儲存庫",
-                    "Read-only access to public repositories.": "對公共儲存庫的唯讀訪問許可權。",
+                "Public repositories": "公開儲存庫",
+                    "Read-only access to public repositories.": "對公開儲存庫的唯讀存取權限。",
                 "All repositories": "所有儲存庫",
-                    "This applies to all current and future repositories you own. Also includes public repositories (read-only).": "規則適用於您所有現有及未來儲存庫。同時包括公共儲存庫（唯讀）。",
-                    "This applies to all current and future repositories that you can access in this organization. Also includes public repositories (read-only).": "此規則適用於您在此組織內可訪問的所有現有及未來儲存庫，同時包括公共儲存庫（唯讀）。",
+                    "This applies to all current and future repositories you own. Also includes public repositories (read-only).": "規則適用於您所有現有及未來儲存庫。同時包括公開儲存庫（唯讀）。",
+                    "This applies to all current and future repositories that you can access in this organization. Also includes public repositories (read-only).": "此規則適用於您在此組織內可存取的所有現有及未來儲存庫，同時包括公開儲存庫（唯讀）。",
                 "Only select repositories": "僅選定的儲存庫",
-                    "Select at least one repository. Max 50 repositories. Also includes public repositories (read-only).": "至少選擇一個儲存庫，最多可選擇 50 個儲存庫。同時包括公共儲存庫（唯讀）。",
+                    "Select at least one repository. Max 50 repositories. Also includes public repositories (read-only).": "至少選擇一個儲存庫，最多可選擇 50 個儲存庫。同時包括公開儲存庫（唯讀）。",
                     "Select repositories": "選擇儲存庫",
                         // [/Selected (\d+) repositor(y|ies)./, "選定 #1 個儲存庫"],
                         "Select at least one repository.": "至少選擇一個儲存庫。",
                             "No repositories found.": "未找到儲存庫。",
 
-            "Permissions": "許可權",
-                "Choose the minimal permissions necessary for your needs.": "選擇滿足您需求的最低許可權。",
-                "Learn more about permissions.": "瞭解更多關於許可權的資訊。",
+            "Permissions": "權限",
+                "Choose the minimal permissions necessary for your needs.": "選擇滿足您需求的最低權限。",
+                "Learn more about permissions.": "瞭解更多關於權限的資訊。",
 
-                "Access:": "訪問許可權：",
+                "Access:": "存取權限：",
                 "Read and write": "讀寫",
                 "Read-only": "唯讀",
-                "Access: Read-only": "訪問許可權: 唯讀",
-                    "Read access required to use other repository permissions.": "使用其他儲存庫許可權需要讀取許可權。",
-                    "Read access required to use other repository permissions": "使用其他儲存庫許可權需要讀取許可權。",
+                "Access: Read-only": "存取權限: 唯讀",
+                    "Read access required to use other repository permissions.": "使用其他儲存庫權限需要讀取權限。",
+                    "Read access required to use other repository permissions": "使用其他儲存庫權限需要讀取權限。",
 
-                "Add permissions": "新增許可權",
-                    "Select repository permissions": "選擇儲存庫許可權",
+                "Add permissions": "新增權限",
+                    "Select repository permissions": "選擇儲存庫權限",
                         "No items available": "尚無可用專案",
-                    "Select account permissions": "選擇帳戶許可權",
-                    "Select organization permissions": "選擇組織許可權",
+                    "Select account permissions": "選擇帳戶權限",
+                    "Select organization permissions": "選擇組織權限",
 
-            // 儲存庫許可權
-                "No repository permissions added yet": "尚未新增儲存庫許可權",
-                "Repository permissions permit access to repositories and related resources.": "儲存庫許可權允許訪問儲存庫和相關資源。",
+            // 儲存庫權限
+                "No repository permissions added yet": "尚未新增儲存庫權限",
+                "Repository permissions permit access to repositories and related resources.": "儲存庫權限允許存取儲存庫和相關資源。",
 
                 "Actions": "Actions",
                     "Workflows, workflow runs and artifacts.": "工作流程、工作流程的執行和工件。",
@@ -8268,7 +8268,7 @@ defineI18nPage(I18N["zh-TW"], "settings/personal-access-tokens", () => ({ // 設
                 "Codespaces lifecycle admin": "程式碼空間的生命週期管理",
                     "Manage the lifecycle of Codespaces, including starting and stopping.": "管理程式碼空間的生命週期，包括啟動和停止。",
                 "Codespaces metadata": "程式碼空間後設資料",
-                    "Access Codespaces metadata including the devcontainers and machine type.": "訪問程式碼空間後設資料，包括開發容器和機器型別。",
+                    "Access Codespaces metadata including the devcontainers and machine type.": "存取程式碼空間後設資料，包括開發容器和機器型別。",
                 "Codespaces secrets": "程式碼空間機密",
                     "Restrict Codespaces user secrets modifications to specific repositories.": "限制程式碼空間的使用者機密對特定儲存庫的修改。",
                 "Commit statuses": "提交狀態",
@@ -8292,7 +8292,7 @@ defineI18nPage(I18N["zh-TW"], "settings/personal-access-tokens", () => ({ // 設
                 "Merge queues": "合併列隊",
                     "Manage a repository's merge queues": "管理儲存庫的合併佇列。",
                 "Metadata": "後設資料",
-                    "Search repositories, list collaborators, and access repository metadata.": "搜尋儲存庫、列出協作者，訪問儲存庫後設資料。",
+                    "Search repositories, list collaborators, and access repository metadata.": "搜尋儲存庫、列出協作者，存取儲存庫後設資料。",
                 // "Packages": "套件",
                 //     "Packages published to the GitHub Package Platform.": "釋出套件到 GitHub Package 平臺。",
                 "Pages": "GitHub Pages",
@@ -8318,17 +8318,17 @@ defineI18nPage(I18N["zh-TW"], "settings/personal-access-tokens", () => ({ // 設
                 "Workflows": "工作流程",
                     "Update GitHub Action workflow files.": "更新 GitHub Actions 工作流程檔案。",
 
-            // 帳戶許可權
+            // 帳戶權限
                 "Account": "帳戶",
-                "No account permissions added yet": "尚未新增帳戶許可權",
-                "User permissions permit access to resources under your personal GitHub account.": "使用者許可權允許訪問您個人 GitHub 帳戶下的資源。",
+                "No account permissions added yet": "尚未新增帳戶權限",
+                "User permissions permit access to resources under your personal GitHub account.": "使用者權限允許存取您個人 GitHub 帳戶下的資源。",
 
                 "Block another user": "拉黑其他使用者",
                     "View and manage users blocked by the user.": "檢視和管理被使用者拉黑的使用者。",
                 "Codespaces user secrets": "程式碼空間使用者機密",
                     "Manage Codespaces user secrets.": "管理程式碼空間使用者機密。",
                 "Copilot Chat": "Copilot 聊天",
-                    "This application will receive your GitHub ID, your GitHub Copilot Chat session messages (not including messages sent to another application), and timestamps of provided GitHub Copilot Chat session messages. This permission must be enabled for Copilot Extensions.": "該應用程式將獲取您的 GitHub ID、您的 GitHub Copilot 聊天會話訊息（不包括髮送到其他應用程式的訊息），以及提供的 GitHub Copilot 聊天會話訊息的時間戳。必須啟用此許可權才能使用 Copilot 擴充套件功能。",
+                    "This application will receive your GitHub ID, your GitHub Copilot Chat session messages (not including messages sent to another application), and timestamps of provided GitHub Copilot Chat session messages. This permission must be enabled for Copilot Extensions.": "該應用程式將獲取您的 GitHub ID、您的 GitHub Copilot 聊天會話訊息（不包括髮送到其他應用程式的訊息），以及提供的 GitHub Copilot 聊天會話訊息的時間戳。必須啟用此權限才能使用 Copilot 擴充套件功能。",
                 "Copilot Editor Context": "Copilot 編輯器上下文",
                     "This application will receive bits of Editor Context (e.g. currently opened file) whenever you send it a message through Copilot Chat.": "每當您通過 Copilot Chat 向該應用傳送訊息時，該應用將接收部分編輯器上下文（例如當前開啟的檔案）。",
                 "Copilot Requests": "Copilot 請求",
@@ -8337,8 +8337,8 @@ defineI18nPage(I18N["zh-TW"], "settings/personal-access-tokens", () => ({ // 設
                     "Manage a user's email addresses.": "管理使用者的電子郵件信箱地址。",
                 // 活動
                     "View events triggered by a user's activity.": "檢視由使用者活動觸發的事件。",
-                // 關注者
-                    "A user's followers": "使用者的關注者",
+                // 追蹤者
+                    "A user's followers": "使用者的追蹤者",
                 "GPG keys": "GPG 金鑰",
                     "View and manage a user's GPG keys.": "檢視和管理使用者的 GPG 金鑰。",
                 // Gist
@@ -8349,28 +8349,28 @@ defineI18nPage(I18N["zh-TW"], "settings/personal-access-tokens", () => ({ // 設
                 "Knowledge bases": "知識庫",
                     "View knowledge bases for a user.": "為使用者檢視知識庫。",
                 "Models": "模型",
-                    "Allows access to GitHub Models.": "允許訪問 GitHub 模型。",
+                    "Allows access to GitHub Models.": "允許存取 GitHub 模型。",
                 "Plan": "計劃",
                     "View a user's plan.": "檢視使用者的計劃。",
-                "Private repository invitations": "私有儲存庫邀請",
-                    "View a user's invitations to private repositories": "檢視使用者對私有儲存庫的邀請",
+                "Private repository invitations": "私人儲存庫邀請",
+                    "View a user's invitations to private repositories": "檢視使用者對私人儲存庫的邀請",
                 "Profile": "個人資訊",
                     "Manage a user's profile settings.": "管理使用者的個人資訊設定。",
                 "SSH signing keys": "SSH 簽名金鑰",
                     "View and manage a user's SSH signing keys.": "檢視和管理使用者的 SSH 簽名金鑰。",
                 "Starring": "星號",
                     "List and manage repositories a user is starring.": "列出和管理使用者加上星號的儲存庫。",
-                "Watching": "關注",
+                "Watching": "追蹤",
                     "List and change repositories a user is subscribed to.": "列出和更改使用者訂閱的儲存庫。",
 
-            // 組織許可權
-                "No organization permissions added yet": "尚未組織帳戶許可權",
-                "Organization permissions permit access to organization related resources.": "組織許可權允許訪問組織相關資源。",
+            // 組織權限
+                "No organization permissions added yet": "尚未組織帳戶權限",
+                "Organization permissions permit access to organization related resources.": "組織權限允許存取組織相關資源。",
 
                 "API Insights": "API 洞察",
                     "View statistics on how the API is being used for an organization.": "檢視 API 在組織中的使用統計。",
                 // 管理
-                    "Manage access to an organization.": "管理對組織的訪問。",
+                    "Manage access to an organization.": "管理對組織的存取。",
                 "Blocking users": "拉黑使用者",
                     "View and manage users blocked by the organization.": "檢視和管理被組織拉黑的使用者。",
                 "Campaigns": "活動",
@@ -8387,8 +8387,8 @@ defineI18nPage(I18N["zh-TW"], "settings/personal-access-tokens", () => ({ // 設
                     "View events triggered by an activity in an organization.": "檢視組織中某項活動所觸發的事件。",
                 "GitHub Copilot Business": "GitHub Copilot 商業版",
                     "Manage Copilot Business seats and settings": "管理 GitHub Copilot 商業版席位和設定",
-                "Hosted runner custom images": "託管的執行器自訂映象",
-                    "View and manage hosted runner custom images available to an organization.": "檢視和管理組織可用的託管執行器自訂映象。",
+                "Hosted runner custom images": "託管的執行器自訂映像",
+                    "View and manage hosted runner custom images available to an organization.": "檢視和管理組織可用的託管執行器自訂映像。",
                 "Issue Fields": "議題欄位",
                     "Manage issue fields for an organization.": "管理組織的議題欄位。",
                 "Issue Types": "議題型別",
@@ -8398,7 +8398,7 @@ defineI18nPage(I18N["zh-TW"], "settings/personal-access-tokens", () => ({ // 設
                 "Members": "成員",
                     "Organization members and teams.": "組織成員和團隊。",
                 // 模型
-                    "Manage model access for an organization.": "管理組織的模型訪問。",
+                    "Manage model access for an organization.": "管理組織的模型存取。",
                 "Network configurations": "網路設定",
                     "View and manage hosted compute network configurations available to an organization.": "檢視和管理組織可用的託管計算網路設定。",
                 "Organization announcement banners": "組織公告橫幅",
@@ -8436,47 +8436,47 @@ defineI18nPage(I18N["zh-TW"], "settings/personal-access-tokens", () => ({ // 設
 
             "This token will be ready for use immediately.": "該權杖將立即就緒可用。",
 
-            "New personal access token": "建立個人訪問權杖",
-                "Your new personal access token": "您的新個人訪問權杖",
+            "New personal access token": "建立個人存取權杖",
+                "Your new personal access token": "您的新個人存取權杖",
                 "will be ready for use immediately. It will expire on": "將立即就緒可用。其有效期至",
                 // [/(.+) grants you/, "$1 授予您"],
-                // [/(\d+) account permissions?/, "$1 項帳戶許可權"],
-                // [/(\d+) permissions? for all repositories:/, "所有儲存庫的 $1 項許可權"],
-                // [/(\d+) permissions? for (\d+) repositori(y|es):/, "$1 個儲存庫的 $2 項許可權"],
-                // [/(\d+) organization permissions?/, "$1 項組織許可權"],
+                // [/(\d+) account permissions?/, "$1 項帳戶權限"],
+                // [/(\d+) permissions? for all repositories:/, "所有儲存庫的 $1 項權限"],
+                // [/(\d+) permissions? for (\d+) repositori(y|es):/, "$1 個儲存庫的 $2 項權限"],
+                // [/(\d+) organization permissions?/, "$1 項組織權限"],
                 "Generating...": "生成中…",
 
-        // 檢視、更新精細化個人訪問權杖 https://github.com/settings/personal-access-tokens/<id>
+        // 檢視、更新精細化個人存取權杖 https://github.com/settings/personal-access-tokens/<id>
             "No description": "暫無描述",
-            "Created": "創建於",
+            "Created": "建立於",
                 "today": "今日",
 
-            "Access on": "訪問:",
-            "Access on the": "訪問:",
+            "Access on": "存取:",
+            "Access on the": "存取:",
             "organization": "組織",
 
-            "User permissions": "使用者許可權",
-            "Repository permissions": "儲存庫許可權",
-            "Organization permissions": "組織許可權",
+            "User permissions": "使用者權限",
+            "Repository permissions": "儲存庫權限",
+            "Organization permissions": "組織權限",
 
 
-            // 具體許可權暫時翻譯 太麻煩 主要他將讀/寫具體的許可權合併描述
+            // 具體權限暫時翻譯 太麻煩 主要他將讀/寫具體的權限合併描述
 
             // 頂部提醒
-                "Your personal access token has been updated": "您的個人訪問權杖已更新",
+                "Your personal access token has been updated": "您的個人存取權杖已更新",
 
-        // 重新生成精細化個人訪問權杖 https://github.com/settings/personal-access-tokens/<id>/regenerate
-            "Regenerate fine-grained personal access token": "重新生成精細化個人訪問權杖",
+        // 重新生成精細化個人存取權杖 https://github.com/settings/personal-access-tokens/<id>/regenerate
+            "Regenerate fine-grained personal access token": "重新生成精細化個人存取權杖",
 
-        // 開發者設定 - 個人訪問權杖（經典） https://github.com/settings/tokens
-            "No personal access token created": "沒有建立個人訪問權杖",
-            "Personal access tokens (classic)": "個人訪問權杖（經典）",
+        // 開發者設定 - 個人存取權杖（經典） https://github.com/settings/tokens
+            "No personal access token created": "沒有建立個人存取權杖",
+            "Personal access tokens (classic)": "個人存取權杖（經典）",
             "Generate new token": "生成新權杖",
                 "Fine-grained, repo-scoped": "精細化、 儲存庫域",
                 "Generate new token (classic)": "生成新權杖（經典）",
                     "For general use": "一般用途",
 
-            "Tokens you have generated that can be used to access the": "生成權杖用於訪問",
+            "Tokens you have generated that can be used to access the": "生成權杖用於存取",
 
             "Expires": "有效期至",
             "This token has no expiration date": "此權杖未設定有效期",
@@ -8484,13 +8484,13 @@ defineI18nPage(I18N["zh-TW"], "settings/personal-access-tokens", () => ({ // 設
             "Never used": "從未使用",
 
             // 生成權杖後提醒複製
-                "Make sure to copy your personal access token now. You won’t be able to see it again!": "確保立即複製您的個人訪問權杖。您將無法再看到它！",
+                "Make sure to copy your personal access token now. You won’t be able to see it again!": "確保立即複製您的個人存取權杖。您將無法再看到它！",
 
-            "Personal access tokens (classic) function like ordinary OAuth access tokens. They can be used instead of a password for Git over HTTPS, or can be used to": "個人訪問權杖（經典）的功能類似於普通的 OAuth 訪問權杖。它們可以用來代替 HTTPS 上 Git 的密碼，或者可以用來",
-            "authenticate to the API over Basic Authentication": "通過 ‘基本身份驗證’ 對 API 進行身份驗證",
+            "Personal access tokens (classic) function like ordinary OAuth access tokens. They can be used instead of a password for Git over HTTPS, or can be used to": "個人存取權杖（經典）的功能類似於普通的 OAuth 存取權杖。它們可以用來代替 HTTPS 上 Git 的密碼，或者可以用來",
+            "authenticate to the API over Basic Authentication": "通過 ‘基本身分驗證’ 對 API 進行身分驗證",
 
-        // 建立新個人訪問權杖（經典） https://github.com/settings/tokens/new
-            "New personal access token (classic)": "建立個人訪問權杖（經典）",
+        // 建立新個人存取權杖（經典） https://github.com/settings/tokens/new
+            "New personal access token (classic)": "建立個人存取權杖（經典）",
             "Note": "備註",
                 "Note can't be blank": "備註不能為空",
             "What’s this token for?": "這個權杖有什麼用？",
@@ -8501,15 +8501,15 @@ defineI18nPage(I18N["zh-TW"], "settings/personal-access-tokens", () => ({ // 設
 
 
             "Select scopes": "選擇作用域",
-                "Scopes define the access for personal tokens.": "作用域定義了個人權杖的訪問範圍。",
+                "Scopes define the access for personal tokens.": "作用域定義了個人權杖的存取範圍。",
                 "Read more about OAuth scopes.": "瞭解更多關於 OAuth 作用域的資訊。",
 
-            // 許可權
-                "Full control of private repositories": "完全控制私有儲存庫",
-                "Access commit status": "訪問提交狀態",
-                "Access deployment status": "訪問部署狀態",
-                "Access public repositories": "訪問公共儲存庫",
-                "Access repository invitations": "訪問儲存庫邀請",
+            // 權限
+                "Full control of private repositories": "完全控制私人儲存庫",
+                "Access commit status": "存取提交狀態",
+                "Access deployment status": "存取部署狀態",
+                "Access public repositories": "存取公開儲存庫",
+                "Access repository invitations": "存取儲存庫邀請",
                 "Read and write security events": "讀寫安全事件",
                 "Update GitHub Action workflows": "更新 GitHub Actions 工作流程",
                 "Upload packages to GitHub Package Registry": "將包上傳到 GitHub Packages 包註冊",
@@ -8527,11 +8527,11 @@ defineI18nPage(I18N["zh-TW"], "settings/personal-access-tokens", () => ({ // 設
                 "Read repository hooks": "讀取儲存庫鉤子",
                 "Full control of organization hooks": "完全控制組織鉤子",
                 "Create gists": "建立程式碼片段",
-                "Access notifications": "訪問通知",
+                "Access notifications": "存取通知",
                 "Update ALL user data": " 更新所有使用者資料",
                 "Read ALL user profile data": "讀取所有使用者個人資料資料",
-                "Access user email addresses (read-only)": "訪問使用者電子郵件信箱地址（唯讀）",
-                "Follow and unfollow users": "關注和取消關注使用者",
+                "Access user email addresses (read-only)": "存取使用者電子郵件信箱地址（唯讀）",
+                "Follow and unfollow users": "追蹤和取消追蹤使用者",
                 "Delete repositories": "刪除儲存庫",
                 "Read and write team discussions": "讀寫團隊討論",
                 "Read team discussions": "讀取團隊討論",
@@ -8563,8 +8563,8 @@ defineI18nPage(I18N["zh-TW"], "settings/personal-access-tokens", () => ({ // 設
                 "Some of the scopes you’ve selected are included in other scopes. Only the minimum set of necessary scopes has been saved.": "您選擇的一些作用域包含在其他作用域中。只儲存了必要作用域的最小集合。",
                 "Note has already been taken": "備註已存在",
 
-        // 重新生成個人訪問權杖（經典） https://github.com/settings/tokens/<id>/regenerate
-            "Regenerate personal access token (classic)": "重新生成個人訪問權杖（經典）",
+        // 重新生成個人存取權杖（經典） https://github.com/settings/tokens/<id>/regenerate
+            "Regenerate personal access token (classic)": "重新生成個人存取權杖（經典）",
                 "Submitting this form will generate a new token. Be aware that any scripts or applications using this token will need to be updated.": "提交此表單將產生一個新的權杖。請注意，任何使用該權杖的指令碼或應用將需要更新。",
             "Regenerate token": "重新生成權杖",
 
@@ -8607,19 +8607,19 @@ defineI18nPage(I18N["zh-TW"], "settings/personal-access-tokens", () => ({ // 設
         [/Last used within the last (\d+) years?/, "最後一次使用是最近 $1 年之內"],
         [/Limit set by ([^ ]+) organization/, "由 $1 組織設定的限制"],
         [/Selected (\d+) repositor(y|ies)./, "選定 $1 個儲存庫"],
-        // 建立個人訪問權杖對話方塊
+        // 建立個人存取權杖對話方塊
             [/(.+) grants you/, "$1 授予您"],
-            [/(\d+) account permissions?/, "$1 項帳戶許可權"],
-            [/(\d+) permissions? for all repositories:/, "所有儲存庫的 $1 項許可權"],
-            [/(\d+) permissions? for (\d+) repositori(y|es):/, "$1 個儲存庫的 $2 項許可權"],
-            [/(\d+) organization permissions?/, "$1 項組織許可權"],
+            [/(\d+) account permissions?/, "$1 項帳戶權限"],
+            [/(\d+) permissions? for all repositories:/, "所有儲存庫的 $1 項權限"],
+            [/(\d+) permissions? for (\d+) repositori(y|es):/, "$1 個儲存庫的 $2 項權限"],
+            [/(\d+) organization permissions?/, "$1 項組織權限"],
     ],
     "title": {
         "static": {
-            "Fine-grained Personal Access Tokens": "精細化的個人訪問權杖",
-            "New Fine-grained Personal Access Token": "建立精細化個人訪問權杖",
-            "Personal Access Tokens (Classic)": "個人訪問權杖（經典）",
-            "New Personal Access Token (Classic)": "建立個人訪問權杖（經典）",
+            "Fine-grained Personal Access Tokens": "精細化的個人存取權杖",
+            "New Fine-grained Personal Access Token": "建立精細化個人存取權杖",
+            "Personal Access Tokens (Classic)": "個人存取權杖（經典）",
+            "New Personal Access Token (Classic)": "建立個人存取權杖（經典）",
         },
     },
 }));
@@ -8631,7 +8631,7 @@ defineI18nPage(I18N["zh-TW"], "repository-public", () => ({ // 儲存庫 - 公�
         // 儲存庫頁面 /<user-name>/<repo-name>/
             // 被 GitHub 官方停用
             "This repository has been disabled.": "此儲存庫已被停用。",
-            "Access to this repository has been disabled by GitHub Staff due to a violation of GitHub's terms of service. If you are the owner of the repository, you may reach out to GitHub Support for more information.": "由於違反了 GitHub 的服務條款，GitHub 已禁止訪問此儲存庫。如果您是儲存庫的所有者，您可以聯絡 GitHub 支援以獲取更多資訊。",
+            "Access to this repository has been disabled by GitHub Staff due to a violation of GitHub's terms of service. If you are the owner of the repository, you may reach out to GitHub Support for more information.": "由於違反了 GitHub 的服務條款，GitHub 已禁止存取此儲存庫。如果您是儲存庫的所有者，您可以聯絡 GitHub 支援以獲取更多資訊。",
 
             // 儲存庫地址-浮動資訊視窗(僅 Android UA)
             "Navigate back to": "返回",
@@ -8642,8 +8642,8 @@ defineI18nPage(I18N["zh-TW"], "repository-public", () => ({ // 儲存庫 - 公�
                 "View invitation": "檢視邀請",
             "Updated issue templates for this repository": "已為此儲存庫更新議題範本",
 
-            // 歸檔
-            "This repository has been archived by the owner. It is now read-only.": "此儲存庫已由所有者歸檔。它現在是唯讀的。",
+            // 封存
+            "This repository has been archived by the owner. It is now read-only.": "此儲存庫已由所有者封存。它現在是唯讀的。",
 
             "Appearance settings": "外觀設定", // 未登入時出現
                 "Increase contrast": "提高對比度",
@@ -8655,7 +8655,7 @@ defineI18nPage(I18N["zh-TW"], "repository-public", () => ({ // 儲存庫 - 公�
 
             // 儲存庫違反 DMCA
             "Repository unavailable due to DMCA takedown.": "由於 DMCA 刪除，儲存庫不可用。",
-            "This repository is currently disabled due to a DMCA takedown notice. We have disabled public access to the repository. The notice has been": "由於 DMCA 刪除通知，此儲存庫當前已被停用。我們已經禁止公眾訪問該儲存庫。該通知已",
+            "This repository is currently disabled due to a DMCA takedown notice. We have disabled public access to the repository. The notice has been": "由於 DMCA 刪除通知，此儲存庫當前已被停用。我們已經禁止公眾存取該儲存庫。該通知已",
             "publicly posted": "公開發布",
             "If you are the repository owner, and you believe that your repository was disabled as a result of mistake or misidentification, you have the right to file a counter notice and have the repository reinstated. Our help articles provide more details on our": "如果您是儲存庫所有者，並且您認為您的儲存庫由於錯誤或誤認而被停用，您有權提交反通知並恢復儲存庫。我們的幫助文章提供了關於我們的更多詳細資訊",
             "DMCA takedown policy": "DMCA 刪除政策",
@@ -8709,7 +8709,7 @@ defineI18nPage(I18N["zh-TW"], "repository-public", () => ({ // 儲存庫 - 公�
             "Actions": "Actions",
             "Projects": "專案",
             "Models": "模型",
-            "Security and quality": "安全和質量",
+            "Security and quality": "安全性與品質",
             "Insights": "洞察",
             "Settings": "設定",
 
@@ -8819,16 +8819,16 @@ defineI18nPage(I18N["zh-TW"], "repository-public", () => ({ // 儲存庫 - 公�
             // 鍵盤快捷鍵
                 "Open in codespace"  : "在程式碼空間中開啟",
                 "Open in github.dev editor"  : "在 github.dev 編輯器中開啟",
-                "Open github.dev editor in a new tab"  : "在新標籤頁中開啟 github.dev 編輯器",
-                "Open cs.github.com in a new tab": "在新標籤頁中開啟 cs.github.com",
+                "Open github.dev editor in a new tab"  : "在新分頁中開啟 github.dev 編輯器",
+                "Open cs.github.com in a new tab": "在新分頁中開啟 cs.github.com",
                 "Focus secondary search bar" : "聚焦二級搜尋欄",
-                "Go to Code"                 : "跳轉到程式碼",
-                "Go to Issues"               : "跳轉到議題",
-                "Go to Pull Requests"        : "跳轉到提取要求",
-                "Go to Actions"              : "跳轉到 Actions",
-                "Go to Projects"             : "跳轉到專案",
-                "Go to Wiki"                 : "跳轉到 Wiki",
-                "Go to Discussions"          : "跳轉到討論",
+                "Go to Code"                 : "前往程式碼",
+                "Go to Issues"               : "前往議題",
+                "Go to Pull Requests"        : "前往提取要求",
+                "Go to Actions"              : "前往 Actions",
+                "Go to Projects"             : "前往專案",
+                "Go to Wiki"                 : "前往 Wiki",
+                "Go to Discussions"          : "前往討論",
 
                 "Copilot chat": "Copilot 聊天",
                 "Open Copilot chat": "開啟 Copilot 聊天",
@@ -8845,8 +8845,8 @@ defineI18nPage(I18N["zh-TW"], "repository-public", () => ({ // 儲存庫 - 公�
                 "Filter by or edit labels"     : "按標籤篩選或編輯標籤",
                 "Filter by or edit projects"   : "按專案篩選或編輯專案",
                 "Filter by or edit milestones" : "按里程碑篩選或編輯里程碑",
-                "Reply (quoting selected text)": "答覆（引用所選文本）",
-                "Open saved replies": "開啟快捷回覆（引用所選文本）",
+                "Reply (quoting selected text)": "答覆（引用所選文字）",
+                "Open saved replies": "開啟快捷回覆（引用所選文字）",
                 "Insert saved reply (with open saved replies)": "插入快捷回覆（開啟快捷回覆）",
 
                 "Pull request list": "提取要求列表",
@@ -8883,7 +8883,7 @@ defineI18nPage(I18N["zh-TW"], "repository-public", () => ({ // 儲存庫 - 公�
             "does not contain the path": "儲存庫，不包含路徑",
             "Return to the repository overview": "返回儲存庫概述",
             "Cannot find a valid ref in": "未找到有效的引用",
-            "Go to default branch": "跳轉到預設分支",
+            "Go to default branch": "前往預設分支",
 
         // 500 頁面
             "Looks like something went wrong!": "好像出了什麼問題！",
@@ -8898,7 +8898,7 @@ defineI18nPage(I18N["zh-TW"], "repository-public", () => ({ // 儲存庫 - 公�
         // 邀請繼任者提醒
             "Ensure the future of your work!": "確保您工作的未來！",
             "Consider inviting another GitHub user to be your successor.": "考慮邀請另一位 GitHub 使用者作為您的繼任者。",
-            "Inviting a successor helps ensure the continuity of your work in case you are unable to access your account.": "邀請繼任者有助於在您無法訪問帳戶時確保工作的連續性。",
+            "Inviting a successor helps ensure the continuity of your work in case you are unable to access your account.": "邀請繼任者有助於在您無法存取帳戶時確保工作的連續性。",
             "Invite a successor": "邀請繼任者",
 
         // 儲存庫贊助
@@ -8968,16 +8968,16 @@ defineI18nPage(I18N["zh-TW"], "repository-public", () => ({ // 儲存庫 - 公�
         [/This repository was archived by the owner on (.+). It is now read-only./, (match, p1) => {
             const dateRegExp = I18N["zh-TW"]["public"]["time-regexp"];
             const translatedDate = dateRegExp.reduce((acc, [pattern, replacement]) => acc.replace(pattern, replacement), p1);
-            return `此儲存庫已由所有者於${translatedDate}歸檔。它現在是唯讀的。`;
+            return `此儲存庫已由所有者於${translatedDate}封存。它現在是唯讀的。`;
         }],
         // [/, and ([^ ]+)/, ", 和 $1"], // 存在誤殺
         [/reacted with (thumbs up|thumbs down|laugh|hooray|confused|heart|rocket|eyes) emoji/, function (all, reacted) {
-            var reactedKey = {'thumbs up': "點贊", 'thumbs down': "點踩", laugh: "大笑", hooray: "歡呼", confused: "表示困惑", heart: "比心", rocket: "傳送火箭", eyes: "表示關注"};
+            var reactedKey = {'thumbs up': "點贊", 'thumbs down': "點踩", laugh: "大笑", hooray: "歡呼", confused: "表示困惑", heart: "比心", rocket: "傳送火箭", eyes: "表示追蹤"};
 
             return reactedKey[reacted];
         }],
         // 成為協作者提示
-        [/You now have push access to the ([^ ]+) repository./, "您現在擁有推送至 $1 儲存庫的許可權"],
+        [/You now have push access to the ([^ ]+) repository./, "您現在擁有推送至 $1 儲存庫的權限"],
         ...I18N["zh-TW"]["orgs-public"]["regexp"],
         // 提交 - 作者窗
         [/(\d+) authors?/, "$1 作者"],
@@ -9026,7 +9026,7 @@ defineI18nPage(I18N["zh-TW"], "page-new-repo", () => ({// 儲存庫 - 建立/匯
                 "directory to get started.": "目錄下以便開始工作。",
 
                 // 組織儲存庫
-                "You may not create private repositories by organization policy.": "根據組織政策，您不能建立私有儲存庫。",
+                "You may not create private repositories by organization policy.": "根據組織政策，您不能建立私人儲存庫。",
 
             "Description": "描述",
                 "(optional)": "（可選）",
@@ -9050,22 +9050,22 @@ defineI18nPage(I18N["zh-TW"], "page-new-repo", () => ({// 儲存庫 - 建立/匯
                     // 篩選 - 無範本
                     "You haven't created any items yet": "您尚未建立任何專案",
                         "Please add or create new items to populate the list.": "請新增或建立新專案以填充列表。",
-            "Choose a license": "選擇許可證",
-                "A license tells others what they can and can't do with your code.": "許可證告訴其他人，他們可以使用您的程式碼做什麼和不能做什麼。",
-                "Learn more about licenses.": "瞭解更多關於許可證的資訊。",
-                "License:": "許可證：",
+            "Choose a license": "選擇授權",
+                "A license tells others what they can and can't do with your code.": "授權告訴其他人，他們可以使用您的程式碼做什麼和不能做什麼。",
+                "Learn more about licenses.": "瞭解更多關於授權的資訊。",
+                "License:": "授權：",
 
-                    "License": "許可證",
+                    "License": "授權",
 
             // 市場應用列表
-            "Grant your Marketplace apps access to this repository": "授予市場應用訪問該儲存庫的許可權",
+            "Grant your Marketplace apps access to this repository": "授予市場應用存取該儲存庫的權限",
             "You are": "您",
             "subscribed to": "訂閱了",
             "Marketplace app": "個市場應用",
             "s": " ",
 
-            "You are creating a public repository in your personal account.": "您正在個人帳戶中建立公共儲存庫",
-            "You are creating a private repository in your personal account.": "您正在個人帳戶中建立私有儲存庫",
+            "You are creating a public repository in your personal account.": "您正在個人帳戶中建立公開儲存庫",
+            "You are creating a private repository in your personal account.": "您正在個人帳戶中建立私人儲存庫",
 
             "This will set": "這將設定",
             "as the default branch.": "為預設分支。",
@@ -9096,7 +9096,7 @@ defineI18nPage(I18N["zh-TW"], "page-new-repo", () => ({// 儲存庫 - 建立/匯
 
             "Please enter your credentials if required for cloning your remote repository.": "如果需要複製遠端儲存庫，請輸入您的憑證。",
             "Your username for your source repository": "源儲存庫使用者名稱",
-            "Your access token or password for your source repository": "源儲存庫的訪問權杖或密碼",
+            "Your access token or password for your source repository": "源儲存庫的存取權杖或密碼",
 
             "Your new repository details": "新儲存庫詳情",
             //"Owner": "所有者",
@@ -9191,11 +9191,11 @@ defineI18nPage(I18N["zh-TW"], "page-new-repo", () => ({// 儲存庫 - 建立/匯
                     "Choose a .gitignore template": "選擇 .gitignore 範本",
                         "Search templates": "搜尋範本",
                         "No .gitignore": "無",
-                "Add license": "新增許可證",
-                    "Licenses explain how others can use your code.": "許可證解釋其他人如何使用您的程式碼。",
-                    "About licenses": "關於許可證",
+                "Add license": "新增授權",
+                    "Licenses explain how others can use your code.": "授權解釋其他人如何使用您的程式碼。",
+                    "About licenses": "關於授權",
 
-                    "Search licenses": "選擇許可證",
+                    "Search licenses": "選擇授權",
                     "No license": "無",
                 "Connect GitHub Apps": "連線 GitHub 應用",
                     "Connect this repository to apps": "將此儲存庫連線到",
@@ -9218,8 +9218,8 @@ defineI18nPage(I18N["zh-TW"], "page-new-repo", () => ({// 儲存庫 - 建立/匯
     },
     "regexp": [ // 正規表示式翻譯
         // [/([^ ]+) is available\./,"$1 名稱可用。"],
-        [/You are creating a public repository in the ([^ ]+) organization./,"您正在 $1 組織中建立一個公共儲存庫。"], // 建立組織的公共儲存庫
-        [/You are creating a private repository in the ([^ ]+) organization./,"您正在 $1 組織中建立一個私有儲存庫。"], // 建立組織的私有儲存庫
+        [/You are creating a public repository in the ([^ ]+) organization./,"您正在 $1 組織中建立一個公開儲存庫。"], // 建立組織的公開儲存庫
+        [/You are creating a private repository in the ([^ ]+) organization./,"您正在 $1 組織中建立一個私人儲存庫。"], // 建立組織的私人儲存庫
         // [/\(fork already exists\)/, "（Fork已存在）"], // Fork頁面
         // [/\(repository already exists\)/, "（儲存庫已存在）"], // Fork頁面
         [/You are creating a fork in the ([^ ]+) organization./, "您正在 $1 組織中建立一個Fork。"], // Fork頁面
@@ -9274,12 +9274,12 @@ defineI18nPage(I18N["zh-TW"], "repository", () => ({ // 儲存庫頁面 /<user-n
 
             // 操作條
                 "forked from": "Fork 自",
-                "Public repository · Forked from": "公共儲存庫 · Fork 自", // Android UA 下出現
-                "Public repository · Generated from": "公共儲存庫 · 建立自", // 同上
-                "Public archive repository": "公共歸檔儲存庫",
-                "Public archive repository · Forked from": "公共歸檔儲存庫 · Fork 自",
+                "Public repository · Forked from": "公開儲存庫 · Fork 自", // Android UA 下出現
+                "Public repository · Generated from": "公開儲存庫 · 建立自", // 同上
+                "Public archive repository": "公共封存儲存庫",
+                "Public archive repository · Forked from": "公共封存儲存庫 · Fork 自",
                 "generated from": "建立自",
-                "mirrored from": "映象自",
+                "mirrored from": "鏡像來源：",
 
                 "Pin": "置頂",
                     "Pin this repository to your profile": "置頂此儲存庫到您的個人資料",
@@ -9298,8 +9298,8 @@ defineI18nPage(I18N["zh-TW"], "repository", () => ({ // 儲存庫頁面 /<user-n
 
                 "Ignoring": "忽略",
                 "Stop ignoring": "取消忽略",
-                "Watch": "關注",
-                "Unwatch": "取消關注",
+                "Watch": "追蹤",
+                "Unwatch": "取消追蹤",
 
                 "Star": "星號",
                 "Unstar": "已加星號",
@@ -9320,7 +9320,7 @@ defineI18nPage(I18N["zh-TW"], "repository", () => ({ // 儲存庫頁面 /<user-n
                 "Switch to the classic experience": "切換到經典體驗",
 
 
-                // 關注 & 訂閱通知設定 下拉選單
+                // 追蹤 & 訂閱通知設定 下拉選單
                 "Notification settings": "通知設定", //小屏模式
                 "Subscribe to events for": "訂閱事件",
                 "Notifications": "通知",
@@ -9397,7 +9397,7 @@ defineI18nPage(I18N["zh-TW"], "repository", () => ({ // 儲存庫頁面 /<user-n
                 "You can publish this Action to the GitHub Marketplace": "您可以將此 Action 釋出到 GitHub 市場",
                 "Draft a release": "起草釋出",
 
-            // 訪問已刪除的分支
+            // 存取已刪除的分支
             "This commit does not belong to any branch on this repository, and may belong to a fork outside of the repository.": "這個提交不屬於本儲存庫的任何分支，可能屬於儲存庫以外的分支。",
 
             // 最近有了新提交提醒
@@ -9466,7 +9466,7 @@ defineI18nPage(I18N["zh-TW"], "repository", () => ({ // 儲存庫頁面 /<user-n
 
                     "Open with GitHub Desktop": "在 GitHub Desktop 中開啟",
                         "Launching GitHub Desktop": "GitHub Desktop 啟動中",
-                            "If nothing happens,": "如果沒有響應",
+                            "If nothing happens,": "如果沒有回應",
                             "download GitHub Desktop": "下載 GitHub Desktop",
                             "and try again.": "並重試",
                     "Open with Visual Studio": "在 Visual Studio 中開啟",
@@ -9483,8 +9483,8 @@ defineI18nPage(I18N["zh-TW"], "repository", () => ({ // 儲存庫頁面 /<user-n
 
                 // 程式碼空間
                     // 維護提示
-                        "Codespaces is undergoing maintenance. Users may experience connection issues during this time, for more details please visit": "程式碼空間正在維護。在此期間，使用者可能會遇到連線問題。更多詳情請訪問",
-                        "Codespaces will be undergoing maintenance. Users may experience connection issues during this time, for more details please visit": "程式碼空間將進行維護。在此期間，使用者可能會遇到連線問題。更多詳情請訪問",
+                        "Codespaces is undergoing maintenance. Users may experience connection issues during this time, for more details please visit": "程式碼空間正在維護。在此期間，使用者可能會遇到連線問題。更多詳情請存取",
+                        "Codespaces will be undergoing maintenance. Users may experience connection issues during this time, for more details please visit": "程式碼空間將進行維護。在此期間，使用者可能會遇到連線問題。更多詳情請存取",
                         "this announcement": "此公告",
                     "Your workspaces in the cloud": "您在雲端的工作空間",
                     //[/Create a codespace on ([^ ]+)/, "在 $1 上建立程式碼空間"],
@@ -9550,7 +9550,7 @@ defineI18nPage(I18N["zh-TW"], "repository", () => ({ // 儲存庫頁面 /<user-n
                             "Checking branch status": "檢查分支情況",
                             "Create branch": "建立分支",
                         "Export changes to a fork": "將更改匯出到Fork",
-                            "You do not have write access to this codespace's repository. This will create a new fork of the repository at": "您沒有對此程式碼空間的儲存庫的寫訪問許可權。這將建立一個新的儲存庫分支在",
+                            "You do not have write access to this codespace's repository. This will create a new fork of the repository at": "您沒有對此程式碼空間的儲存庫的寫存取權限。這將建立一個新的儲存庫分支在",
                             ", reassign your codespace to that fork, and export your changes to a new branch.": "，將程式碼空間重新分配給該Fork，並將更改匯出到新分支。",
                             "Create fork": "建立Fork",
                         "Change machine type": "修改機器型別",
@@ -9629,7 +9629,7 @@ defineI18nPage(I18N["zh-TW"], "repository", () => ({ // 儲存庫頁面 /<user-n
                 "Discard": "丟棄", // 新版儲存庫概述
                 "to make this branch match the upstream repository.": "，以使本分支與上游儲存庫一致。", // 新版儲存庫概述
                 "will be removed from this branch.": "將從本分支中刪除。", // 新版儲存庫概述
-                "You can resolve merge conflicts using the command line and a text editor.": "您可以使用命令列和文本編輯器解決合併衝突。",
+                "You can resolve merge conflicts using the command line and a text editor.": "您可以使用命令列和文字編輯器解決合併衝突。",
                 // [/Discard (\d+) commits?/, "丟棄 $1 個提交"],
                 "Discarding changes...": "放棄更改…",
 
@@ -9666,7 +9666,7 @@ defineI18nPage(I18N["zh-TW"], "repository", () => ({ // 儲存庫頁面 /<user-n
             "Add a README": "新增 README",
 
             // 右側欄
-            "Watchers": "關注者",
+            "Watchers": "追蹤者",
             "Forks": "Fork",
             // 與使用者名稱同名儲存庫 編輯 README
             "is a special repository.": "是一個特殊的儲存庫。",
@@ -9699,18 +9699,18 @@ defineI18nPage(I18N["zh-TW"], "repository", () => ({ // 儲存庫頁面 /<user-n
             "README": "自述檔案",
             "Repository files navigation": "儲存庫檔案導覽",
             "Contributing": "貢獻指南",
-            "View license": "檢視許可證",
-                "GPL-3.0 license": "GPL-3.0 許可證",
-                "AGPL-3.0 license": "AGPL-3.0 許可證",
-                "LGPL-3.0 license": "LGPL-3.0 許可證",
-                "MIT license": "MIT 許可證",
-                "Apache-2.0 license": "Apache-2.0 許可證",
-                "CC-BY-SA-4.0 license": "CC-BY-SA-4.0 許可證",
-                "OFL-1.1 license": "OFL-1.1 許可證",
-                "0BSD license": "0BSD 許可證",
-                "BSD-3-Clause license": "BSD-3-Clause 許可證",
-                "CC0-1.0 license": "CC0-1.0 許可證",
-                "WTFPL license": "WTFPL 許可證",
+            "View license": "檢視授權",
+                "GPL-3.0 license": "GPL-3.0 授權",
+                "AGPL-3.0 license": "AGPL-3.0 授權",
+                "LGPL-3.0 license": "LGPL-3.0 授權",
+                "MIT license": "MIT 授權",
+                "Apache-2.0 license": "Apache-2.0 授權",
+                "CC-BY-SA-4.0 license": "CC-BY-SA-4.0 授權",
+                "OFL-1.1 license": "OFL-1.1 授權",
+                "0BSD license": "0BSD 授權",
+                "BSD-3-Clause license": "BSD-3-Clause 授權",
+                "CC0-1.0 license": "CC0-1.0 授權",
+                "WTFPL license": "WTFPL 授權",
                 "Unknown": "未知",
             "Code of conduct": "行為準則",
             "Security policy": "安全政策",
@@ -9722,12 +9722,12 @@ defineI18nPage(I18N["zh-TW"], "repository", () => ({ // 儲存庫頁面 /<user-n
             "Custom properties": "自訂屬性",
             "star": "星號",
             "stars": "星號",
-            "watching": "關注",
+            "watching": "追蹤",
             "fork": "Fork",
             "forks": "Fork",
             "Report repository": "舉報儲存庫",
-            "Public repository": "公共儲存庫", //小屏模式
-            "Private repository": "私有儲存庫", //小屏模式
+            "Public repository": "公開儲存庫", //小屏模式
+            "Private repository": "私人儲存庫", //小屏模式
 
 
             // 儲存庫描述編輯 對話方塊
@@ -9737,7 +9737,7 @@ defineI18nPage(I18N["zh-TW"], "repository", () => ({ // 儲存庫頁面 /<user-n
             "Short description of this repository": "簡短的描述下您的儲存庫",
             "Website": "網站",
             "Enter a valid URL": "請輸入有效的 URL",
-            "Use your GitHub Pages website": "使用您的 GitHub Pages 站點",
+            "Use your GitHub Pages website": "使用您的 GitHub Pages 網站",
             "Topics": "主題",
                 "(press backspace or delete to remove)": "（按退格鍵或刪除鍵移除）",
             "(separate with spaces)": "（空格分隔）",
@@ -9783,9 +9783,9 @@ defineI18nPage(I18N["zh-TW"], "repository", () => ({ // 儲存庫頁面 /<user-n
                 "Define community standards, signal a welcoming and inclusive project, and outline procedures for handling abuse by adding a code of conduct.": "通過新增行為準則，明確社群標準，體現專案的歡迎和包容性，並概述處理濫用行為的程式。",
 
             // /<user-name>/<repo-name>#license
-                "License": "許可證",
-                "Add a license": "新增許可證",
-                "Add a license to your repository to make it clear how others can use, change, and contribute to your project.": "向儲存庫中新增許可證，以明確其他人可以如何使用、更改您的專案併為您的專案做出貢獻。",
+                "License": "授權",
+                "Add a license": "新增授權",
+                "Add a license to your repository to make it clear how others can use, change, and contribute to your project.": "向儲存庫中新增授權，以明確其他人可以如何使用、更改您的專案併為您的專案做出貢獻。",
 
             // /<user-name>/<repo-name>#security
                 "Add a security policy": "新增安全策略",
@@ -9814,7 +9814,7 @@ defineI18nPage(I18N["zh-TW"], "repository", () => ({ // 儲存庫頁面 /<user-n
                 "Use GitHub's AI pair programmer to autocomplete suggestions as you code.": "使用 GitHub 的 AI 配對程式設計師在您編碼時自動完成建議。",
                 "Get started with GitHub Copilot": "開始使用 GitHub Copilot",
             "Add collaborators to this repository": "將協作者新增到此儲存庫",
-                "Search for people using their GitHub username or email address.": "使用 GitHub 使用者名稱或電子電子郵件地址搜尋人員。",
+                "Search for people using their GitHub username or email address.": "使用 GitHub 使用者名稱或電子郵件地址搜尋人員。",
                 "Invite collaborators": "邀請協作者",
             "Quick setup": "快速安裝",
             "— if you’ve done this kind of thing before": "- 如果您以前做過這樣的事",
@@ -9863,7 +9863,7 @@ defineI18nPage(I18N["zh-TW"], "repository", () => ({ // 儲存庫頁面 /<user-n
             "History": "歷史",
 
             "Top": "頂部",
-            "Jump to file": "跳轉到檔案",
+            "Jump to file": "前往檔案",
 
             "Name": "名稱",
             "Last commit message": "最後提交訊息",
@@ -9940,7 +9940,7 @@ defineI18nPage(I18N["zh-TW"], "repository", () => ({ // 儲存庫頁面 /<user-n
         [/and ([^ ]+) were installed on this repository/, "和 $1 已安裝到此儲存庫"], // 頂部提示：市場應用（如果有）
         [/([^ ]+) and (\d+) other licenses found/, function(all, lic, num){
             var licKey = {'Unknown': '未知'};
-            return licKey[lic] + '和另外' + num + '個許可證';
+            return licKey[lic] + '和另外' + num + '個授權';
         }],
         [/First (\d+) files? shown./, "顯示前 $1 個檔案。"],
         [/Copy \"(.+)\" to clipboard/, "複製“$1”到剪下板"],
@@ -10216,7 +10216,7 @@ defineI18nPage(I18N["zh-TW"], "repository/pull_issue_public", () => ({ // 儲存
                     "Learn about draft PRs": "瞭解提取要求草案",
                         "Try draft pull requests": "嘗試提取要求草案",
                         "Open an in-progress pull request without asking for formal review or risking an unwanted merge. When you're ready for code review, you can mark your draft pull request as ready for review, which will request reviews from any code owners.": "開啟尚在途中的提取要求而不請求正式審查，也不必冒險在暫不需要時合併。當您就緒，可供程式碼審查時，您可以將提取要求草案標記為可供審查，這將請求任何程式碼擁有者進行審查。",
-                        "Ask admin for access": "向管理員請求許可權",
+                        "Ask admin for access": "向管理員請求權限",
                     "Convert to draft": "設定為草案",
                         // 設定草案對話方塊
                             "Convert this pull request to draft?": "將此提取要求轉換為草案？", // 提取要求
@@ -10255,7 +10255,7 @@ defineI18nPage(I18N["zh-TW"], "repository/pull_issue_public", () => ({ // 儲存
                     "good first issue": "好的首發議題",
                         "Good for newcomers": "適合新人",
                     "help wanted": "需要幫助",
-                        "Extra attention is needed": "需要特別關注",
+                        "Extra attention is needed": "需要特別追蹤",
                     "invalid": "無效",
                         "This doesn't seem right": "這似乎不對",
                     "question": "問題",
@@ -10299,12 +10299,12 @@ defineI18nPage(I18N["zh-TW"], "repository/pull_issue_public", () => ({ // 儲存
                 "You're not receiving notifications from this thread.": "您沒有收到來自該話題的通知。",
                 "You're receiving notifications because you're subscribed to this thread.": "您收到通知是因為您訂閱了該話題。",
                 "You’re receiving notifications because you’re subscribed to this thread.": "您收到通知是因為您訂閱了該話題。",
-                "You’re receiving notifications because you’re watching this repository.": "您收到通知是因為您正在關注此儲存庫。",
+                "You’re receiving notifications because you’re watching this repository.": "您收到通知是因為您正在追蹤此儲存庫。",
                 "You’re receiving notifications because you authored the thread.": "您收到通知是因為您提出了該話題。",
                 "You’re receiving notifications because you were mentioned.": "您收到通知是因為有人 @您。",
                 "You’re receiving notifications because you commented.": "您收到通知是因為您發表了留言。",
-                "You’re receiving notifications because you are watching pull requests on this repository.": "您收到通知是因為您正在關注此儲存庫上的提取要求。",
-                "You’re receiving notifications because you are watching issues on this repository.": "您收到通知是因為您正在關注此儲存庫上的議題。",
+                "You’re receiving notifications because you are watching pull requests on this repository.": "您收到通知是因為您正在追蹤此儲存庫上的提取要求。",
+                "You’re receiving notifications because you are watching issues on this repository.": "您收到通知是因為您正在追蹤此儲存庫上的議題。",
                 "You’re receiving notifications because you modified the open/close state.": "您收到通知是因為您修改了開啟/關閉狀態。",
                 "You’re receiving notifications because you were assigned.": "您收到通知是因為您受理了它。",
                 "You’re ignoring this repository.": "您忽略了這個儲存庫。",
@@ -10339,14 +10339,14 @@ defineI18nPage(I18N["zh-TW"], "repository/pull_issue_public", () => ({ // 儲存
                     "to this issue.": "到該議題。",
                     "to this pull request.": "到該提取要求。",
                     "You and other collaborators": "您和其他協作者",
-                    "with access": "有許可權訪問",
+                    "with access": "有權限存取",
                     "to this repository": "該儲存庫",
                     "can still leave comments": "仍然可以留言",
                     "that others can see.": "其他人可以看到。",
                     "You can always unlock this issue again in the future.": "您今後仍可以隨時再次解鎖此議題。",
                     "You can always unlock this pull request again in the future.": "您今後仍可以隨時再次解鎖此提取要求。",
                     "Other users can't add new comments to this issue. You and other members of teams with": "其他使用者無法在此議題下新增新留言。您及",
-                    "write access": "有權訪問",
+                    "write access": "有權存取",
                     "to this repository can still leave comments that others can see. You can always unlock this issue again in the future.": "該儲存庫的團隊成員仍可發表其他使用者可見的留言。您隨時可以在未來重新解鎖此議題。",
                     "Reason for locking": "鎖定原因",
                     "Choose a reason": "選擇原因",
@@ -10419,7 +10419,7 @@ defineI18nPage(I18N["zh-TW"], "repository/pull_issue_public", () => ({ // 儲存
                 "Sign in to comment": "登入後留言",
     },
     "regexp": [ // 正規表示式翻譯
-        // [/At least (\d+) approving reviews? is required by reviewers with write access./, "具有寫入許可權的審查者至少需要 $1 次審查批准。"],
+        // [/At least (\d+) approving reviews? is required by reviewers with write access./, "具有寫入權限的審查者至少需要 $1 次審查批准。"],
         [/(\+\d+) more reviewers?/, "另外 $1 個審查者"],
         [/(\d+) linked issues?/, "連結 $1 個議題"],
         [/Assigned to (.*)/, "分配給 $1"],
@@ -10456,10 +10456,10 @@ defineI18nPage(I18N["zh-TW"], "repository/issues", () => ({ // 儲存庫 - 議�
         // 儲存庫 --> 議題 標籤卡/<user-name>/<repo-name>/issues
         // /<user-name>/<repo-name>/labels/<label-name>
             // 歡迎資訊
-            "Welcome to issues!": "歡迎關注議題！",
+            "Welcome to issues!": "歡迎追蹤議題！",
             "Issues are used to track todos, bugs, feature requests, and more. As issues are created, they’ll appear here in a searchable and filterable list. To get started, you should": "議題用於跟蹤待辦事項、錯誤、功能請求等。建立議題後，它們將出現在可搜尋和可篩選的列表中。要開始，您應該",
             "create an issue": "建立議題",
-                "Open issue creation in fullscreen": "全屏", // 有議題範本時
+                "Open issue creation in fullscreen": "全螢幕", // 有議題範本時
 
             "Label issues and pull requests for new contributors": "標記新貢獻者的議題和提取要求",
             "Now, GitHub will help potential first-time contributors": "現在，GitHub 將幫助潛在的首次貢獻者",
@@ -10496,7 +10496,7 @@ defineI18nPage(I18N["zh-TW"], "repository/issues", () => ({ // 儲存庫 - 議�
                     "Thumbs down": "點踩",
                     "Rocket": "火箭",
                     "Hooray": "歡呼",
-                    "Eyes": "關注",
+                    "Eyes": "追蹤",
                     "Heart": "比心",
                     "Laugh": "大笑",
                     "Confused": "困惑",
@@ -10666,7 +10666,7 @@ defineI18nPage(I18N["zh-TW"], "repository/issues", () => ({ // 儲存庫 - 議�
                         // 視窗
                             "Assign Copilot to issue": "分配議題給 Copilot",
                             "Feedback": "意見回饋",
-                                "Copilot will open a pull request using the issue's description, comments, and the additional prompt if you provide one. Choose a custom agent to tailor Copilot for specific tasks.": "Copilot 將根據議題的描述、留言以及您提供的額外提示詞（若有）來開啟提取要求。您可以選擇自訂AI 代理，以便針對特定任務定製 Copilot。",
+                                "Copilot will open a pull request using the issue's description, comments, and the additional prompt if you provide one. Choose a custom agent to tailor Copilot for specific tasks.": "Copilot 將根據議題的描述、留言以及您提供的額外提示詞（若有）來開啟提取要求。您可以選擇自訂AI 代理，以便針對特定任務自訂 Copilot。",
                                 "Optional prompt": "提示詞（可選）",
                                     "Provide additional instructions for Copilot": "提供可選提示給 Copilot",
                                 "Auto": "自動",
@@ -10754,9 +10754,9 @@ defineI18nPage(I18N["zh-TW"], "repository/issues", () => ({ // 儲存庫 - 議�
                 "Linked": "已連結",
                     "Has linked": "包含已連結",
                     "Exclude linked": "排除已連結",
-                "Archived": "已歸檔",
-                    "Has archived": "包含已歸檔",
-                    "Exclude archived": "排除已歸檔",
+                "Archived": "已封存",
+                    "Has archived": "包含已封存",
+                    "Exclude archived": "排除已封存",
                     "True": "是",
                     "False": "否",
                 "Reaction count": "表情回應數",
@@ -11079,12 +11079,12 @@ defineI18nPage(I18N["zh-TW"], "repository/issues", () => ({ // 儲存庫 - 議�
                 "Transfer issue": "轉移議題",
                     // 轉移議題 對話方塊
                         "Transfer this issue": "轉移議題",
-                            "This does not scrub any issue content. Content such as text references to other issues, pull requests, projects and teams will still appear in the description or comments. Labels will be transferred.": "該操作不會清除任何議題內容。對其它議題、提取要求、專案和團隊的文本引用仍會保留在描述或留言中。標籤將會被轉移。",
+                            "This does not scrub any issue content. Content such as text references to other issues, pull requests, projects and teams will still appear in the description or comments. Labels will be transferred.": "該操作不會清除任何議題內容。對其它議題、提取要求、專案和團隊的文字引用仍會保留在描述或留言中。標籤將會被轉移。",
                             "Repository projects assigned to this issue will not transfer to the new location": "分配給此議題的儲存庫專案不會轉移到新位置",
                         "Choose a repository": "選擇儲存庫",
                         "Find a repository": "搜尋儲存庫",
                         "Warning!": "警告！",
-                            "Transferring an issue does not scrub any issue content. Content such as text references to other issues, pull requests, projects, teams will remain in this issue's descriptions and comments.": "轉移議題不會清除任何議題內容。諸如對其他議題、提取要求、專案、團隊的文本引用等內容將保留在此議題的描述和留言中。",
+                            "Transferring an issue does not scrub any issue content. Content such as text references to other issues, pull requests, projects, teams will remain in this issue's descriptions and comments.": "轉移議題不會清除任何議題內容。諸如對其他議題、提取要求、專案、團隊的文字引用等內容將保留在此議題的描述和留言中。",
                             "Assignees, labels and milestones will be transferred if they are present in the target repository.": "如果目標儲存庫中存在受讓人、標籤和里程碑，它們將被轉移。",
                 "Clone issue": "複製議題",
                 "Convert to discussion": "轉為討論",
@@ -11144,16 +11144,16 @@ defineI18nPage(I18N["zh-TW"], "repository/issues", () => ({ // 儲存庫 - 議�
                 "Viewing edit": "檢視編輯",
                 "Delete revision": "刪除修訂",
             "Reopen Issue": "重新開啟議題",
-                "You do not have permissions to reopen this issue": "您沒有許可權重新開啟此議題",
+                "You do not have permissions to reopen this issue": "您沒有權限重新開啟此議題",
             // 留言刪除對話方塊
                 "Delete comment": "刪除留言",
                 "Are you sure you'd like to delete this comment?": "您確定要刪除這條留言嗎？",
             // 關閉議題
-                "You do not have permissions to close this issue": "您沒有許可權關閉此議題",
+                "You do not have permissions to close this issue": "您沒有權限關閉此議題",
             "Add files": "新增檔案", // 小屏模式
 
         // 議題標籤管理 /<user-name>/<repo-name>/issues/labels
-        // 儲存庫 --> 標籤頁面 /<user-name>/<repo-name>/labels
+        // 儲存庫 --> 分頁面 /<user-name>/<repo-name>/labels
             "Labels": "標籤",
             "Search all labels": "搜尋所有標籤",
 
@@ -11191,7 +11191,7 @@ defineI18nPage(I18N["zh-TW"], "repository/issues", () => ({ // 儲存庫 - 議�
                 "good first issue": "好的首發議題",
                     "Good for newcomers": "適合新人",
                 "help wanted": "需要幫助",
-                    "Extra attention is needed": "需要特別關注",
+                    "Extra attention is needed": "需要特別追蹤",
                 "invalid": "無效",
                     "This doesn't seem right": "這似乎不對",
                 "question": "問題",
@@ -11199,8 +11199,8 @@ defineI18nPage(I18N["zh-TW"], "repository/issues", () => ({ // 儲存庫 - 議�
                 "wontfix": "不會修復",
                     "This will not be worked on": "這將不會被處理",
 
-            // [/open issues? and pull requests?/, "個開啟的議題和提取要求"], // 標籤頁面
-            // [/open issues? or pull requests?/, "個開啟的議題或提取要求"], // 標籤頁面
+            // [/open issues? and pull requests?/, "個開啟的議題和提取要求"], // 分頁面
+            // [/open issues? or pull requests?/, "個開啟的議題或提取要求"], // 分頁面
 
             "Convert to discussions": "轉為討論",
                 // 轉換議題為討論 對話方塊
@@ -11210,7 +11210,7 @@ defineI18nPage(I18N["zh-TW"], "repository/issues", () => ({ // 儲存庫 - 議�
                     // "What happens when an issue is converted into a discussion:": "將議題轉化為討論時，會發生什麼：",
                     "Issue will be locked": "議題將被鎖定",
                     // "Title, description, and author will be the same as the issue": "標題、描述和作者將與議題相同",
-                    "Existing links will redirect to the new discussion": "現有連結將重定向至新討論",
+                    "Existing links will redirect to the new discussion": "現有連結將重新導向至新討論",
                     // "All comments and reactions will be the same as the issue": "所有留言和反應將與議題相同",
                     "Discussions do not have tasklists": "討論沒有任務列表",
                     "Discussions do not have assignees": "討論沒有受理人",
@@ -11308,7 +11308,7 @@ defineI18nPage(I18N["zh-TW"], "repository/issues", () => ({ // 儲存庫 - 議�
         [/added (\d+) commits? that reference this issue/, "新增 $1 個引用此議題的提交"],
         [/This issue will close once commit ([a-f0-9]{7}) is merged into the \'([^ ]+)\' branch./, "此議題將在提交 $1 合併到 '$2' 分支後關閉。"],
 
-        // 標籤頁面
+        // 分頁面
         [/open issues? and pull requests?/, "個開啟的議題和提取要求"],
         [/open issues? or pull requests?/, "個開啟的議題或提取要求"],
         [/Are you sure you want to convert (\d+) issues? with the following label to (?:a |)discussions?\?/, "您確定要將帶有以下標籤的 $1 條議題轉換為討論嗎？"],
@@ -11511,7 +11511,7 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
                 "Past 24 hours": "過去 24 小時",
                 "Past 7 days": "過去 7 天",
                 "Past 30 days": "過去 30 天",
-                "Search loaded activity by username, automation name, commit summary, or commit SHA. All words must match; use quotes for a phrase. Combine text with type:, actor: (login or ID), and since: (available preset or ISO timestamp). Use commas for multiple types or actors.": "按使用者名稱、自動化名稱、提交摘要或提交 SHA 搜尋已載入的活動。所有詞都必須匹配，搜尋短語時請使用引號。可使用 type:、actor:（登入名或 ID）和 since:（預設值或 ISO 時間戳）篩選。多個型別或操作人用逗號分隔。",
+                "Search loaded activity by username, automation name, commit summary, or commit SHA. All words must match; use quotes for a phrase. Combine text with type:, actor: (login or ID), and since: (available preset or ISO timestamp). Use commas for multiple types or actors.": "按使用者名稱、自動化名稱、提交摘要或提交 SHA 搜尋已載入的活動。所有詞都必須匹配，搜尋短語時請使用引號。可使用 type:、actor:（登入名稱或 ID）和 since:（預設值或 ISO 時間戳）篩選。多個型別或操作人用逗號分隔。",
 
             // 新版概況：留言與審查
                 "Skip comments": "跳過留言",
@@ -11584,14 +11584,14 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
                     "Work fast with our official CLI.": "使用我們的官方 CLI 快速工作。",
                     "Checkout with GitHub Desktop": "使用 GitHub Desktop 檢出",
                         "Launching GitHub Desktop": "GitHub Desktop 啟動中",
-                        "If nothing happens,": "如果沒有響應",
+                        "If nothing happens,": "如果沒有回應",
                             "download GitHub Desktop": "下載 GitHub Desktop",
                             "and try again.": "並重試",
 
                 // 程式碼空間
                     // 維護提示
-                        "Codespaces is undergoing maintenance. Users may experience connection issues during this time, for more details please visit": "程式碼空間正在維護。在此期間，使用者可能會遇到連線問題。更多詳情請訪問",
-                        "Codespaces will be undergoing maintenance. Users may experience connection issues during this time, for more details please visit": "程式碼空間將進行維護。在此期間，使用者可能會遇到連線問題。更多詳情請訪問",
+                        "Codespaces is undergoing maintenance. Users may experience connection issues during this time, for more details please visit": "程式碼空間正在維護。在此期間，使用者可能會遇到連線問題。更多詳情請存取",
+                        "Codespaces will be undergoing maintenance. Users may experience connection issues during this time, for more details please visit": "程式碼空間將進行維護。在此期間，使用者可能會遇到連線問題。更多詳情請存取",
                         "this announcement": "此公告",
                     "This pull request must be reopened to create new codespaces on it.": "必須重新開啟此提取要求才能在其上建立新的程式碼空間。",
                     "Your workspaces in the cloud": "您在雲端的工作空間",
@@ -11649,7 +11649,7 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
                     "You seem to have a billing issue. Please adjust your billing settings to continue using codespaces.": "您似乎遇到了帳單問題。請調整您的帳單設定以繼續使用程式碼空間。",
 
                     // 被拉黑
-                        "Repository access limited": "儲存庫訪問受限",
+                        "Repository access limited": "儲存庫存取受限",
                             "You do not have access to push to this repository and its owner has disabled forking.": "您無權推送到此儲存庫，其所有者已停用了Fork。",
 
                     // [/Codespace \"(.+)\" stopped./, "程式碼空間 “$1” 已停止。"],
@@ -11666,7 +11666,7 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
             // 自動修復漏洞 提示
                 "This automated pull request fixes a": "這個自動提取要求將修復了一個",
                 "security vulnerability": "安全漏洞",
-                "Only users with access to Dependabot alerts can see this message.": "只有有權訪問 Dependabot 警報的使用者才能看到此訊息。",
+                "Only users with access to Dependabot alerts can see this message.": "只有有權存取 Dependabot 警報的使用者才能看到此訊息。",
                 "Learn more about Dependabot security updates": "瞭解更多關於 Dependabot 安全更新的資訊",
                 "opt out": "選擇退出",
             // 頂部提醒
@@ -11734,17 +11734,17 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
                 "Allow edits by maintainers": "允許維護者進行編輯",
                     "Allowing edits by maintainers": "允許維護者進行編輯",
                     "If checked, users with write access to": "若勾選此項，擁有對",
-                    "can add new commits to": "具有寫入許可權的使用者可以在您的",
+                    "can add new commits to": "具有寫入權限的使用者可以在您的",
                     "branch.": "分支上新增新的提交。",
                     "You can always change this setting later.": "您可以隨時修改此設定。",
-                    "Note: By granting write access, maintainers could potentially edit your repository's workflows to reveal values of secrets and gain access to other branches.": "注意：通過授予寫入許可權，維護者可能會編輯您儲存庫的工作流程以揭示機密值，並獲取對其他分支的訪問許可權。",
+                    "Note: By granting write access, maintainers could potentially edit your repository's workflows to reveal values of secrets and gain access to other branches.": "注意：通過授予寫入權限，維護者可能會編輯您儲存庫的工作流程以揭示機密值，並獲取對其他分支的存取權限。",
                     "Got it": "知道了",
                     "If checked,": "如果選中，",
-                    // [/users with write access to ([^ ]+) can add new commits/, "對 $1 具有寫許可權的使用者可以新增新的提交"], // 具體提取要求
+                    // [/users with write access to ([^ ]+) can add new commits/, "對 $1 具有寫權限的使用者可以新增新的提交"], // 具體提取要求
                     "to your": "到您的",
                     "branch. You can always change this setting later.": "分支。您以後可以隨時更改此設定。",
-                "Allow edits and access to secrets by maintainers": "允許維護者編輯和訪問機密",
-                    "Maintainers could potentially edit this repository's workflows to reveal values of secrets and gain access to other branches.": "維護者有可能編輯這個儲存庫的工作流程來獲取機密值，並獲得對其他分支的訪問。",
+                "Allow edits and access to secrets by maintainers": "允許維護者編輯和存取機密",
+                    "Maintainers could potentially edit this repository's workflows to reveal values of secrets and gain access to other branches.": "維護者有可能編輯這個儲存庫的工作流程來獲取機密值，並獲得對其他分支的存取。",
 
                 "Maintainers are allowed to edit this pull request.": "允許維護者編輯此提取要求。",
 
@@ -11851,10 +11851,10 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
             "was requested for review": "將應申請進行審查",
 
             "Changes reviewed": "更改已審查",
-                "No applicable reviews submitted by reviewers with write access.": "沒有具有寫入許可權的審查者提交適用的審查意見。",
+                "No applicable reviews submitted by reviewers with write access.": "沒有具有寫入權限的審查者提交適用的審查意見。",
 
             // 已請求更改
-                // [/(\d+) reviews? requesting changes by reviewers with write access./, "$1 條留言請求更改由具有寫入許可權的審查者進行更改。"], // 提取要求
+                // [/(\d+) reviews? requesting changes by reviewers with write access./, "$1 條留言請求更改由具有寫入權限的審查者進行更改。"], // 提取要求
 
             "All conversations are resolved": "所有對話均已解決",
                 // [/(\d+) resolved conversations?/, "2 條對話已解決"], // 提取要求
@@ -11867,22 +11867,22 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
                 "Draft pull requests cannot be merged.": "提取要求草案不能合併。",
             "This pull request can be automatically merged by project collaborators": "此提取要求可以由專案協作者自動合併",
                 "Only those with": "只有對此儲存庫具有",
-                "write access": "寫入訪問許可權",
+                "write access": "寫入存取權限",
                 "to this repository can merge pull requests.": "的才可合併提取要求。",
                 "to this repository can mark a draft pull request as ready for review.": "的才可將提取要求草案標記為可供審查。",
 
             // "Review required": "需要審查", // 提取要求 頁面狀態詞
                 "Add your review": "新增您的審查意見",
-                // [/At least (\d+) approving reviews? is required by reviewers with write access./, "具有寫入許可權的審查者至少需要 $1 次審查批准。"],
+                // [/At least (\d+) approving reviews? is required by reviewers with write access./, "具有寫入權限的審查者至少需要 $1 次審查批准。"],
             "Code owner review required": "需要程式碼擁有者稽核",
-                "was requested for review as a code owner": "將應請求以程式碼擁有者身份進行審查",
+                "was requested for review as a code owner": "將應請求以程式碼擁有者身分進行審查",
             "Conversation resolution required": "需要解決對話",
                 "A conversation must be resolved before this pull request can be merged.": "在合併此提取要求前，必須先解決對話。",
             "Learn more about pull request reviews.": "瞭解更多關於審查提取要求的資訊。",
             "Changes approved": "變更已獲批准",
             "Approval not required": "不需要批准",
             "This pull request may be merged without approvals.": "可以在沒有批准的情況下合併此提取要求。",
-            // [/(\d+) approving reviews? by reviewers? with write access./, "$1 個審查批准由具有寫入許可權的審查者進行審查。"],
+            // [/(\d+) approving reviews? by reviewers? with write access./, "$1 個審查批准由具有寫入權限的審查者進行審查。"],
             // [/(\d+) approvals?/, "$1 項批准"],
             "Some checks haven’t completed yet": "部分檢查尚未完成",
             // [/1 in progress check/, "$1個正在進行的檢查"],
@@ -11913,14 +11913,14 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
                 "Learn more about signing commits.": "瞭解更多關於簽名提交的資訊。",
                 "View rules": "檢視規則",
                 // 無權提交
-                "You're not authorized to push to this branch. Visit": "您沒有許可權推送到此分支。請訪問",
+                "You're not authorized to push to this branch. Visit": "您沒有權限推送到此分支。請存取",
                     "for more information.": "獲取更多資訊。",
                 // 新版合併介面
                 "Merge is blocked": "合併被阻止",
                 "Merge is not an allowed merge method in this repository.": "合併不是此儲存庫允許的合併方法。",
                 "Pull request cannot be merged because it has a merge conflict.": "由於存在合併衝突，無法合併提取要求。",
                 "User does not have push access to the repository.": "使用者無權推送到此儲存庫。",
-                "You're not authorized to push to this branch. Visit https://docs.github.com/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches for more information.": "您無權推送到該分支。請訪問 https://docs.github.com/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches 瞭解更多資訊。",
+                "You're not authorized to push to this branch. Visit https://docs.github.com/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches for more information.": "您無權推送到該分支。請存取 https://docs.github.com/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches 瞭解更多資訊。",
 
                 // 繞過規則合併
                 "Merge without waiting for requirements to be met (bypass rules)": "無需等待滿足要求即可合併（繞過規則）",
@@ -11986,7 +11986,7 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
                 "Rebase and merge can be performed automatically.": "可以自動執行變基和合併。",
 
                 "You’re not": "您無",
-                "authorized": "許可權",
+                "authorized": "權限",
                 "to merge this pull request.": "合併此提取要求。",
 
             "Copilot can watch this pull request": "Copilot 可以檢視此提取要求",
@@ -12069,7 +12069,7 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
             "settings": "設定",
 
             // "Only those with": "只有對此儲存庫具有",
-            // "write access": "寫入訪問許可權",
+            // "write access": "寫入存取權限",
             // "to this repository can merge pull requests.": "的才可合併提取要求。",
             "You’re all set — the": "一切就緒 —",
             "You’re all set—the": "一切就緒 —",
@@ -12077,7 +12077,7 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
             "This branch has conflicts that must be resolved": "該分支存在衝突，必須解決",
                 "Resolve conflicts then push again. These conflicts are too complex to resolve in the web editor. Actions workflows will not trigger on activity from this pull request while it has merge conflicts.": "解決衝突後再次推送。這些衝突過於複雜，無法在 Web 編輯器中解決。當該提取要求存在合併衝突時，Actions 工作流程將不會觸發該提取要求的活動。",
                 "These conflicts are too complex to resolve in the web editor.": "這些衝突過於複雜，無法在網頁編輯器中解決。",
-                "You do not have permission to push to the head branch.": "您沒有許可權向主分支推送。",
+                "You do not have permission to push to the head branch.": "您沒有權限向主分支推送。",
                 "Use the command line": "使用命令列",
                 "to resolve conflicts before continuing.": "解決衝突後再繼續。",
                 "or the command line to resolve conflicts before continuing. Actions workflows will not trigger on activity from this pull request while it has merge conflicts.": "或通過命令列解決衝突。在此提取要求仍存在合併衝突的情況下，Actions 工作流程不會因該提取要求的活動而觸發。",
@@ -12147,7 +12147,7 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
             // 程式碼審查回復
             "Suggestions cannot be applied on outdated comments.": "建議不要應用於過時的留言。",
             "Suggested change": "更改建議",
-            "This code change can be committed by users with write permissions.": "具有寫入許可權的使用者可以提交此程式碼更改。",
+            "This code change can be committed by users with write permissions.": "具有寫入權限的使用者可以提交此程式碼更改。",
 
             "This branch was successfully deployed": "該分支已成功部署",
             "Show environments": "顯示環境",
@@ -12247,7 +12247,7 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
                 // "filter by context": "按內容篩選",
             "Clear filters": "清除篩選",
             "Conversations": "討論",
-            "Jump to conversation": "跳轉到討論",
+            "Jump to conversation": "前往討論",
                 "Give feedback": "意見回饋",
                 // [/Unresolved conversations/, "未解決的討論"],
                 "Nice work!": "幹得好！",
@@ -12255,8 +12255,8 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
                 // [/Resolved conversations/, "已解決的討論"],
                 "No conversations yet": "尚無討論",
                 "Review conversations will show up here.": "審查討論將在此顯示。",
-            // "Jump to": "跳轉到",
-                "Jump to file": "跳轉到檔案",
+            // "Jump to": "前往",
+                "Jump to file": "前往檔案",
                 "Filter changed files": "篩選已更改檔案",
                     "No files found.": "未找到檔案。",
             // 差異檢視
@@ -12294,12 +12294,12 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
                     "Submit feedback approving these changes.": "批准，並提出意見提供意見。",
                     "Submit feedback and approve merging these changes.": "提交意見提供意見並批准合併這些更改。",
                     "Pull request authors can't approve their own pull requests.": "提取要求作者不能批准自己的提取要求。",
-                    "Only users with explicit access to this repository may approve pull requests": "只有對這個儲存庫有明確訪問許可權的使用者才能批准提取要求",
+                    "Only users with explicit access to this repository may approve pull requests": "只有對這個儲存庫有明確存取權限的使用者才能批准提取要求",
                 "Request changes": "請求更改",
                     "Submit feedback suggesting changes.": "請求更改，並提出更改意見提供意見。",
                     "Submit feedback that must be addressed before merging.": "提交合併前必須解決的意見提供意見",
                     "Pull request authors can't request changes on their own pull requests.": "提取要求作者不能在自己的提取要求上請求更改。",
-                    "Only users with explicit access to this repository may request changes to pull requests": "只有對這個儲存庫有明確訪問許可權的使用者才能請求更改提取要求",
+                    "Only users with explicit access to this repository may request changes to pull requests": "只有對這個儲存庫有明確存取權限的使用者才能請求更改提取要求",
                 "Abandon review": "放棄審查",
                 "Submit review": "發表審查意見",
                     // 頂部提醒
@@ -12335,7 +12335,7 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
             "customizing how changed files appear on GitHub.": "自訂更改檔案在 GitHub 中的顯示方式。", // new
             "File renamed without changes.": "檔案僅重新命名，內容沒有更改。",
             "File renamed without changes": "檔案僅重新命名，內容沒有更改",
-            "Binary file not shown.": "不顯示二進位制檔案。",
+            "Binary file not shown.": "不顯示二進位檔案。",
             "Display the source diff": "顯示源差異",
             "Display the rich diff": "顯示富差異",
                 "Added": "增加",
@@ -12384,7 +12384,7 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
                     "Outdated suggestions cannot be applied.": "過時建議不能應用。",
                 "Add suggestion to batch": "批次新增建議",
                     "Add this suggestion to a batch that can be applied as a single commit.": "將此建議新增到可批次處理的單個提交中。",
-                    "Batching suggestions must be done from the files tab.": "批處理建議必須在 “檔案” 選項卡中進行。",
+                    "Batching suggestions must be done from the files tab.": "批處理建議必須在 “檔案” 分頁中進行。",
                 "Commit suggestion": "提交建議",
 
                 "Pending in batch": "待批次處理",
@@ -12505,7 +12505,7 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
                     "Filter by": "篩選條件",
                     "Hide resolved comments": "隱藏已解決留言",
                     "Hide outdated comments": "隱藏陳舊的留言",
-                    "Jump to the comment in the diff": "跳轉到差異中的留言",
+                    "Jump to the comment in the diff": "前往差異中的留言",
                     "Showing": "顯示",
                     "of": "條中的",
 
@@ -12553,7 +12553,7 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
                 // [/I understand, sign off and update/, "我明白了，依然簽署並更新"],
                 "You are": "您將",
                 "signing off": "簽署",
-                // [/on this commit as ([^@]+@[^\n]+)/, "該提交以 $1 身份"],
+                // [/on this commit as ([^@]+@[^\n]+)/, "該提交以 $1 身分"],
                 "Committing merge…": "正在提交合併…",
 
                 "conflict": "衝突",
@@ -12606,7 +12606,7 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
             "Browse repository at this point": "檢視此時間點的儲存庫",
 
         "ProTip!": "專業提示！",
-            "to the end of URLs for Git’s plaintext views.": "到 Git 純文本檢視的 URL 結尾。",
+            "to the end of URLs for Git’s plaintext views.": "到 Git 純文字檢視的 URL 結尾。",
             "Add comments to specific lines under": "為以下特定行新增註釋於",
         "Switch back to the classic merge experience": "切換回經典的合併介面",
         "Try the new merge experience": "嘗試新的合併介面",
@@ -12630,7 +12630,7 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
         [/([^ ]+):([^ ]+)% was force-pushed and no longer has any new commits./, "$1:$2 分支被強制推送，現在沒有新的提交。"], // 放這裡是因為跟現有詞條衝突
         [/(\d+) pending reviews?/, "$1 名待審者"],
         // 建議更改（詞條打架移動至此）
-        [/on this commit as ([^@]+@[^\n]+)/, "該提交以 $1 身份"],
+        [/on this commit as ([^@]+@[^\n]+)/, "該提交以 $1 身分"],
         // Dependabot 開啟的提取要求
         [/This pull request resolved a Dependabot alert on ([^ ]+)./, "此提取要求解決了 1 個 Dependabot 警報，在 $1 上。"],
         [/(\d+) Dependabot alerts?/, "$1 個 Dependabot 警報"],
@@ -12668,17 +12668,17 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
         [/([^ ]+) left review comments?/, "$1 發表了審查意見"],
         [/([^ ]+) approved these changes?/, "$1 批准這些更改"], // 具體的提取要求 審查者
         [/Request review from ([^ ]+)/, "請求 $1 審查"], // 具體的提取要求 審查者
-        [/users with write access to ([^ ]+) can add new commits/, "對 $1 具有寫許可權的使用者可以新增新的提交"], // 具體提取要求
+        [/users with write access to ([^ ]+) can add new commits/, "對 $1 具有寫權限的使用者可以新增新的提交"], // 具體提取要求
         [/At least (\d+) approving reviews? are required to merge this pull request./, "至少需要 $1 次審查批准才能合併此提取要求。"], // 具體的提取要求 審查者
         [/This user is a first-time contributor to the ([^ ]+) repository./, "該使用者是第一次為 $1 儲存庫做貢獻。"],
         [/(\d+) pending reviewers?/, "$1 名審查者未決"],
         [/([\d,]+) participants?/, "$1 位參與者"],
-        [/At least (\d+) approving reviews? is required by reviewers with write access./, "具有寫入許可權的審查者至少需要 $1 次批准審查。"],
-        [/(\d+) approving reviews? by reviewers? with write access./, "$1 個批准的審查由具有寫入許可權的審查者進行審查。"],
-        [/(\d+) review requesting changes by reviewers? with write access./, "$1 個請求審查更改由具有寫入許可權的審查者進行審查。"],
+        [/At least (\d+) approving reviews? is required by reviewers with write access./, "具有寫入權限的審查者至少需要 $1 次批准審查。"],
+        [/(\d+) approving reviews? by reviewers? with write access./, "$1 個批准的審查由具有寫入權限的審查者進行審查。"],
+        [/(\d+) review requesting changes by reviewers? with write access./, "$1 個請求審查更改由具有寫入權限的審查者進行審查。"],
         [/(\d+) approvals?/, "$1 項批准"],
-        [/(\d+) reviews? requesting changes by reviewers with write access/, "$1 項審查，要求具有寫入許可權的審查者進行更改"], // 提取要求
-        [/(\d+) changes? requested by reviewers with write access/, "具有寫入許可權的審查者提出 $1 項更改請求"],
+        [/(\d+) reviews? requesting changes by reviewers with write access/, "$1 項審查，要求具有寫入權限的審查者進行更改"], // 提取要求
+        [/(\d+) changes? requested by reviewers with write access/, "具有寫入權限的審查者提出 $1 項更改請求"],
         [/(\d+) changes? requested/, "$1 項更改請求"],
         [/This pull request closes issue (#\d+)./, "該提取要求將關閉議題 $1。"], // 死活不翻譯
         [/([\d,]+) additions, ([\d,]+) deletions not shown because the diff is too large. Please use a local Git client to view these changes./, "$1 處增加，$2 處刪除未顯示，因為差異太大。請使用本地 Git 客戶端檢視這些更改。"],
@@ -12760,7 +12760,7 @@ defineI18nPage(I18N["zh-TW"], "repository/pull", () => ({ // 儲存庫 - 某個�
         [/Lines (\d+) to (\d+) in/, "第 $1 - $2 行，"],
 
         // 建議更改
-        //[/on this commit as ([^@]+@[^\n]+)/, "提交，身份為 $1"],
+        //[/on this commit as ([^@]+@[^\n]+)/, "提交，身分為 $1"],
         [/Remove suggestion from (.+)/,"從 $1 中移除建議"],
         [/suggestions?/, "個建議"],
 
@@ -12872,7 +12872,7 @@ defineI18nPage(I18N["zh-TW"], "repository/compare", () => ({ // 儲存庫 - 比�
             "This file was deleted.": "該檔案已被刪除",
             "Large diffs are not rendered by default.": "預設情況下，大的差異不會被呈現。",
             "File renamed without changes.": "檔案僅重新命名，內容沒有更改。",
-            "Binary file not shown.": "不顯示二進位制檔案。",
+            "Binary file not shown.": "不顯示二進位檔案。",
             "Some generated files are not rendered by default. Learn more about": "某些生成的檔案預設不會呈現。詳細瞭解",
                 "how customized files appear on GitHub": "自訂檔案在 GitHub 上的顯示方式",
             "Empty file.": "空檔案。",
@@ -12927,7 +12927,7 @@ defineI18nPage(I18N["zh-TW"], "repository/compare", () => ({ // 儲存庫 - 比�
                 "Learn about draft PRs": "瞭解提取要求草案",
                     "Try draft pull requests": "嘗試提取要求草案",
                     "Open an in-progress pull request without asking for formal review or risking an unwanted merge. When you're ready for code review, you can mark your draft pull request as ready for review, which will request reviews from any code owners.": "開啟尚在途中的提取要求而不請求正式審查，也不必冒險在暫不需要時合併。當您就緒，可供程式碼審查時，您可以將提取要求草案標記為可供審查，這將請求任何程式碼擁有者進行審查。",
-                    "Ask admin for access": "向管理員請求許可權",
+                    "Ask admin for access": "向管理員請求權限",
                 "Convert to draft": "設定為草案",
                 "Request up to 15 reviewers": "最多請求 15 個審查者",
                 // [/([^ ]+) approved these changes/, "$1 批准這些更改"], // 具體的提取要求 審查者
@@ -12966,7 +12966,7 @@ defineI18nPage(I18N["zh-TW"], "repository/compare", () => ({ // 儲存庫 - 比�
                 "good first issue": "好的首發議題",
                     "Good for newcomers": "適合新人",
                 "help wanted": "需要幫助",
-                    "Extra attention is needed": "需要特別關注",
+                    "Extra attention is needed": "需要特別追蹤",
                 "invalid": "無效",
                     "This doesn't seem right": "這似乎不對",
                 "question": "問題",
@@ -12990,14 +12990,14 @@ defineI18nPage(I18N["zh-TW"], "repository/compare", () => ({ // 儲存庫 - 比�
                 "Set milestone": "設定里程碑",
                     "Nothing to show": "暫無",
 
-        "Allow edits and access to secrets by maintainers": "允許維護人員編輯和訪問機密",
+        "Allow edits and access to secrets by maintainers": "允許維護人員編輯和存取機密",
             "If checked,": "如果勾選，",
             "users with write access to": "則擁有",
-            "can add new commits": "寫訪問許可權的使用者可以向您的",
+            "can add new commits": "寫存取權限的使用者可以向您的",
             "to your": "向您的",
             "branch.": "分支新增新提交。",
             "You can always change this setting later.": "您可以隨時更改這一設定。",
-            "Note: By granting write access, maintainers could potentially edit your repository's workflows to reveal values of secrets and gain access to other branches.": "注意：通過授予寫入許可權，維護者可能會編輯您儲存庫的工作流程以揭示機密值，並獲取對其他分支的訪問許可權。",
+            "Note: By granting write access, maintainers could potentially edit your repository's workflows to reveal values of secrets and gain access to other branches.": "注意：通過授予寫入權限，維護者可能會編輯您儲存庫的工作流程以揭示機密值，並獲取對其他分支的存取權限。",
             "Got it": "知道了",
         // 建立提取要求 按鈕下拉
             "Open a pull request that is ready for review": "開啟一個可供審查的提取要求",
@@ -13063,7 +13063,7 @@ defineI18nPage(I18N["zh-TW"], "repository/compare", () => ({ // 儲存庫 - 比�
         [/committed/, "提交於"],
         [/(\d+) contributors?/, "$1 貢獻者"],
         [/Allow(ing)? edits by maintainers/, "允許維護人員編輯"],
-        [/users with write access to ([^ ]+) can add new commits/, "則擁有 $1 寫訪問許可權的使用者可以向您的"],
+        [/users with write access to ([^ ]+) can add new commits/, "則擁有 $1 寫存取權限的使用者可以向您的"],
         [/(\d+) changed files?/, "更改的檔案"],
         [/(\d+) additions?/, "$1 處增加"],
         [/(\d+) deletions?/, "$1 處刪除"],
@@ -13090,7 +13090,7 @@ defineI18nPage(I18N["zh-TW"], "repository/commit", () => ({ // 儲存庫 - 提�
             "Parent commit": "父提交",
             "Other parent commit": "其他父提交",
 
-            // 訪問已刪除的提交
+            // 存取已刪除的提交
             "This commit does not belong to any branch on this repository, and may belong to a fork outside of the repository.": "這個提交不屬於本儲存庫的任何分支，可能屬於儲存庫以外的分支。",
 
             "Browse files": "瀏覽檔案",
@@ -13121,7 +13121,7 @@ defineI18nPage(I18N["zh-TW"], "repository/commit", () => ({ // 儲存庫 - 提�
             "updated": "已更新",
             // [/from ([^ ]+) to ([^ ]+)/, "從 $1 到 $2。"], //具體提交頁面
 
-            "Binary file not shown.": "不顯示二進位制檔案",
+            "Binary file not shown.": "不顯示二進位檔案",
             "Empty file.": "空檔案。",
             "File renamed without changes.": "檔案僅重新命名，內容沒有更改。",
             "Whitespace-only changes.": "僅空白字元更改。",
@@ -13139,7 +13139,7 @@ defineI18nPage(I18N["zh-TW"], "repository/commit", () => ({ // 儲存庫 - 提�
             "customizing how changed files appear on GitHub.": "自訂更改檔案在 GitHub 上顯示方式。",
             "File renamed without changes.": "檔案僅重新命名，內容沒有更改。",
             "File renamed without changes": "檔案僅重新命名，內容沒有更改",
-            "Binary file not shown.": "不顯示二進位制檔案。",
+            "Binary file not shown.": "不顯示二進位檔案。",
             "Diff is too big to render. To view,": "差異過大，",
             "check out this pull request locally.": "請在本地檢視提取要求。",
 
@@ -13177,7 +13177,7 @@ defineI18nPage(I18N["zh-TW"], "repository/commit", () => ({ // 儲存庫 - 提�
                     "can’t add new comments": "無法新增新留言",
                     "to this commit.": "到這個提交。",
                     "You and other collaborators": "您和其他協作者",
-                    "with access": "有許可權訪問",
+                    "with access": "有權限存取",
                     "to this repository": "該儲存庫",
                     "can still leave comments": "仍然可以留言",
                     "that others can see.": "其他人可以看到。",
@@ -13214,7 +13214,7 @@ defineI18nPage(I18N["zh-TW"], "repository/commit", () => ({ // 儲存庫 - 提�
             "You’re not receiving notifications from this thread.": "您沒有收到來自該話題的通知。",
             "You’re receiving notifications because you authored the thread.": "您收到通知是因為您編寫了提交。",
             "You’re receiving notifications because you’re subscribed to this thread.": "您收到通知是因為您訂閱了該話題。",
-            "You’re receiving notifications because you’re watching this repository.": "您收到通知是因為您關注了該儲存庫。",
+            "You’re receiving notifications because you’re watching this repository.": "您收到通知是因為您追蹤了該儲存庫。",
 
         // 提交 commits 頁面 /<user-name>/<repo-name>/commits/<branch> 或 /<user-name>/<repo-name>/commits
             "Commits": "提交",
@@ -13313,10 +13313,10 @@ defineI18nPage(I18N["zh-TW"], "repository/commit", () => ({ // 儲存庫 - 提�
             "There are no files selected for viewing": "沒有更改",
 
             // 右側
-            "Search within code": "在程式碼中搜索",
+            "Search within code": "在程式碼中搜尋",
             "Top": "頂部",
             "Open diff view settings": "開啟差異檢視設定",
-                "Layout": "佈局",
+                "Layout": "版面配置",
                     "Hide whitespace": "隱藏空白",
                     "Compact line height": "自訂行高",
 
@@ -13331,7 +13331,7 @@ defineI18nPage(I18N["zh-TW"], "repository/commit", () => ({ // 儲存庫 - 提�
                 "Go to next hunk": "下一塊",
 
             "Customizable line height": "自訂行高",
-                "The default line height has been increased for improved accessibility. You can choose to enable a more compact line height from the view settings menu.": "預設行高已增加，以提高可訪問性。您可以從檢視設定選單中選擇啟用更緊湊的行高。",
+                "The default line height has been increased for improved accessibility. You can choose to enable a more compact line height from the view settings menu.": "預設行高已增加，以提高可存取性。您可以從檢視設定選單中選擇啟用更緊湊的行高。",
                 "Enable compact line height": "啟用自訂行高",
                 "Dismiss": "關閉",
 
@@ -13391,27 +13391,27 @@ defineI18nPage(I18N["zh-TW"], "repository/blob", () => ({ // 儲存庫 - 瀏覽�
         ...I18N["zh-TW"]["repository-public"]["static"],
 
         // 公共部分
-            // 許可證檔案 中間欄 頂部 許可權資訊
+            // 授權檔案 中間欄 頂部 權限資訊
                 "the": "為：", // 上半句走正規表示式
 
-                // 許可證型別
-                    "GNU General Public License v3.0": "GNU 通用公共許可證 v3.0",
-                    "GPL-3.0 License": "GPL-3.0 許可證",
-                    "AGPL-3.0 License": "AGPL-3.0 許可證",
-                    "LGPL-3.0 License": "LGPL-3.0 許可證",
-                    "MIT License": "MIT 許可證",
-                    "Apache License 2.0": "Apache-2.0 許可證",
-                    "OFL-1.1 License": "OFL-1.1 許可證",
-                    "0BSD License": "0BSD 許可證",
-                    "BSD-3-Clause License": "BSD-3-Clause 許可證",
-                    "BSD 3-Clause \"New\" or \"Revised\" License": "BSD-3-Clause 許可證",
-                    "CC0-1.0 License": "CC0-1.0 許可證",
-                    "WTFPL License": "WTFPL 許可證",
+                // 授權型別
+                    "GNU General Public License v3.0": "GNU 通用公共授權條款 v3.0",
+                    "GPL-3.0 License": "GPL-3.0 授權",
+                    "AGPL-3.0 License": "AGPL-3.0 授權",
+                    "LGPL-3.0 License": "LGPL-3.0 授權",
+                    "MIT License": "MIT 授權",
+                    "Apache License 2.0": "Apache-2.0 授權",
+                    "OFL-1.1 License": "OFL-1.1 授權",
+                    "0BSD License": "0BSD 授權",
+                    "BSD-3-Clause License": "BSD-3-Clause 授權",
+                    "BSD 3-Clause \"New\" or \"Revised\" License": "BSD-3-Clause 授權",
+                    "CC0-1.0 License": "CC0-1.0 授權",
+                    "WTFPL License": "WTFPL 授權",
                     "Unknown": "未知",
 
-                // 許可證概述 懶得翻譯 O(∩_∩)O哈哈~
+                // 授權概述 懶得翻譯 O(∩_∩)O哈哈~
 
-                // 許可證範圍, 限制, 條件
+                // 授權範圍, 限制, 條件
                     "Permissions": "許可事項",
                     "Limitations": "限制條件",
                         "Commercial use": "商業用途",
@@ -13423,17 +13423,17 @@ defineI18nPage(I18N["zh-TW"], "repository/blob", () => ({ // 儲存庫 - 瀏覽�
                         "Liability": "責任",
                         "Warranty": "擔保",
                         "Disclose source": "開源",
-                        "Same license": "相同的許可證",
+                        "Same license": "相同的授權",
                     "Conditions": "條件",
                         "License and copyright notice": "許可和版權宣告",
                         "State changes": "狀態變化",
                         "License and copyright notice for source": "來源許可和版權宣告",
                         "Network use is distribution": "網路使用即分發",
-                        "Same license (library)": "相同的許可證（庫）",
-                        "Same license (file)": "相同的許可證（檔案）",
+                        "Same license (library)": "相同的授權（庫）",
+                        "Same license (file)": "相同的授權（檔案）",
 
                 "This is not legal advice.": "這並不是法律建議。",
-                "Learn more about repository licenses": "瞭解更多關於儲存庫許可證的資訊",
+                "Learn more about repository licenses": "瞭解更多關於儲存庫授權的資訊",
 
 
         // 檔案內碼表面 /<user-name>/<repo-name>/blob/<brach>/<file>
@@ -13442,7 +13442,7 @@ defineI18nPage(I18N["zh-TW"], "repository/blob", () => ({ // 儲存庫 - 瀏覽�
 
             // 快捷鍵
                 "Source code browsing": "原始碼瀏覽",
-                    "Jump to line": "跳轉到行",
+                    "Jump to line": "前往行",
                     "Switch branch/tag": "切換分支/標籤",
                     "Expand URL to its canonical form": "將 URL 擴充套件為其規範形式",
                     "Show/hide all inline notes": "顯示/隱藏所有內嵌註釋",
@@ -13487,7 +13487,7 @@ defineI18nPage(I18N["zh-TW"], "repository/blob", () => ({ // 儲存庫 - 瀏覽�
                 "Add file": "新增檔案",
             // 三個點
                 "Raw file content": "原始檔案內容",
-                    // "Jump to line": "跳轉到行",
+                    // "Jump to line": "前往行",
                     "Find in file": "在檔案中查詢", // 啟用 “換行” 時顯示
                     "Copy path": "複製路徑",
                     "Copy permalink": "複製永久連結",
@@ -13504,9 +13504,9 @@ defineI18nPage(I18N["zh-TW"], "repository/blob", () => ({ // 儲存庫 - 瀏覽�
             "History": "歷史",
 
             "Top": "頂部",
-            "Jump to file": "跳轉到檔案",
+            "Jump to file": "前往檔案",
 
-            // 正文 - 錯誤資訊，例如某些二進位制檔案
+            // 正文 - 錯誤資訊，例如某些二進位檔案
                 "Error rendering embedded code": "嵌入程式碼渲染錯誤",
                     "Invalid PDF": "無效 PDF",
 
@@ -13561,7 +13561,7 @@ defineI18nPage(I18N["zh-TW"], "repository/blob", () => ({ // 儲存庫 - 瀏覽�
                 "View file in different branch/tag": "檢視不同分支/標籤中的檔案",
 
             // 提醒
-                "This file contains bidirectional Unicode text that may be interpreted or compiled differently than what appears below. To review, open the file in an editor that reveals hidden Unicode characters.": "此檔案包含雙向 Unicode 文本，其解釋或編譯方式可能與下面的顯示不同。要檢視，請在一個能顯示隱藏的 Unicode 字元的編輯器中開啟檔案。",
+                "This file contains bidirectional Unicode text that may be interpreted or compiled differently than what appears below. To review, open the file in an editor that reveals hidden Unicode characters.": "此檔案包含雙向 Unicode 文字，其解釋或編譯方式可能與下面的顯示不同。要檢視，請在一個能顯示隱藏的 Unicode 字元的編輯器中開啟檔案。",
                 "Learn more about bidirectional Unicode characters": "瞭解更多關於雙向 Unicode 字元的資訊",
                 "Show hidden characters": "顯示隱藏字元",
                 "Code view is read-only.": "程式碼檢視唯讀。",
@@ -13608,7 +13608,7 @@ defineI18nPage(I18N["zh-TW"], "repository/blob", () => ({ // 儲存庫 - 瀏覽�
                     "Filter symbols": "篩選符號",
 
                 "All Symbols": "所有符號",
-                    "Search for this symbol in this repository": "在此儲存庫中搜索此符號",
+                    "Search for this symbol in this repository": "在此儲存庫中搜尋此符號",
                     "all repositories.": "所有儲存庫。",
                     "In this file": "在這個檔案中",
                     "Definition": "定義",
@@ -13640,14 +13640,14 @@ defineI18nPage(I18N["zh-TW"], "repository/blob", () => ({ // 儲存庫 - 瀏覽�
     "regexp": [ // 正規表示式翻譯
         [/(\d+) lines? \((\d+) loc\) ·/, "$1 行（$2 非空行）·"],  // loc = 程式碼行（line of code）= 行數 - 空行數（lines - blank lines）
         [/(\d+) References?/, "$1 次引用"],
-        [/Blame prior to change ([a-f0-9]{7}), made on ([^ ]+)/, "追溯提交 $1，創建於 $2"],
+        [/Blame prior to change ([a-f0-9]{7}), made on ([^ ]+)/, "追溯提交 $1，建立於 $2"],
 
         // 程式碼追溯頁面
         [/(\d+) contributors?/, "$1 位貢獻者"],
         [/(\d+) commits?/, "$1 個提交"],
 
-        // 許可證
-        [/([^ ]+) is licensed under/, "$1 的許可證"],
+        // 授權
+        [/([^ ]+) is licensed under/, "$1 的授權"],
 
         [/First (\d+) files? shown./, "顯示前 $1 個檔案。"],
 
@@ -13683,10 +13683,10 @@ defineI18nPage(I18N["zh-TW"], "repository/discussions", () => ({ // 討論頁面
                 "Mark the most helpful answer": "標記答案",
                     "Highlight quality responses and make the best answer super discoverable.": "突出優質回答，讓最佳答案易於被發現。",
                 "Pin big announcements": "置頂功能",
-                    "Direct the community’s attention to important announcements or popular discussions.": "將社群的關注引導至重要公告或熱門討論。",
+                    "Direct the community’s attention to important announcements or popular discussions.": "將社群的追蹤引導至重要公告或熱門討論。",
                 "Label your discussions": "標籤功能",
                     "Organize and triage discussions to keep your space tidy and help contributors filter to areas of interest.": "組織和篩選討論內容，以保持社群空間整潔，並幫助參與者過濾到感興趣的領域。",
-                "Respond on-the-go with mobile": "通過移動端隨時響應",
+                "Respond on-the-go with mobile": "通過行動裝置隨時回應",
                     "Check in and respond to discussions whenever and wherever is convenient for you.": "隨時隨地在方便的時候檢視並回復討論。",
                 "Connect to your apps": "連結應用",
                     "Integrate with your existing workflows and GitHub Actions via the GraphQL API and webhooks.": "通過 GraphQL API 和 Web 鉤子與現有工作流程及 GitHub Actions 整合。",
@@ -13700,7 +13700,7 @@ defineI18nPage(I18N["zh-TW"], "repository/discussions", () => ({ // 討論頁面
             "Communities using Discussions": "使用討論交流",
 
             "Ready to try Discussions?": "準備就緒，嘗試討論？",
-                "Click “get started” to enable it for your community and start your first discussion. Now is not the right time? Click “not now” to dismiss this tab. You can always turn Discussions on in your repository settings later.": "點選 “開始使用” 即可為您的社群啟用該功能，併發起您的首次討論。現在不方便操作？點選 “暫不” 可關閉此標籤頁。您也可以稍後在儲存庫設定中隨時開啟討論功能。",
+                "Click “get started” to enable it for your community and start your first discussion. Now is not the right time? Click “not now” to dismiss this tab. You can always turn Discussions on in your repository settings later.": "點選 “開始使用” 即可為您的社群啟用該功能，併發起您的首次討論。現在不方便操作？點選 “暫不” 可關閉此分頁。您也可以稍後在儲存庫設定中隨時開啟討論功能。",
 
             "Read about best practices for setting up Discussions for your community.": "瞭解為社群設定討論功能的最佳實踐。",
                 "Visit the docs": "檢視",
@@ -13782,7 +13782,7 @@ defineI18nPage(I18N["zh-TW"], "repository/discussions", () => ({ // 討論頁面
                 "good first issue": "好的首發議題",
                     "Good for newcomers": "適合新人",
                 "help wanted": "需要幫助",
-                    "Extra attention is needed": "需要特別關注",
+                    "Extra attention is needed": "需要特別追蹤",
                 "invalid": "無效",
                     "This doesn't seem right": "這似乎不對",
                 "question": "問題",
@@ -13817,7 +13817,7 @@ defineI18nPage(I18N["zh-TW"], "repository/discussions", () => ({ // 討論頁面
 
             // 下拉補充
             "Use": "使用",
-            "click/return": "點選/回車",
+            "click/return": "點選/Enter 鍵",
             "to exclude labels.": "去排除標籤。",
 
             // 狀態詞
@@ -14025,7 +14025,7 @@ defineI18nPage(I18N["zh-TW"], "repository/discussions", () => ({ // 討論頁面
 
             "This comment has been minimized.": "此留言被最小化。",
             "This comment was marked as off-topic.": "此留言被標記為偏離主題。",
-            "This comment was marked as low quality.": "此留言被標記為低質量內容。",
+            "This comment was marked as low quality.": "此留言被標記為低品質內容。",
             "Show comment": "顯示留言",
             "Hide comment": "隱藏留言",
 
@@ -14074,13 +14074,13 @@ defineI18nPage(I18N["zh-TW"], "repository/discussions", () => ({ // 討論頁面
                 "Subscribe": "訂閱",
                 "Unsubscribe": "取消訂閱",
                 "You’re not receiving notifications from this thread.": "您沒有收到來自該話題的通知。",
-                "You’re receiving notifications because you’re watching this repository.": "您收到通知是因為您正在關注此儲存庫。",
+                "You’re receiving notifications because you’re watching this repository.": "您收到通知是因為您正在追蹤此儲存庫。",
                 "You’re receiving notifications because you authored the thread.": "您收到通知是因為您提出了該話題。",
                 "You’re receiving notifications because you’re subscribed to this thread.": "您收到通知是因為您訂閱了該話題。",
                 "You’re receiving notifications because you were mentioned.": "您收到通知是因為有人 @您。",
                 "You’re receiving notifications because you commented.": "您收到通知是因為您發表了留言。",
-                "You’re receiving notifications because you are watching pull requests on this repository.": "您收到通知是因為您正在關注此儲存庫上的提取要求。",
-                "You’re receiving notifications because you are watching issues on this repository.": "您收到通知是因為您正在關注此儲存庫上的議題。",
+                "You’re receiving notifications because you are watching pull requests on this repository.": "您收到通知是因為您正在追蹤此儲存庫上的提取要求。",
+                "You’re receiving notifications because you are watching issues on this repository.": "您收到通知是因為您正在追蹤此儲存庫上的議題。",
                 "You’re receiving notifications because you modified the open/close state.": "您收到通知是因為您修改了開啟/關閉狀態。",
                 "You’re ignoring this repository.": "您忽略了這個儲存庫。",
 
@@ -14091,7 +14091,7 @@ defineI18nPage(I18N["zh-TW"], "repository/discussions", () => ({ // 討論頁面
                 "can’t add new comments": "無法新增新留言",
                 "to this discussion.": "到該討論。",
                 "You and other collaborators": "您和其他協作者",
-                "with access": "具有訪問許可權",
+                "with access": "具有存取權限",
                 "to this repository": "該儲存庫",
                 "can still leave comments": "仍然可以留言留言",
                 "that others can see.": "，其他人可以看到。",
@@ -14180,7 +14180,7 @@ defineI18nPage(I18N["zh-TW"], "repository/discussions", () => ({ // 討論頁面
             // [/This is a ✨special✨ repository containing the organization level discussions for ([^ ]+). Everything posted here will also be visible at the organization level./, "這是一個 ✨ 特別的 ✨ 儲存庫，包含 $1 的組織層面的討論。這裡釋出的所有內容在組織層面上也是可見的。"],
             "View organization discussions": "檢視組織討論",
 
-        // 標籤浮動文本
+        // 標籤浮動文字
             "This user is a collaborator on this repository.": "該使用者是此儲存庫的協作者。",
             "This user is a maintainer on this repository.": "該使用者是此儲存庫的維護者。",
             "This user is the author of this discussion.": "該使用者是此討論的作者。",
@@ -14329,11 +14329,11 @@ defineI18nPage(I18N["zh-TW"], "repository/actions", () => ({ // 儲存庫 - 操�
             "Expand sidebar": "展開側邊欄",
             "Collapse sidebar": "摺疊側邊欄",
             // 快捷鍵
-                "Go to usage": "跳轉到運用",
-                "Go to workflow file": "跳轉到工作流程檔案", // /actions/runs/<id>
+                "Go to usage": "前往運用",
+                "Go to workflow file": "前往工作流程檔案", // /actions/runs/<id>
                 "Toggle timestamps in logs": "切換記錄中的時間戳",
-                "Toggle fullscreen logs": "切換全屏記錄",
-                "Exit fullscreen logs": "退出全屏記錄",
+                "Toggle fullscreen logs": "切換全螢幕記錄",
+                "Exit fullscreen logs": "退出全螢幕記錄",
                 "Actions main view search bar": "Actions 主檢視搜尋欄",
 
             "Automate your workflow from idea to production": "從創意到產品，使您的工作流程自動化",
@@ -14395,9 +14395,9 @@ defineI18nPage(I18N["zh-TW"], "repository/actions", () => ({ // 儲存庫 - 操�
                 "Filter workflow runs": "篩選工作流程",
                     "Narrow your search": "縮小搜尋範圍",
 
-            //訪問上限
+            //存取上限
             //示例：https://github.com/wilsonzlin/fastrender/actions/workflows/ci.yml?page=1174
-                "You have hit the limit of pages.": "您已到達頁面訪問上限。",
+                "You have hit the limit of pages.": "您已到達頁面存取上限。",
                 "You could filter by":"您可以按以下篩選",
                 "to continue reviewing older workflow runs.":"繼續檢視舊的工作流程的執行狀況。",
 
@@ -14425,7 +14425,7 @@ defineI18nPage(I18N["zh-TW"], "repository/actions", () => ({ // 儲存庫 - 操�
                     "pull_request_target": "提取要求目標",
                     "push": "推送",
                     "schedule": "日程",
-                    "watch": "關注",
+                    "watch": "追蹤",
                     "workflow_dispatch": "工作流程排程",
                     "workflow_run": "工作流程執行",
                     "repository_dispatch": "儲存庫排程",
@@ -14680,7 +14680,7 @@ defineI18nPage(I18N["zh-TW"], "repository/actions", () => ({ // 儲存庫 - 操�
                 "This workflow graph cannot be shown": "無法顯示此工作流程圖表",
                 "A graph will be generated the next time this workflow is run.": "下次執行此工作流程時將生成一個圖表。",
 
-                "This run and associated checks have been archived and are scheduled for deletion.": "此執行和相關檢查已歸檔並計劃刪除。",
+                "This run and associated checks have been archived and are scheduled for deletion.": "此執行和相關檢查已封存並計劃刪除。",
                 "Learn more about checks retention": "瞭解更多關於檢查保留的資訊",
 
             "Artifacts": "附件",
@@ -14692,7 +14692,7 @@ defineI18nPage(I18N["zh-TW"], "repository/actions", () => ({ // 儲存庫 - 操�
                 "Expired": "已過期",
                     "This artifact has expired and you can no longer download it": "此附件已過期，您無法再下載",
             "Annotations": "說明",
-                "The self-hosted runner lost communication with the server. Verify the machine is running and has a healthy network connection. Anything in your workflow that terminates the runner process, starves it for CPU/Memory, or blocks its network access can cause this error.": "自行託管的執行器與伺服器通訊中斷。請確認機器正在執行且網路連線正常。工作流程中任何終止執行器程序、耗盡 CPU/記憶體或阻塞其網路訪問的操作都可能導致此錯誤。",
+                "The self-hosted runner lost communication with the server. Verify the machine is running and has a healthy network connection. Anything in your workflow that terminates the runner process, starves it for CPU/Memory, or blocks its network access can cause this error.": "自行託管的執行器與伺服器通訊中斷。請確認機器正在執行且網路連線正常。工作流程中任何終止執行器程序、耗盡 CPU/記憶體或阻塞其網路存取的操作都可能導致此錯誤。",
                 "The job has exceeded the maximum execution time of 6h0m0s": "該作業已超過最大執行時間 6 小時",
                 // [/1 error/, "$1 個錯誤"],
 
@@ -14710,8 +14710,8 @@ defineI18nPage(I18N["zh-TW"], "repository/actions", () => ({ // 儲存庫 - 操�
             "Re-run this job": "重新執行此作業",
             // 設定按鈕
                 "Show timestamps": "顯示時間戳",
-                "Show full screen (Shift+F)": "全屏顯示（Shift+F）",
-                "Download log archive": "下載記錄歸檔",
+                "Show full screen (Shift+F)": "全螢幕顯示（Shift+F）",
+                "Download log archive": "下載記錄封存",
                 "View raw logs": "檢視原始記錄",
                 "View job summary": "檢視作業摘要",
 
@@ -14851,7 +14851,7 @@ defineI18nPage(I18N["zh-TW"], "repository/deployments", () => ({ // 儲存庫 - 
                             "Creator": "建立者",
                             "Environment": "環境",
                             "Ref": "引用",
-                            "Text": "文本",
+                            "Text": "文字",
 
                     // 篩選器視窗
                         "Advanced filters": "高階篩選",
@@ -14866,7 +14866,7 @@ defineI18nPage(I18N["zh-TW"], "repository/deployments", () => ({ // 儲存庫 - 
                             "Make a selection": "請選擇",
                             "Select items": "請選擇專案",
                             "Filter values": "篩選值",
-                            "Enter search text": "鍵入任意文本",
+                            "Enter search text": "鍵入任意文字",
                                 "Me": "我",
                                 "Signed-in user": "已登入使用者",
                         "Add a filter": "新增篩選器",
@@ -14880,7 +14880,7 @@ defineI18nPage(I18N["zh-TW"], "repository/deployments", () => ({ // 儲存庫 - 
 
                     //篩選器報錯視窗
                         "Empty value for": "空值：",
-                        "Text will be ignored since log searching is not yet available:": "由於尚未提供記錄搜尋功能，文本將被忽略：",
+                        "Text will be ignored since log searching is not yet available:": "由於尚未提供記錄搜尋功能，文字將被忽略：",
 
                 // 列表
                     "Active": "活躍",
@@ -14931,7 +14931,7 @@ defineI18nPage(I18N["zh-TW"], "repository/attestations", () => ({ // 儲存庫 -
                 "To start building your query add your first filter using the button below.": "要開始建立查詢，請使用下面的按鈕新增第一個篩選器。",
                 "Add a filter": "新增篩選器",
                 "Apply": "應用",
-                "Created": "創建於",
+                "Created": "建立於",
                     "before": "之前",
                     "after": "之後",
                     "before and including": "之前包括",
@@ -14943,8 +14943,8 @@ defineI18nPage(I18N["zh-TW"], "repository/attestations", () => ({ // 儲存庫 -
                 "Has": "包含",
                 "Predicate type": "謂詞型別",
                 "Exclude": "排除",
-                "Text": "文本",
-                    "Enter search text": "鍵入任意文本",
+                "Text": "文字",
+                    "Enter search text": "鍵入任意文字",
 
 
             "Qualifier": "條件",
@@ -14962,18 +14962,18 @@ defineI18nPage(I18N["zh-TW"], "repository/attestations", () => ({ // 儲存庫 -
     },
 }));
 
-defineI18nPage(I18N["zh-TW"], "repository/watchers", () => ({ // 儲存庫 - 關注者頁面
+defineI18nPage(I18N["zh-TW"], "repository/watchers", () => ({ // 儲存庫 - 追蹤者頁面
     "static": { // 靜態翻譯
         ...I18N["zh-TW"]["repository-public"]["static"],
 
-        // 關注者頁面  /<user-name>/<repo-name>/watchers
-            "Watchers": "關注者",
-            "No one’s watching this repository yet. You could be the first.": "暫無關注者。您可以成為第一個",
-            "Learn more about how watching repositories works on GitHub": "瞭解更多關於如何在 GitHub 上關注儲存庫的工作方式",
+        // 追蹤者頁面  /<user-name>/<repo-name>/watchers
+            "Watchers": "追蹤者",
+            "No one’s watching this repository yet. You could be the first.": "暫無追蹤者。您可以成為第一個",
+            "Learn more about how watching repositories works on GitHub": "瞭解更多關於如何在 GitHub 上追蹤儲存庫的工作方式",
     },
     "regexp": [ // 正規表示式翻譯
         ...I18N["zh-TW"]["repository-public"]["regexp"],
-        // [/Joined/,"加入於"], // 追星者，關注者頁面
+        // [/Joined/,"加入於"], // 追星者，追蹤者頁面
     ],
 }));
 
@@ -14984,18 +14984,18 @@ defineI18nPage(I18N["zh-TW"], "repository/stargazers", () => ({ // 儲存庫 - �
         // 追星者頁面  /<user-name>/<repo-name>/stargazers
             "Stargazers": "追星者",
             "All": "全部",
-            "You know": "您關注的",
+            "You know": "您追蹤的",
             "Be the first to star this repository": "成為第一個為這個儲存庫加上星號的人",
             "about how starring works on GitHub.": "關於如何在 GitHub 上加上星號。",
             "Be the first of your friends to star this repository.": "成為第一個為這個儲存庫加上星號的朋友。",
 
         // /<user-name>/<repo-name>/stargazers/you_know
-            "No one you follow has starred this repository yet.": "您關注的任何人都未加上星號此儲存庫。",
+            "No one you follow has starred this repository yet.": "您追蹤的任何人都未加上星號此儲存庫。",
             "Learn more about how starring works on GitHub.": "瞭解更多關於在 GitHub 上加上星號的工作原理。",
     },
     "regexp": [ // 正規表示式翻譯
         ...I18N["zh-TW"]["repository-public"]["regexp"],
-        // [/Joined/,"加入於"], // 追星者，關注者頁面
+        // [/Joined/,"加入於"], // 追星者，追蹤者頁面
     ],
 }));
 
@@ -15097,7 +15097,7 @@ defineI18nPage(I18N["zh-TW"], "repository/new", () => ({ // 儲存庫 - 建立/�
                 "to move to the next interactive element on the page.": "鍵移動到頁面上的下一個互動元素。",
 
             // 頂部提醒
-            // [/Your license is ready. Please review it below and either commit it to the ([^ ]+) branch or to a new branch./, "您的許可證已就緒。請在下面審查它並將其提交到 $1 分支或新分支。"],
+            // [/Your license is ready. Please review it below and either commit it to the ([^ ]+) branch or to a new branch./, "您的授權已就緒。請在下面審查它並將其提交到 $1 分支或新分支。"],
 
         // 編輯檔案頁面 /<user-name>/<repo-name>/edit/<branch>/<file>
             // 非本人儲存庫
@@ -15110,7 +15110,7 @@ defineI18nPage(I18N["zh-TW"], "repository/new", () => ({ // 儲存庫 - 建立/�
                     "Discard": "丟棄",
                     "Restore": "恢復",
 
-                "You’re making changes in a project you don’t have write access to. Submitting a change will write it to a new branch in your fork": "您正在對沒有寫入許可權的專案進行更改。提交更改會將其寫入您的Fork",
+                "You’re making changes in a project you don’t have write access to. Submitting a change will write it to a new branch in your fork": "您正在對沒有寫入權限的專案進行更改。提交更改會將其寫入您的Fork",
                 ", so you can send a pull request.": " 中的新分支，這樣您就可以傳送提取要求。",
 
             // Fork儲存庫過舊
@@ -15119,11 +15119,11 @@ defineI18nPage(I18N["zh-TW"], "repository/new", () => ({ // 儲存庫 - 建立/�
                 "Update your fork": "更新您的Fork",
 
             // 組織儲存庫 編輯檔案頁面
-                "You’re making changes in a project you don’t have write access to. We’ve": "您正在對沒有寫入許可權的專案進行更改。我們已經",
+                "You’re making changes in a project you don’t have write access to. We’ve": "您正在對沒有寫入權限的專案進行更改。我們已經",
                 "created a fork of this project": "為該專案建立Fork",
                 "for you to commit your proposed changes to. Submitting a change will write it to a new branch in your fork, so you can send a pull request.": "供您提交建議的更改。提交更改會將其寫入Fork中的新分支，這樣您就可以傳送提取要求。",
 
-            // 混合換行符
+            // 混合換行字元
                 "We’ve detected the file has mixed line endings. When you commit changes we will normalize them to": "我們檢測到該檔案具有混合行結尾。當您提交更改時，我們會將它們標準化為",
                 "Windows-style": "Windows 樣式",
 
@@ -15150,7 +15150,7 @@ defineI18nPage(I18N["zh-TW"], "repository/new", () => ({ // 儲存庫 - 建立/�
                     "Search Marketplace for Actions": "搜尋 Actions 市場",
                     "Featured Actions": "特色 Actions",
                     "Featured categories": "特色分類",
-                        "Code quality": "程式碼質量",
+                        "Code quality": "程式碼品質",
                         "Monitoring": "監控",
                         "Continuous integration": "持續整合",
                         "Project management": "專案管理",
@@ -15172,8 +15172,8 @@ defineI18nPage(I18N["zh-TW"], "repository/new", () => ({ // 儲存庫 - 建立/�
                     "to trigger autocomplete in most situations.": "在大多數情況下將觸發自動完成。",
                     "Documentation": "文件",
 
-            // 編輯 LICENSE 許可證檔案
-                "Choose a license template": "選擇許可證範本",
+            // 編輯 LICENSE 授權檔案
+                "Choose a license template": "選擇授權範本",
 
             // 編輯 議題表單範本檔案 .github/ISSUE_TEMPLATE/xxxx.yml
                 // 頂部提示
@@ -15193,12 +15193,12 @@ defineI18nPage(I18N["zh-TW"], "repository/new", () => ({ // 儲存庫 - 建立/�
                         "(Array): Definition of user inputs.": "(陣列）：使用者輸入的定義。",
                 "Input type configuration options": "輸入型別設定項",
                     // Markdown
-                        "Markdown blocks contain arbitrary text that a maintainer can add to a template, to provide extra context or guidance to a contributor. Supports Markdown formatting. This text will": "Markdown 塊包含任意文本，維護者可將其新增到範本中，為貢獻者提供額外的上下文或指導。支援 Markdown 格式。這些文本",
+                        "Markdown blocks contain arbitrary text that a maintainer can add to a template, to provide extra context or guidance to a contributor. Supports Markdown formatting. This text will": "Markdown 塊包含任意文字，維護者可將其新增到範本中，為貢獻者提供額外的上下文或指導。支援 Markdown 格式。這些文字",
                         "not be rendered in the submitted issue body": "不會在提交的議題正文中呈現。",
                         // 必填項
-                            "(String): The text that will be rendered. Markdown formatting is supported.": "(字串）：將渲染的文本。支援 Markdown 格式。",
-                        "Tip #1: YAML processing will cause the hash symbol to be treated as a comment. To insert Markdown headers, wrap your text in quotes.": "提示 1：YAML 處理會將 # 號視為註釋。要插入 Markdown 標題，請用引號將文本包起來。",
-                        "Tip #2: For multi-line text, you can use the pipe operator.": "提示 2：對於多行文本，可以使用管道運算子。",
+                            "(String): The text that will be rendered. Markdown formatting is supported.": "(字串）：將渲染的文字。支援 Markdown 格式。",
+                        "Tip #1: YAML processing will cause the hash symbol to be treated as a comment. To insert Markdown headers, wrap your text in quotes.": "提示 1：YAML 處理會將 # 號視為註釋。要插入 Markdown 標題，請用引號將文字包起來。",
+                        "Tip #2: For multi-line text, you can use the pipe operator.": "提示 2：對於多行文字，可以使用管道運算子。",
                         "Example": "示例",
                     "Input": "輸入",
                         "Inputs are single-line form input fields. Contributors may use markdown formatting in their responses.": "輸入為單行表單輸入欄位。貢獻者可在回覆中使用標記符格式。",
@@ -15207,32 +15207,32 @@ defineI18nPage(I18N["zh-TW"], "repository/new", () => ({ // 儲存庫 - 建立/�
                         "Optional Attributes": "可選屬性",
                             "(String): Extra context or guidance about filling out this form input. Supports Markdown.": "(字串）：有關填寫此表單輸入的額外上下文或指導。支援 Markdown。",
                             "(String): Renders as semi-transparent \"placeholder\" element in the input field when it's empty.": "(字串）：當輸入框為空時，渲染為半透明的 “placeholder”元素。",
-                            "(String): Default text that is pre-populated in the input field.": "(字串）：輸入欄位中預填的預設文本。",
+                            "(String): Default text that is pre-populated in the input field.": "(字串）：輸入欄位中預填的預設文字。",
                         // ID
                             "(String): Optional unique identifier. Can only contain alphanumeric characters,": "(字串）：可選的唯一識別符號。只能包含字母數字字元、",
                         "Validations": "驗證",
                             "(Boolean): If": "(布林值）：若",
-                            ", the form will not be submittable until this is filled out. Only for public repositories.": "，則填寫此資訊後才能提交表格。僅適用於公共儲存庫。",
-                    "Textarea": "文本區域",
-                        "Very similar to inputs, textareas are multiple-line form input fields. Typically used if you'd like a contributor to provide an answer longer than a few words. Contributors may use markdown formatting in their responses.": "文本區域與輸入非常相似，都是多行表單輸入欄位。如果希望貢獻者提供長於幾個單詞的答案，通常會使用文本區域。貢獻者可以在回覆中使用標記符格式。",
+                            ", the form will not be submittable until this is filled out. Only for public repositories.": "，則填寫此資訊後才能提交表格。僅適用於公開儲存庫。",
+                    "Textarea": "文字區域",
+                        "Very similar to inputs, textareas are multiple-line form input fields. Typically used if you'd like a contributor to provide an answer longer than a few words. Contributors may use markdown formatting in their responses.": "文字區域與輸入非常相似，都是多行表單輸入欄位。如果希望貢獻者提供長於幾個單詞的答案，通常會使用文字區域。貢獻者可以在回覆中使用標記符格式。",
                         // 可選屬性
-                            "(String): If a value is provided, user-submitted text will be formatted into a codeblock automatically.": "(字串）：如果提供該值，使用者提交的文本將自動格式化為程式碼塊。",
+                            "(String): If a value is provided, user-submitted text will be formatted into a codeblock automatically.": "(字串）：如果提供該值，使用者提交的文字將自動格式化為程式碼塊。",
                     "Dropdown": "下拉選單",
                         "Users can select their answer from options defined by the maintainer.": "使用者可以從維護者定義的選項中選擇答案。",
                             "(String Array): Set of values that user can select from to answer. Cannot be empty, and all choices must be distinct.": "(字串陣列）：使用者可從中選擇回答的一組值。不能為空，且所有選擇必須是不同的。",
                         // 可選屬性
                             ", users can submit multiple selections.": "則使用者可提交多選項。",
                         // 驗證
-                            ", the form will not be submittable until at least one choice is selected. Only for public repositories.": "則至少選擇一個選項後才能提交表單。僅適用於公共儲存庫。",
+                            ", the form will not be submittable until at least one choice is selected. Only for public repositories.": "則至少選擇一個選項後才能提交表單。僅適用於公開儲存庫。",
                     "Checkboxes": "勾選框",
                     "A group of one or more checkboxes. This will be saved as a Markdown checkbox, and will continue to support interactive updating.": "由一個或多個核取方塊組成的組。這將被儲存為 Markdown 核取方塊，並將繼續支援互動式更新。",
                         "(Array): Set of values that user can select from to answer. Cannot be empty. Each item must have a": "(陣列）：使用者可從中選擇回答的數值集合。不能為空。每個專案必須有一個",
                         ", described below.": "，如下所述。",
                     "Within each item in": "對於任何帶",
                         ", the following fields are supported:": "元素則支援以下欄位：",
-                        "(String): The text that will appear beside the checkbox. Markdown is supported for bold or italic text formatting, and hyperlinks.": "(字串）：核取方塊旁邊顯示的文本。Markdown 支援粗體或斜體文本格式以及超連結。",
+                        "(String): The text that will appear beside the checkbox. Markdown is supported for bold or italic text formatting, and hyperlinks.": "(字串）：核取方塊旁邊顯示的文字。Markdown 支援粗體或斜體文字格式以及超連結。",
                     "Optional": "可選",
-                        "(Boolean): If required, the form will not be submittable unless checked. Only for public repositories.": "(布林值）：如果需要，除非選中，否則表單將無法提交。僅適用於公共儲存庫。",
+                        "(Boolean): If required, the form will not be submittable unless checked. Only for public repositories.": "(布林值）：如果需要，除非選中，否則表單將無法提交。僅適用於公開儲存庫。",
 
             // 查詢工具欄
                 "Find": "查詢",
@@ -15286,17 +15286,17 @@ defineI18nPage(I18N["zh-TW"], "repository/new", () => ({ // 儲存庫 - 建立/�
 
             // 他人儲存庫
                 "Uploads are disabled.": "上傳功能已停用。",
-                "File uploads require push access to this repository.": "檔案上傳需要推送訪問此儲存庫。",
+                "File uploads require push access to this repository.": "檔案上傳需要推送存取此儲存庫。",
 
         // new code view
             "Top": "頂部",
-            "Jump to file": "跳轉到檔案",
+            "Jump to file": "前往檔案",
 
     },
     "regexp": [ // 正規表示式翻譯
         [/on this commit as/,"該提交以"],
         [/Commit changes?/, "提交更改"], // 提交對話方塊
-        [/Your license is ready. Please review it below and either commit it to the ([^ ]+) branch or to a new branch./, "您的許可證已就緒。請在下面審查它並將其提交到 $1 分支或新分支。"],
+        [/Your license is ready. Please review it below and either commit it to the ([^ ]+) branch or to a new branch./, "您的授權已就緒。請在下面審查它並將其提交到 $1 分支或新分支。"],
         [/Your search has returned (\d+) results?./, "您的搜尋返回了 $1 條結果。"],
         [/First (\d+) files? shown./, "顯示前 $1 個檔案。"],
         [/([^ ]+) has committed since you started editing./, "$1 自您開始編輯以來已提交。"],
@@ -15347,8 +15347,8 @@ defineI18nPage(I18N["zh-TW"], "repository/models", () => ({ // 儲存庫 - 模�
                 "Read the docs": "閱讀文件",
                 "to learn more.": "瞭解詳情。",
 
-            "You do not have access to GitHub Models on this repository": "您無權訪問此儲存庫上的 GitHub 模型",
-                "You need write permissions or higher for this repository to use GitHub Models.": "您需要擁有此儲存庫寫入許可權或更高許可權，才能使用 GitHub 模型。",
+            "You do not have access to GitHub Models on this repository": "您無權存取此儲存庫上的 GitHub 模型",
+                "You need write permissions or higher for this repository to use GitHub Models.": "您需要擁有此儲存庫寫入權限或更高權限，才能使用 GitHub 模型。",
                 "Learn more about GitHub Models.": "瞭解更多關於 GitHub 模型。",
 
             "Get started": "開始使用",
@@ -15357,7 +15357,7 @@ defineI18nPage(I18N["zh-TW"], "repository/models", () => ({ // 儲存庫 - 模�
 
             "Prompts": "提示詞",
                 "Create, evaluate, and iterate on prompts right inside your repo.": "在您的儲存庫內直接建立、評估和迭代提示詞。",
-                "Get write permissions or higher for this repository to create and manage prompts.": "獲得對此儲存庫的寫入許可權或更高許可權，才能建立和管理提示詞。",
+                "Get write permissions or higher for this repository to create and manage prompts.": "獲得對此儲存庫的寫入權限或更高權限，才能建立和管理提示詞。",
                 "Create a prompt": "建立提示詞",
                 "Build with natural language or using": "使用自然語言或使用",
                 "prompt.yml files": "prompt.yml 檔案",
@@ -15399,7 +15399,7 @@ defineI18nPage(I18N["zh-TW"], "repository/wiki", () => ({ // 儲存庫 - wiki �
         ...I18N["zh-TW"]["repository-public"]["static"],
 
         // wiki 頁面  /<user-name>/<repo-name>/wiki
-            // [/Welcome to the ([^ ]+) wiki!/, "歡迎訪問 $1 的 Wiki"], // wiki頁面
+            // [/Welcome to the ([^ ]+) wiki!/, "歡迎存取 $1 的 Wiki"], // wiki頁面
             "You do not have permission to update this wiki.": "您無權更新此 wiki。",
             "Wikis provide a place in your repository to lay out the roadmap of your project, show the current status, and document software better, together.": "Wiki 為您的儲存庫提供了一個更好的文件資料。",
             "Create the first page": "建立第一個頁面",
@@ -15478,7 +15478,7 @@ defineI18nPage(I18N["zh-TW"], "repository/wiki", () => ({ // 儲存庫 - wiki �
                 "Image": "圖片",
                     "Insert Image": "插入圖片",
                         "Image URL": "圖片 URL",
-                        "Alt Text": "文本",
+                        "Alt Text": "文字",
 
                 "Unordered List": "無序列表",
                 "Ordered List": "有序列表",
@@ -15488,17 +15488,17 @@ defineI18nPage(I18N["zh-TW"], "repository/wiki", () => ({ // 儲存庫 - wiki �
                 "Help": "幫助",
                     "Block Elements": "段落元素",
                         "Paragraphs & Breaks": "圖表 & 段落",
-                            "To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.": "要建立一個段落，只需建立一個沒有一個或多個空行分隔的文本塊即可。被一個或多個空行分隔的文本塊將被解析為段落。",
-                            "If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.": "如果要建立換行符，請在行尾空兩格或更多格，然後按 Return/Enter 鍵。",
+                            "To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.": "要建立一個段落，只需建立一個沒有一個或多個空行分隔的文字塊即可。被一個或多個空行分隔的文字塊將被解析為段落。",
+                            "If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.": "如果要建立換行字元，請在行尾空兩格或更多格，然後按 Return/Enter 鍵。",
                         "Headers": "標題",
-                            // Markdown 支援兩種標題格式。維基編輯器使用“atx”樣式的標題。只需在標題文本前加上 # 字元數即可指定標題深度。例如：# 1 級標題，## 2 級標題 和 ### 3 級標題 的標題將逐漸變小。您可以用任意數量的#號結束標題。
-                            "Markdown supports two header formats. The wiki editor uses the “atx”-style headers. Simply prefix your header text with the number of": "Markdown 支援兩種標題格式。維基編輯器使用“atx”樣式的標題。只需在標題文本前加上",
+                            // Markdown 支援兩種標題格式。維基編輯器使用“atx”樣式的標題。只需在標題文字前加上 # 字元數即可指定標題深度。例如：# 1 級標題，## 2 級標題 和 ### 3 級標題 的標題將逐漸變小。您可以用任意數量的#號結束標題。
+                            "Markdown supports two header formats. The wiki editor uses the “atx”-style headers. Simply prefix your header text with the number of": "Markdown 支援兩種標題格式。維基編輯器使用“atx”樣式的標題。只需在標題文字前加上",
                             "characters to specify heading depth. For example:": "字元數即可指定標題深度。例如：",
                             "will be progressively smaller headers. You may end your headers with any number of hashes.": "的標題將逐漸變小。您可以用任意數量的#號結束標題。",
                         "Blockquotes": "整段引用",
-                            // Markdown 通過在每行前加上 > 來建立電子郵件風格的 “楷體引號”。如果您決定硬包文本並在每行前加上 > 字元，這種方法看起來效果最好，但 Markdown 也支援在段落前加上 >。
+                            // Markdown 通過在每行前加上 > 來建立電子郵件風格的 “楷體引號”。如果您決定硬包文字並在每行前加上 > 字元，這種方法看起來效果最好，但 Markdown 也支援在段落前加上 >。
                                 "Markdown creates blockquotes email-style by prefixing each line with the": "Markdown 通過在每行前加上",
-                                ". This looks best if you decide to hard-wrap text and prefix each line with a": "來建立電子郵件風格的 “楷體引號”。如果您決定硬包文本並在每行前加上",
+                                ". This looks best if you decide to hard-wrap text and prefix each line with a": "來建立電子郵件風格的 “楷體引號”。如果您決定硬包文字並在每行前加上",
                                 "character, but Markdown supports just putting": "字元，這種方法看起來效果最好，但 Markdown 也支援在段落前加上",
                                 "before your paragraph.": "。",
                         // 清單
@@ -15513,11 +15513,11 @@ defineI18nPage(I18N["zh-TW"], "repository/wiki", () => ({ // 儲存庫 - wiki �
                             "Horizontal rules are created by placing three or more hyphens, asterisks or underscores on a line by themselves. Spaces are allowed between the hyphens, asterisks or underscores.": "橫線規則是將三個或三個以上的連字元、星號或下劃線單獨放在一行中。連字元、星號或下劃線之間允許有空格。",
                     "Span Elements": "引用元素",
                         "Links": "連結",
-                            // Markdown 有兩種連結型別：內聯和引用。對於這兩種型別的連結，您希望向使用者顯示的文本都放在方括號中。例如，如果您想讓連結顯示文本 “GitHub”，您可以寫成 [GitHub]。
+                            // Markdown 有兩種連結型別：內聯和引用。對於這兩種型別的連結，您希望向使用者顯示的文字都放在方括號中。例如，如果您想讓連結顯示文字 “GitHub”，您可以寫成 [GitHub]。
                                 "Markdown has two types of links:": "Markdown 有兩種連結型別：",
                                 "inline": "內聯",
                                 "reference": "引用",
-                                ". For both types of links, the text you want to display to the user is placed in square brackets. For example, if you want your link to display the text “GitHub”, you write": "。對於這兩種型別的連結，您希望向使用者顯示的文本都放在方括號中。例如，如果您想讓連結顯示文本 “GitHub”，您可以寫成",
+                                ". For both types of links, the text you want to display to the user is placed in square brackets. For example, if you want your link to display the text “GitHub”, you write": "。對於這兩種型別的連結，您希望向使用者顯示的文字都放在方括號中。例如，如果您想讓連結顯示文字 “GitHub”，您可以寫成",
                             // 要建立內嵌連結，請在括號後建立一組括號，並在括號內寫入 URL。(例如，[GitHub](https://github.com/)）。內聯連結允許使用相對路徑。
                                 "To create an inline link, create a set of parentheses immediately after the brackets and write your URL within the parentheses. (e.g.,": "要建立內嵌連結，請在括號後建立一組括號，並在括號內寫入 URL。(例如，",
                                 "). Relative paths are allowed in inline links.": "）。內聯連結允許使用相對路徑。",
@@ -15525,14 +15525,14 @@ defineI18nPage(I18N["zh-TW"], "repository/wiki", () => ({ // 儲存庫 - wiki �
                                 "To create a reference link, use two sets of square brackets.": "要建立引用連結，請使用兩組方括號。",
                                 "will link to the internal reference": "將連結到",
                         "Emphasis": "強調",
-                            // 星號（*）和下劃線（_）被視為強調，並用 `<em>` 標籤包裹，這在大多數瀏覽器中通常顯示為斜體。雙星號（**）或雙下劃線（__）被視為使用 `<strong>` 標籤的粗體。要建立斜體或粗體文本，只需用單個/雙個星號/下劃線包裹您的單詞。例如，**我的雙重強調文本** 變成我的雙重強調文本，*我的單一強調文本* 變成我的單一強調文本。
+                            // 星號（*）和下劃線（_）被視為強調，並用 `<em>` 標籤包裹，這在大多數瀏覽器中通常顯示為斜體。雙星號（**）或雙下劃線（__）被視為使用 `<strong>` 標籤的粗體。要建立斜體或粗體文字，只需用單個/雙個星號/下劃線包裹您的單詞。例如，**我的雙重強調文字** 變成我的雙重強調文字，*我的單一強調文字* 變成我的單一強調文字。
                                 "Asterisks (": "星號（",
                                 ") and underscores (": "）和下劃線（",
                                 ") are treated as emphasis and are wrapped with an": "）被視為強調，並用",
                                 "tag, which usually displays as italics in most browsers. Double asterisks (": "標籤包裹，這在大多數瀏覽器中通常顯示為斜體。雙星號（",
                                 ") or double underscores (": "）或雙下劃線（",
                                 ") are treated as bold using the": "）被視為使用",
-                                "tag. To create italic or bold text, simply wrap your words in single/double asterisks/underscores. For example,": "標籤的粗體。要建立斜體或粗體文本，只需用單個/雙個星號/下劃線包裹您的單詞。例如，",
+                                "tag. To create italic or bold text, simply wrap your words in single/double asterisks/underscores. For example,": "標籤的粗體。要建立斜體或粗體文字，只需用單個/雙個星號/下劃線包裹您的單詞。例如，",
                                 "becomes": "變成",
                                 ", and": "，",
                         // 程式碼
@@ -15541,10 +15541,10 @@ defineI18nPage(I18N["zh-TW"], "repository/wiki", () => ({ // 儲存庫 - wiki �
                                 "). Markdown will turn": ") 將程式碼包起來即可。Markdown 會將",
                                 "into": "變成",
                         "Images": "圖片",
-                            // Markdown 的影像語法與連結語法很相似；基本上是相同的語法，前面加上一個感嘆號（!）。例如，如果您想連結到 https://github.com/unicorn.png 網站上的圖片，並使用另一文本 “我的獨角獸”，您可以寫成 ![My Unicorn](https://github.com/unicorn.png)。
+                            // Markdown 的影像語法與連結語法很相似；基本上是相同的語法，前面加上一個感嘆號（!）。例如，如果您想連結到 https://github.com/unicorn.png 網站上的圖片，並使用另一文字 “我的獨角獸”，您可以寫成 ![My Unicorn](https://github.com/unicorn.png)。
                             "Markdown image syntax looks a lot like the syntax for links; it is essentially the same syntax preceded by an exclamation point (": "Markdown 的影像語法與連結語法很相似；基本上是相同的語法，前面加上一個感嘆號（",
                             "). For example, if you want to link to an image at": "）。例如，如果您想連結到",
-                            "with the alternate text": "網站上的圖片，並使用另一文本",
+                            "with the alternate text": "網站上的圖片，並使用另一文字",
                             ", you would write": "，您可以寫成",
                     "Miscellaneous": "雜項",
                         "Automatic Links": "自動連結",
@@ -15564,7 +15564,7 @@ defineI18nPage(I18N["zh-TW"], "repository/wiki", () => ({ // 儲存庫 - wiki �
     },
     "regexp": [ // 正規表示式翻譯
         ...I18N["zh-TW"]["repository-public"]["regexp"],
-        [/Welcome to the ([^ ]+) wiki!/, "歡迎訪問 $1 的 Wiki"], // wiki頁面
+        [/Welcome to the ([^ ]+) wiki!/, "歡迎存取 $1 的 Wiki"], // wiki頁面
         [/edited this page/, "編輯此頁"], // wiki
         [/(\d+) revisions?/, "$1 次修訂"], // wiki
         [/Editing/, "編輯"], //編輯 wiki
@@ -15635,12 +15635,12 @@ defineI18nPage(I18N["zh-TW"], "repository/branches", () => ({ // 儲存庫 - 分
                         "for this branch.": "針對該分支。",
 
                     // 重新命名 GitHub Pages 所在分支
-                        "Will unpublish current GitHub Pages site.": "將取消當前釋出的 GitHub Pages 站點。",
-                            "Your current GitHub Pages site will become unpublished. A new commit on the renamed branch will publish the GitHub Pages site again.": "您當前的 GitHub Pages 站點將被取消釋出。重新命名分支上的新提交將再次釋出 GitHub Pages 站點。",
+                        "Will unpublish current GitHub Pages site.": "將取消當前釋出的 GitHub Pages 網站。",
+                            "Your current GitHub Pages site will become unpublished. A new commit on the renamed branch will publish the GitHub Pages site again.": "您當前的 GitHub Pages 網站將被取消釋出。重新命名分支上的新提交將再次釋出 GitHub Pages 網站。",
 
                     "Will not update your members' local environments.": "不會更新您成員的本地環境。",
                 "Renaming this branch will not update your members' local environments.": "重新命名此分支不會更新您成員的本地環境。",
-                    "Your members will have to manually update their local environments. We'll let them know when they visit the repository, or you can share the following commands.": "您的成員將不得不手動更新他們的本地環境。我們會在他們訪問儲存庫時通知他們，或者您可以共享以下命令。",
+                    "Your members will have to manually update their local environments. We'll let them know when they visit the repository, or you can share the following commands.": "您的成員將不得不手動更新他們的本地環境。我們會在他們存取儲存庫時通知他們，或者您可以共享以下命令。",
 
                 "Rename branch": "重新命名分支",
                 "Saving…": "儲存中…",
@@ -15792,7 +15792,7 @@ defineI18nPage(I18N["zh-TW"], "repository/activity", () => ({ // 儲存庫 - 活
             "force pushed": "強制推送",
 
             "No activity matched your search.": "沒有與您搜尋相匹配的活動。",
-            "Try expanding your search by selecting a different branch, activity type, user, or timeframe.": "嘗試通過選擇不同的分支、活動型別、使用者或時間範圍來擴大搜索範圍。",
+            "Try expanding your search by selecting a different branch, activity type, user, or timeframe.": "嘗試通過選擇不同的分支、活動型別、使用者或時間範圍來擴大搜尋範圍。",
 
     },
     "regexp": [ // 正規表示式翻譯
@@ -15810,7 +15810,7 @@ defineI18nPage(I18N["zh-TW"], "repository/releases", () => ({ // 儲存庫 - 發
             "Releases": "發行版本",
             // 無發行版本時
             "There aren’t any releases here": "沒有任何發行版本",
-            "You can create a release to package software, along with release notes and links to binary files, for other people to use. Learn more about releases in": "您可以建立一個發行版本來打包軟體，以及發行說明和二進位制檔案連結，供其他人使用。瞭解更多關於發行版本的資訊，檢視",
+            "You can create a release to package software, along with release notes and links to binary files, for other people to use. Learn more about releases in": "您可以建立一個發行版本來打包軟體，以及發行說明和二進位檔案連結，供其他人使用。瞭解更多關於發行版本的資訊，檢視",
             "our docs": "文件",
             "Releases are powered by": "發行版本是指通過對儲存庫中",
             "tagging specific points of history": "特定歷史點",
@@ -15956,9 +15956,9 @@ defineI18nPage(I18N["zh-TW"], "repository/releases", () => ({ // 儲存庫 - 發
             "Describe this release": "描述此發行版本",
 
             // 編輯器按鈕(老版)
-                "Add heading text": "新增標題文本",
-                "Add bold text, <Ctrl+b>": "新增粗體文本 <Ctrl+b>",
-                "Add italic text, <Ctrl+i>": "新增斜體文本 <Ctrl+i>",
+                "Add heading text": "新增標題文字",
+                "Add bold text, <Ctrl+b>": "新增粗體文字 <Ctrl+b>",
+                "Add italic text, <Ctrl+i>": "新增斜體文字 <Ctrl+i>",
                 "Add a quote, <Ctrl+Shift+.>": "新增引用 <Ctrl+Shift+.>",
                 "Add code, <Ctrl+e>": "新增程式碼 <Ctrl+e>",
                 "Add a link, <Ctrl+k>": "新增連結 <Ctrl+k>",
@@ -16035,12 +16035,12 @@ defineI18nPage(I18N["zh-TW"], "repository/releases", () => ({ // 儲存庫 - 發
             ". Some good tag names might be": "。一些好的標籤名稱可能是",
             "If the tag isn’t meant for production use, add a pre-release version after the version name. Some good pre-release versions might be": "如果標籤不是用於生產的，就在版本名後面加上預釋出版本。一些好的預釋出版本可能是",
 
-            "Semantic versioning": "語義版本管理",
+            "Semantic versioning": "語意版本管理",
             "If you’re new to releasing software, we highly recommend to": "如果您是釋出新手，我們強烈您",
-            "learn more about semantic versioning.": "瞭解更多關於語義版本管理的資訊。",
+            "learn more about semantic versioning.": "瞭解更多關於語意版本管理的資訊。",
 
             "A newly published release will automatically be labeled as the latest release for this repository.": "新發布的版本將自動標記為該儲存庫的最新版本。",
-            "If \'Set as the latest release\' is unchecked, the latest release will be determined by higher semantic version and creation date.": "如果未選中 “設定為最新版本”，則最新版本將由更高語義版本和建立日期確定。",
+            "If \'Set as the latest release\' is unchecked, the latest release will be determined by higher semantic version and creation date.": "如果未選中 “設定為最新版本”，則最新版本將由更高語意版本和建立日期確定。",
             "Learn more about release settings.": "瞭解更多關於發行版本設定的資訊。",
 
        // 建立 Action 發行版本到市場 /releases/new?marketplace 和 編輯 /releases/edit/... >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
@@ -16121,7 +16121,7 @@ defineI18nPage(I18N["zh-TW"], "repository/packages", () => ({ // 儲存庫 - 套
             "A standard format for distributing Ruby programs and libraries used for the Ruby programming language.": "分發用於 Ruby 程式語言的 Ruby 程式和庫的標準格式。",
             "A package manager for JavaScript, included with Node.js. npm makes it easy for developers to share and reuse code.": "npm 是一個 JavaScript 的包管理器，包含在 Node.js 中。它使開發人員能夠輕鬆地分享和重用程式碼。",
             "Containers": "容器",
-            "A single place for your team to manage Docker images and decide who can see and access your images.": "為您的團隊提供一個管理 Docker 映象的單一場所，並決定誰可以看到和訪問您的映象。",
+            "A single place for your team to manage Docker images and decide who can see and access your images.": "為您的團隊提供一個管理 Docker 映像的單一場所，並決定誰可以看到和存取您的映像。",
 
             "Package settings": "套件設定",
             "Repository source": "儲存庫來源",
@@ -16129,9 +16129,9 @@ defineI18nPage(I18N["zh-TW"], "repository/packages", () => ({ // 儲存庫 - 套
             "field.": "定義的。",
             "A GitHub repository has been identified as the source for this package. This package will be displayed in this repositories package list.": "GitHub 儲存庫已被確定為該套件的來源，該套件將顯示在此儲存庫的套件列表中。",
             "You have referenced a non-GitHub source for this package that cannot be verified.": "您引用了一個無法驗證的非 GitHub 來源的套件。",
-            "Manage Actions access": "Actions 訪問許可權管理",
+            "Manage Actions access": "Actions 存取權限管理",
             "Add Repository": "新增儲存庫",
-            "Pick the repositories that can access this package using": "選擇可以訪問此套件的儲存庫，用於",
+            "Pick the repositories that can access this package using": "選擇可以存取此套件的儲存庫，用於",
             "Role:": "角色:",
             "Choose role": "選擇角色",
             "Change role": "更改角色",
@@ -16139,22 +16139,22 @@ defineI18nPage(I18N["zh-TW"], "repository/packages", () => ({ // 儲存庫 - 套
             "Write": "編輯",
             "Admin": "管理",
             "Remove": "移除",
-            "Actions repository access": "Actions 儲存庫訪問",
-            "Pick the repositories that can access this package using GitHub Actions.": "選擇可以使用 GitHub Actions 訪問此套件的儲存庫。",
-            "Permissions added for selected repositories.": "為選定的儲存庫新增了許可權。",
-            "Permissions updated for selected repositories.": "更新了選定儲存庫的許可權。",
+            "Actions repository access": "Actions 儲存庫存取",
+            "Pick the repositories that can access this package using GitHub Actions.": "選擇可以使用 GitHub Actions 存取此套件的儲存庫。",
+            "Permissions added for selected repositories.": "為選定的儲存庫新增了權限。",
+            "Permissions updated for selected repositories.": "更新了選定儲存庫的權限。",
             "Can upload and download this package. Can read and write package metadata.": "可以上傳和下載此套件，並且可以讀取和寫入後設資料。",
             "Can download this package and read package metadata.": "可以下載此套件並讀取後設資料。",
             "Can upload, download, and manage this package. Can read and write package metadata. Can delete and restore packages.": "可以上傳、下載和管理此套件，可以讀取和寫入後設資料，可以刪除和恢復此套件。",
-            "Can upload, download, and manage this package. Can read and write package metadata. Can grant package permissions.": "可以上傳、下載和管理此套件，可以讀取和寫入後設資料，可以授予套件許可權。",
-            "Manage Codespaces access": "程式碼空間訪問管理",
-            "Codespaces repository access": "程式碼空間儲存庫訪問",
+            "Can upload, download, and manage this package. Can read and write package metadata. Can grant package permissions.": "可以上傳、下載和管理此套件，可以讀取和寫入後設資料，可以授予套件權限。",
+            "Manage Codespaces access": "程式碼空間存取管理",
+            "Codespaces repository access": "程式碼空間儲存庫存取",
             "Pick the repositories that can read this package using GitHub Codespaces.": "選擇可以使用 GitHub 程式碼空間 讀取此套件的儲存庫。",
             "Pick the repositories that can read this package using": "選擇可以讀取此套件的儲存庫，用於",
-            "Inherited access": "繼承訪問",
-            "Inherit access from source repository (recommended)": "從源儲存庫繼承訪問許可權 (推薦)",
+            "Inherited access": "繼承存取",
+            "Inherit access from source repository (recommended)": "從源儲存庫繼承存取權限 (推薦)",
             "Go to": "轉到",
-            "to change access, or remove inherited access to manage it separately. Inherited access is recommended.": "的訪問設定以更改訪問許可權，或刪除繼承的訪問許可權以單獨管理它，建議使用繼承訪問許可權。",
+            "to change access, or remove inherited access to manage it separately. Inherited access is recommended.": "的存取設定以更改存取權限，或刪除繼承的存取權限以單獨管理它，建議使用繼承存取權限。",
             "Danger Zone": "危險操作",
             "Change package visibility": "更改套件可見性",
             "This package is currently public.": "該套件當前是公開的",
@@ -16162,7 +16162,7 @@ defineI18nPage(I18N["zh-TW"], "repository/packages", () => ({ // 儲存庫 - 套
             "Change visibility": "更改可見性",
             "Delete this package": "刪除套件",
             "Once you delete a package, there is no going back. Please be certain.": "您一旦刪除了套件，將再也無法恢復，請確認！",
-            "Manage access": "訪問管理",
+            "Manage access": "存取管理",
             "Invite teams or people": "邀請團隊或人員",
 
         // 儲存庫連結對話方塊
@@ -16170,30 +16170,30 @@ defineI18nPage(I18N["zh-TW"], "repository/packages", () => ({ // 儲存庫 - 套
             "Yes, unlink this repository": "是的，取消連結此儲存庫",
 
         // 新增儲存庫對話方塊
-            "Select repository that can access this package using GitHub actions": "選擇可通過 GitHub Actions 訪問此套件的儲存庫",
+            "Select repository that can access this package using GitHub actions": "選擇可通過 GitHub Actions 存取此套件的儲存庫",
             "Add repositories": "新增儲存庫",
 
         // 刪除儲存庫對話方塊
             "Confirm you want to remove this repository": "確認要刪除此儲存庫",
             "Once removed,": "刪除後，",
-            "will no longer have access to the": "將無法再訪問",
+            "will no longer have access to the": "將無法再存取",
             "package.": "套件。",
 
         // 程式碼空間新增儲存庫對話方塊
-            "Select repository that can access this package using GitHub codespaces": "選擇可以使用 GitHub 程式碼空間訪問此套件的儲存庫",
+            "Select repository that can access this package using GitHub codespaces": "選擇可以使用 GitHub 程式碼空間存取此套件的儲存庫",
 
         // 更改套件可見性對話方塊
             "Make this package visible to anyone.": "使這個套件對所有人都可見。",
-            "Make this package visible privately, to organization members that have access.": "僅這個套件有權訪問的組織成員可見。",
+            "Make this package visible privately, to organization members that have access.": "僅這個套件有權存取的組織成員可見。",
             "Please type": "請輸入",
             "to confirm:": "進行確認：",
             "I understand the consequences, change package visibility.": "我明白後果，依然更改套件可見性",
 
         // 刪除套件對話方塊
             "Are you absolutely sure?": "您真的確定嗎？",
-            "Once this package is deleted, it will no longer be accessible.": "一旦刪除了這個套件，您將無法再訪問它。",
+            "Once this package is deleted, it will no longer be accessible.": "一旦刪除了這個套件，您將無法再存取它。",
             "This action will delete package": "此操作將刪除套件",
-            ". Versions of this package will no longer be accessible, and it will not appear in searches or package listings.": "。此套件的版本將不再可訪問，並且不會出現在搜尋結果或套件列表中。",
+            ". Versions of this package will no longer be accessible, and it will not appear in searches or package listings.": "。此套件的版本將不再可存取，並且不會出現在搜尋結果或套件列表中。",
             "I understand the consequences, delete this package": "我明白後果，依然刪除這個套件",
 
         // 更改儲存庫角色對話方塊
@@ -16202,9 +16202,9 @@ defineI18nPage(I18N["zh-TW"], "repository/packages", () => ({ // 儲存庫 - 套
             "Recommended for contributors who actively push to your package.": "推薦給積極推送程式碼到您的套件的貢獻者。",
 
         // 更改成員角色對話方塊
-            "Recommended for people who need full access to the package, including sensitive and destructive actions like managing security and package visibility.": "建議需要完全訪問套件的人員使用，包括管理安全性和套件可見性等敏感和破壞性操作。",
+            "Recommended for people who need full access to the package, including sensitive and destructive actions like managing security and package visibility.": "建議需要完全存取套件的人員使用，包括管理安全性和套件可見性等敏感和破壞性操作。",
 
-        // 訪問管理刪除對話方塊
+        // 存取管理刪除對話方塊
             "Confirm you want to remove this user": "確認刪除該使用者",
 
         // 邀請團隊或人員對話方塊
@@ -16219,8 +16219,8 @@ defineI18nPage(I18N["zh-TW"], "repository/packages", () => ({ // 儲存庫 - 套
         [/(\d+) members? selected…/, "選中 $1 個成員"],
         [/Change the role of (\d+) members?\?/, "更改 $1 個成員的角色？"],
         [/(\d+) members?/, "$1 個成員"],
-        [/(.*)'s access settings/, "$1 訪問設定"],
-        [/Removed access from repository (.*)\./, "刪除了儲存庫 $1 的訪問許可權。"],
+        [/(.*)'s access settings/, "$1 存取設定"],
+        [/Removed access from repository (.*)\./, "刪除了儲存庫 $1 的存取權限。"],
         [/Removed (.*) as a package collaborator\./, "刪除了 $1 作為套件的協作者。"],
 
         // 刪除儲存庫對話方塊
@@ -16245,7 +16245,7 @@ defineI18nPage(I18N["zh-TW"], "repository/pkgs", () => ({ // 儲存庫 - 套件
             "Install from the command line": "從命令列安裝",
             "Install from the command line:": "從命令列安裝：",
             "Install via package.json:": "通過 package.json 安裝：",
-            "Use as base image in Dockerfile:": "在 Dockerfile 中用作基礎映象：",
+            "Use as base image in Dockerfile:": "在 Dockerfile 中用作基礎映像：",
             "Recent tagged image versions": "最近被標記的映像版本",
             "latest": "最新",
             "Latest": "最新",
@@ -16281,10 +16281,10 @@ defineI18nPage(I18N["zh-TW"], "repository/pkgs", () => ({ // 儲存庫 - 套件
             "This package version was published": "此版本套件釋出於",
 
             "To provide a description, add the following line to your Dockerfile:": "要提供描述，請將以下行新增到您的 Dockerfile 中：",
-            "For multi-arch images, set a value for the": "對於多架構映象，請設定",
+            "For multi-arch images, set a value for the": "對於多架構映像，請設定",
             "key in the": "值在",
             "field of the manifest:": "欄位：",
-            "Learn more about labelling container images": "瞭解更多關於標記容器映象的資訊",
+            "Learn more about labelling container images": "瞭解更多關於標記容器映像的資訊",
 
             "Download activity": "下載活動",
                 "Download activity of this version": "此版本的下載活動",
@@ -16386,7 +16386,7 @@ defineI18nPage(I18N["zh-TW"], "repository/security", () => ({ // 儲存庫 - 安
                 "Get notified when one of your dependencies has a vulnerability": "當您的一個依賴項存在漏洞時得到通知",
                 "Enable Dependabot alerts": "啟用 Dependabot 警報",
                 "View Dependabot alerts": "檢視 Dependabot 警報",
-                "You don't have permissito enable this feature":"您沒有啟用此功能的許可權。",
+                "You don't have permissito enable this feature":"您沒有啟用此功能的權限。",
 
             "Code scanning alerts •": "程式碼掃描警報 •",
                 "Automatically detect common vulnerability and coding errors": "自動檢測常見漏洞和編碼錯誤",
@@ -16395,7 +16395,7 @@ defineI18nPage(I18N["zh-TW"], "repository/security", () => ({ // 儲存庫 - 安
                 // 私有庫
                 "Advanced Security is only available for Organizations": "高階安全只適用於組織",
                 "Find out more": "瞭解更多",
-                "Code scanning for private repositories is part of GitHub Advanced Security": "私有儲存庫的程式碼掃描是 GitHub 高階安全的一部分", //組織儲存庫
+                "Code scanning for private repositories is part of GitHub Advanced Security": "私人儲存庫的程式碼掃描是 GitHub 高階安全的一部分", //組織儲存庫
                 "Contact sales": "聯絡銷售", //組織儲存庫
 
             "Secret scanning alerts •": "機密掃描警報 •",
@@ -16467,7 +16467,7 @@ defineI18nPage(I18N["zh-TW"], "repository/security", () => ({ // 儲存庫 - 安
             "learn more about auto-dismissing alerts.": "瞭解更多關於自動撤消警報的資訊。",
 
             "Auto-triage your alerts": "自動分類您的警報",
-                "Control how Dependabot opens pull requests, ignores false positives and snoozes alerts. Rules can be enforced at the organization level. Free for open source and available for private repos through": "控制 Dependabot 如何開啟提取要求、忽略誤報和推遲警報。規則可以在組織層面強制執行。免費供開源專案使用，私有儲存庫需要通過",
+                "Control how Dependabot opens pull requests, ignores false positives and snoozes alerts. Rules can be enforced at the organization level. Free for open source and available for private repos through": "控制 Dependabot 如何開啟提取要求、忽略誤報和推遲警報。規則可以在組織層面強制執行。免費供開源專案使用，私人儲存庫需要通過",
                 "GitHub Advanced Security.": "GitHub 高階安全性。",
                 "Learn more about auto-triage": "瞭解更多關於自動分類的資訊",
 
@@ -16604,7 +16604,7 @@ defineI18nPage(I18N["zh-TW"], "repository/security", () => ({ // 儲存庫 - 安
                             "Local": "本地",
                         "Attack Complexity": "攻擊複雜性",
                         "Attack Requirements": "攻擊要求",
-                        "Privileges Required": "所需許可權",
+                        "Privileges Required": "所需權限",
                             "None": "無",
                         "User interaction": "使用者互動",
                             "Required": "必須",
@@ -16616,15 +16616,15 @@ defineI18nPage(I18N["zh-TW"], "repository/security", () => ({ // 儲存庫 - 安
                     "Learn more about base metrics": "瞭解更多關於基礎指標的資訊",
                         "Attack Vector:": "攻擊載體：",
 
-                    // CVSS v4 基本指標 對話方塊 // BUG: 詳細解釋文本翻譯不生效
+                    // CVSS v4 基本指標 對話方塊 // BUG: 詳細解釋文字翻譯不生效
                     // 可利用性指標
-                            "This metric reflects the context by which vulnerability exploitation is possible. This metric value (and consequently the resulting severity) will be larger the more remote (logically, and physically) an attacker can be in order to exploit the vulnerable system. The assumption is that the number of potential attackers for a vulnerability that could be exploited from across a network is larger than the number of potential attackers that could exploit a vulnerability requiring physical access to a device, and therefore warrants a greater severity.": "該指標反映漏洞被利用的可能性的上下文。攻擊者距離越遠（邏輯上和物理上），該指標值（以及由此得出的嚴重性）就越高。假設可以從網路上利用的漏洞比需要物理訪問裝置的漏洞擁有更多的潛在攻擊者，因此嚴重性更高。",
+                            "This metric reflects the context by which vulnerability exploitation is possible. This metric value (and consequently the resulting severity) will be larger the more remote (logically, and physically) an attacker can be in order to exploit the vulnerable system. The assumption is that the number of potential attackers for a vulnerability that could be exploited from across a network is larger than the number of potential attackers that could exploit a vulnerability requiring physical access to a device, and therefore warrants a greater severity.": "該指標反映漏洞被利用的可能性的上下文。攻擊者距離越遠（邏輯上和物理上），該指標值（以及由此得出的嚴重性）就越高。假設可以從網路上利用的漏洞比需要物理存取裝置的漏洞擁有更多的潛在攻擊者，因此嚴重性更高。",
                         "Attack Complexity:": "攻擊複雜性：",
-                            "This metric captures measurable actions that must be taken by the attacker to actively evade or circumvent existing built-in security-enhancing conditions in order to obtain a working exploit. These are conditions whose primary purpose is to increase security and/or increase exploit engineering complexity. A vulnerability exploitable without a target-specific variable has a lower complexity than a vulnerability that would require non-trivial customization. This metric is meant to capture security mechanisms utilized by the vulnerable system.": "該指標衡量攻擊者為繞過或規避現有內建安全機制而必須採取的可量化操作。這些機制的主要目的是提升安全性或增加利用難度。不需要目標特定變數的漏洞比需要非平凡定製的漏洞複雜性更低。",
+                            "This metric captures measurable actions that must be taken by the attacker to actively evade or circumvent existing built-in security-enhancing conditions in order to obtain a working exploit. These are conditions whose primary purpose is to increase security and/or increase exploit engineering complexity. A vulnerability exploitable without a target-specific variable has a lower complexity than a vulnerability that would require non-trivial customization. This metric is meant to capture security mechanisms utilized by the vulnerable system.": "該指標衡量攻擊者為繞過或規避現有內建安全機制而必須採取的可量化操作。這些機制的主要目的是提升安全性或增加利用難度。不需要目標特定變數的漏洞比需要非平凡自訂的漏洞複雜性更低。",
                         "Attack Requirements:": "攻擊要求：",
                             "This metric captures the prerequisite deployment and executiconditions or variables of the vulnerable system that enable the attack. These differ from security-enhancing techniques/technologies (ref Attack Complexity) as the primary purpose of these conditions is not to explicitly mitigate attacks, but rather, emerge naturally as a consequence of the deployment and execution of the vulnerable system.": "該指標衡量使攻擊成為可能的先決部署和執行條件或變數。這些條件與安全增強技術不同（參見攻擊複雜性），它們並非專門用於緩解攻擊，而是脆弱系統部署和執行的自然結果。",
-                        "Privileges Required:": "所需許可權：",
-                            "This metric describes the level of privileges an attacker must possess prior to successfully exploiting the vulnerability. The method by which the attacker obtains privileged credentials prior to the attack (e.g., free trial accounts), is outside the scope of this metric. Generally, self-service provisioned accounts do not constitute a privilege requirement if the attacker can grant themselves privileges as part of the attack.": "該指標描述攻擊者在成功利用漏洞前必須擁有的許可權級別。攻擊者在攻擊前獲取特權憑證的方式（如免費試用帳戶）不在本指標範圍內。",
+                        "Privileges Required:": "所需權限：",
+                            "This metric describes the level of privileges an attacker must possess prior to successfully exploiting the vulnerability. The method by which the attacker obtains privileged credentials prior to the attack (e.g., free trial accounts), is outside the scope of this metric. Generally, self-service provisioned accounts do not constitute a privilege requirement if the attacker can grant themselves privileges as part of the attack.": "該指標描述攻擊者在成功利用漏洞前必須擁有的權限級別。攻擊者在攻擊前獲取特權憑證的方式（如免費試用帳戶）不在本指標範圍內。",
                         "User interaction:": "使用者互動：",
                             "This metric captures the requirement for a human user, other than the attacker, to participate in the successful compromise of the vulnerable system. This metric determines whether the vulnerability can be exploited solely at the will of the attacker, or whether a separate user (or user-initiated process) must participate in some manner.": "該指標衡量除攻擊者外是否需要其他人類使用者參與才能成功攻破脆弱系統。",
                         "Confidentiality:": "機密性：",
@@ -16665,7 +16665,7 @@ defineI18nPage(I18N["zh-TW"], "repository/security", () => ({ // 儲存庫 - 安
 
         // 程式碼掃描器 /<user-name>/<repo-name>/security/code-scanning
             "Automatically detect vulnerabilities in your code.": "自動檢測您程式碼中的漏洞。",
-            "Configure tools that integrate with Code Scanning to keep the quality of your code under control. Learn more about": "設定與程式碼掃描整合的工具，以控制程式碼質量。瞭解更多關於",
+            "Configure tools that integrate with Code Scanning to keep the quality of your code under control. Learn more about": "設定與程式碼掃描整合的工具，以控制程式碼品質。瞭解更多關於",
             "Code Scanning": "程式碼掃描",
 
             "Configure scanning tool": "設定掃描工具",
@@ -16714,7 +16714,7 @@ defineI18nPage(I18N["zh-TW"], "repository/security", () => ({ // 儲存庫 - 安
             "No code scanning alerts here!": "尚無程式碼掃描警報！",
                 "Keep up the good work!": "繼續努力！",
             "No code scanning alerts found.": "尚無程式碼掃描警報。",
-                "We'll keep watching out for new ones.": "我們會繼續關注新的訊息。",
+                "We'll keep watching out for new ones.": "我們會繼續追蹤新的訊息。",
 
             "Detected by": "檢測者",
             "in": "在",
@@ -16880,8 +16880,8 @@ defineI18nPage(I18N["zh-TW"], "repository/security", () => ({ // 儲存庫 - 安
                     "Rotate the secret if it's in use to prevent breaking workflows.": "如果正在使用，請輪換機密以防中斷工作流程。",
                     "Revoke this": "撤銷",
                     "through": "通過",
-                    "to prevent unauthorized access.": "，以防止未經授權的訪問。",
-                    //"Revoke this Google API Key through Google to prevent unauthorized access.": "通過 Google 撤銷此 Google API 金鑰，以防止未經授權的訪問。",
+                    "to prevent unauthorized access.": "，以防止未經授權的存取。",
+                    //"Revoke this Google API Key through Google to prevent unauthorized access.": "通過 Google 撤銷此 Google API 金鑰，以防止未經授權的存取。",
                     "Check security logs for potential breaches.": "檢查安全記錄，查詢潛在漏洞。",
                     "Close the alert as revoked.": "關閉已撤銷的警報。",
 
@@ -16958,10 +16958,10 @@ defineI18nPage(I18N["zh-TW"], "repository/security", () => ({ // 儲存庫 - 安
             "Create draft security advisory": "建立安全公告草案",
 
             // 右側欄
-            "Access and visibility": "訪問和可見性",
+            "Access and visibility": "存取和可見性",
                 "Until it is published, this draft security advisory will only be visible to the maintainers of": "在釋出之前，此安全公告草案僅對以下的所有者可見",
                 ". Other users and teams may be added once the advisory is created.": "。 其他使用者和團隊可以在諮詢建立後加入。",
-            "Once published, security advisories on public repositories are visible to everyone.": "一旦釋出，公共儲存庫上的安全公告對所有人都是可見的。",
+            "Once published, security advisories on public repositories are visible to everyone.": "一旦釋出，公開儲存庫上的安全公告對所有人都是可見的。",
             "Once reviewed by GitHub, security advisories may be broadcast on the": "一旦通過 GitHub 的審查，安全公告就可以出現在",
             "GitHub Advisory Database": "GitHub 諮詢資料庫",
             ". They may also trigger Dependabot alerts to users that depend on this repository.": "。它們還可能向依賴此儲存庫的使用者觸發 Dependabot 警報。",
@@ -17045,12 +17045,12 @@ defineI18nPage(I18N["zh-TW"], "repository/subscription", () => ({ // 儲存庫 -
         // 儲存庫通知狀態管理 /<user-name>/<repo-name>/subscription
             "Your": "您的",
             "notifications status": "通知狀態",
-            "A notification is created every time someone discusses something inside of the repository — Pull Requests, Issues, Comments, and Commit discussions. Whether you are watching the repository, not watching it, or ignoring it determines which notifications you receive.": "每當有人在儲存庫內討論什麼，比如提取要求、議題、留言和提交討論，都會產生一個通知。無論您是關注儲存庫、不關注還是忽略它，都決定了您會收到哪些通知。",
-            "Not watching": "不關注",
+            "A notification is created every time someone discusses something inside of the repository — Pull Requests, Issues, Comments, and Commit discussions. Whether you are watching the repository, not watching it, or ignoring it determines which notifications you receive.": "每當有人在儲存庫內討論什麼，比如提取要求、議題、留言和提交討論，都會產生一個通知。無論您是追蹤儲存庫、不追蹤還是忽略它，都決定了您會收到哪些通知。",
+            "Not watching": "不追蹤",
                 "You will only receive notifications when you participate or are @mentioned.": "只有當您參與或被 @您 時，您才會收到通知。",
             "Releases only": "僅發行版本",
                 "You will only receive notifications for new releases, or when you participate or are @mentioned.": "您只會收到新版本的通知，或者當您參與或被 @您 時。",
-            "Watching": "關注",
+            "Watching": "追蹤",
                 "You will receive all notifications for this repository.": "您將收到此儲存庫的所有通知。",
             "Ignored": "忽略",
                 "You will not receive any notifications for this repository.": "您將不會收到有關此儲存庫的任何通知。",
@@ -17074,7 +17074,7 @@ defineI18nPage(I18N["zh-TW"], "repository/invitations", () => ({ // 儲存庫 - 
             "Certain activity": "某些活動",
             "within this repository": "在這個儲存庫中",
             "Country of request origin": "請求來源國家/地區",
-            "Your access level for this repository": "您對該儲存庫的訪問等級",
+            "Your access level for this repository": "您對該儲存庫的存取等級",
             "Your IP address": "您的 IP 地址",
             "Is this user sending spam or malicious content?": "此使用者是否傳送垃圾郵件或惡意內容？",
 
@@ -17099,8 +17099,8 @@ defineI18nPage(I18N["zh-TW"], "repository/tasks", () => ({
         "Setting up environment": "設定環境",
         "View repository": "檢視儲存庫",
 
-        "Archive session": "歸檔任務",
-            "Are you sure you want to archive this session?": "您確定要歸檔此任務嗎？",
+        "Archive session": "封存任務",
+            "Are you sure you want to archive this session?": "您確定要封存此任務嗎？",
             "Yes, archive": "確定",
 
         "Diff": "差異",
@@ -17465,8 +17465,8 @@ defineI18nPage(I18N["zh-TW"], "repository/community", () => ({ // 儲存庫 -> �
                 "What is a code of conduct?": "什麼是行為準則？",
             "Contributing": "貢獻",
                 "Writing contributing guidelines": "編寫貢獻指南",
-            "License": "許可證",
-                "Choosing a license": "選擇許可證",
+            "License": "授權",
+                "Choosing a license": "選擇授權",
             "Security policy": "安全政策",
                 "Set up a security policy": "設定安全策略",
             "Issue templates": "議題範本",
@@ -17480,14 +17480,14 @@ defineI18nPage(I18N["zh-TW"], "repository/community", () => ({ // 儲存庫 -> �
                 "Writing an accessibility statement": "編寫無障礙宣告",
                 "View an ACCESSIBILITY.md example": "檢視 ACCESSIBILITY.md 示例",
 
-        // 新增許可證 /<user-name>/<repo-name>/community/license/new?branch=main
-            "Add a license to your project": "為您的專案新增許可證",
-            "Choose a license to add to your project": "選擇要新增到專案的許可證",
+        // 新增授權 /<user-name>/<repo-name>/community/license/new?branch=main
+            "Add a license to your project": "為您的專案新增授權",
+            "Choose a license to add to your project": "選擇要新增到專案的授權",
             "Select a template on the left to get started.": "在左側選擇一個範本開始。",
             "Learn more about": "瞭解更多關於",
-            "which license best fits your project": "哪種許可證最適合您的專案",
+            "which license best fits your project": "哪種授權最適合您的專案",
 
-        // 新增許可證 /<user-name>/<repo-name>/community/license/new?branch=<branch name>&template=<template name>
+        // 新增授權 /<user-name>/<repo-name>/community/license/new?branch=<branch name>&template=<template name>
             // 右側欄
                 "You’ll have a chance to review before committing a": "您將有機會在提交之前進行審查",
                 "file to a new branch or the root of your project.": "檔案到新分支或專案的根目錄。",
@@ -17500,7 +17500,7 @@ defineI18nPage(I18N["zh-TW"], "repository/community", () => ({ // 儲存庫 -> �
                     "The full name or username of the repository owner": "儲存庫所有者的全名或使用者名稱",
                 "Review and submit": "審查並提交",
 
-            // 中間欄 頂部 許可權資訊
+            // 中間欄 頂部 權限資訊
                 "Permissions": "許可事項",
                 "Limitations": "限制條件",
                     "Commercial use": "商業用途",
@@ -17512,17 +17512,17 @@ defineI18nPage(I18N["zh-TW"], "repository/community", () => ({ // 儲存庫 -> �
                     "Liability": "責任",
                     "Warranty": "擔保",
                     "Disclose source": "開源",
-                    "Same license": "相同的許可證",
+                    "Same license": "相同的授權",
                 "Conditions": "條件",
                     "License and copyright notice": "許可和版權宣告",
                     "State changes": "狀態變化",
                     "License and copyright notice for source": "來源許可和版權宣告",
                     "Network use is distribution": "網路使用即分發",
-                    "Same license (library)": "相同的許可證（庫）",
-                    "Same license (file)": "相同的許可證（檔案）",
+                    "Same license (library)": "相同的授權（庫）",
+                    "Same license (file)": "相同的授權（檔案）",
 
                 "This is not legal advice.": "這並不是法律建議。",
-                "Learn more about repository licenses": "瞭解更多關於儲存庫許可證的資訊",
+                "Learn more about repository licenses": "瞭解更多關於儲存庫授權的資訊",
 
         // 新增行為準則 /<user-name>/<repo-name>/community/code-of-conduct/new
             "Add a code of conduct to your project": "為您的專案新增行為準則",
@@ -17567,14 +17567,14 @@ defineI18nPage(I18N["zh-TW"], "repository/graphs/traffic", () => ({ // 儲存庫
             "Visitors": "訪客",
 
             "Referring sites": "引薦網站",
-            "Site": "站點",
+            "Site": "網站",
             "Domains": "網域",
             "Views": "瀏覽",
             "Unique visitors": "唯一訪客",
-            "Unique Visits": "唯一訪問",
+            "Unique Visits": "唯一存取",
             "views": "次瀏覽",
             "view": "次瀏覽",
-            "Visits": "訪問",
+            "Visits": "存取",
             "unique visitors": "個唯一訪客",
             "unique visitor": "個唯一訪客",
             "Popular content": "熱門內容",
@@ -17593,8 +17593,8 @@ defineI18nPage(I18N["zh-TW"], "repository/graphs/traffic", () => ({ // 儲存庫
             "Clones in last 14 days": "最近 14 天複製數",
             "Unique cloners in last 14 days": "最近 14 天唯一複製者",
                 "Cloners": "複製者",
-            "Total views in last 14 days": "最近 14 天訪問數",
-                "Total views": "總訪問數",
+            "Total views in last 14 days": "最近 14 天存取數",
+                "Total views": "總存取數",
             "Unique visitors in last 14 days": "最近 14 天唯一訪客",
 
             "Chart options": "圖表選項",
@@ -17621,7 +17621,7 @@ defineI18nPage(I18N["zh-TW"], "repository/graphs/traffic", () => ({ // 儲存庫
         ...I18N["zh-TW"]["repository-public"]["regexp"],
         [/(\d+) Clones?/, "$1 次複製"],
         [/(\d+) Unique cloners?/, "$1 位唯一複製者"],
-        [/(\d+) Views?/, "$1 次訪問"],
+        [/(\d+) Views?/, "$1 次存取"],
         [/(\d+) Unique visitors?/, "$1 位唯一訪客"],
     ],
 }));
@@ -17785,7 +17785,7 @@ defineI18nPage(I18N["zh-TW"], "repository/network/dependencies", () => ({ // 儲
 
             "Dependency graph is disabled": "依賴項關係圖未啟用",
             "The owner of this repository has not yet enabled the dependency graph. Once enabled, you can": "此儲存庫的所有者尚未啟用依賴項關係圖。一旦啟用，您可以", //個人儲存庫
-            "Dependency graph has not been enabled by an organization owner or a user with admin permissions for this repository. Once enabled, you can": "依賴項關係圖還沒有被組織所有者或具有該儲存庫管理許可權的使用者啟用。一旦啟用，您可以", // 組織儲存庫
+            "Dependency graph has not been enabled by an organization owner or a user with admin permissions for this repository. Once enabled, you can": "依賴項關係圖還沒有被組織所有者或具有該儲存庫管理權限的使用者啟用。一旦啟用，您可以", // 組織儲存庫
             "track this repository’s dependencies": "追蹤此儲存庫的依賴項",
             "Learn more about how we use your data.":"深入瞭解我們對您資料的使用方式。",
 
@@ -17797,9 +17797,9 @@ defineI18nPage(I18N["zh-TW"], "repository/network/dependencies", () => ({ // 儲
             "If you’d like to enable the": "如果您想啟用",
             "dependency graph": "依賴項關係圖",
             "vulnerability alerting": "漏洞警報",
-            "click on \"Allow access\" below to enable it.": "點選下面的 “允許訪問” 來啟用它。",
+            "click on \"Allow access\" below to enable it.": "點選下面的 “允許存取” 來啟用它。",
             "Learn more about how we use your data": "瞭解更多關於我們如何使用您的資料的資訊",
-            "Allow access": "允許訪問",
+            "Allow access": "允許存取",
 
             "No dependencies found.": "未找到依賴項",
             "To view your dependency graph, your repository must define dependencies in": "要檢視依賴項關係圖，您的儲存庫必須定義依賴項存在",
@@ -17881,7 +17881,7 @@ defineI18nPage(I18N["zh-TW"], "repository/network/dependents", () => ({ // 儲�
         "Dependencies": "依賴項",
         "Dependents": "依賴者",
         // 依賴項關係圖 - 依賴者 /network/dependents
-            "GitHub does not currently determine the dependents of private repositories": "GitHub 目前無法確定私有儲存庫的依賴者",
+            "GitHub does not currently determine the dependents of private repositories": "GitHub 目前無法確定私人儲存庫的依賴者",
 
             "Export SBOM": "匯出 SBOM",
             // "Dependents": "依賴者",
@@ -18044,8 +18044,8 @@ defineI18nPage(I18N["zh-TW"], "repository/forks", () => ({ // 儲存庫 -> 洞�
                     "Repositories with no push activity": "無推送活動的儲存庫",
                 "Network": "網路",
                     "Forks of other forks": "其他Fork的Fork",
-                "Archived": "歸檔",
-                    "Archived repositories": "已歸檔的儲存庫",
+                "Archived": "封存",
+                    "Archived repositories": "已封存的儲存庫",
                 "Starred": "星號",
                     "Repositories with at least 1 star": "至少有 1 個星號的儲存庫",
             "Sort:": "排序:",
@@ -18061,10 +18061,10 @@ defineI18nPage(I18N["zh-TW"], "repository/forks", () => ({ // 儲存庫 -> 洞�
     },
     "regexp": [ // 正規表示式翻譯
         ...I18N["zh-TW"]["repository-public"]["regexp"],
-        [/Created/, "創建於"],
+        [/Created/, "建立於"],
         [/Updated/, "更新於"],
         [/(Active|Inactive|Network|Archived|Starred) (\+\d+)/, function(all, type, num){
-            var typeKey = {"Active": "活躍","Inactive": "不活躍","Network": "網路","Archived": "歸檔","Starred": "星號"};
+            var typeKey = {"Active": "活躍","Inactive": "不活躍","Network": "網路","Archived": "封存","Starred": "星號"};
             return typeKey[type] + ' ' + num;
         }],
     ],
@@ -18081,15 +18081,15 @@ defineI18nPage(I18N["zh-TW"], "repository-settings-menu", () => ({ // 儲存庫�
     "static": { // 靜態翻譯
         // >>>>>>>>>>>>>>>>>>   儲存庫設定 公共部分  <<<<<<<<<<<<<<<<<<<
             // 頂部提醒欄
-            "Most repository settings are hidden for archived repositories. This repository must be unarchived to change them.": "對於歸檔的儲存庫，大多數儲存庫設定都是隱藏的。 必須解除儲存庫歸檔才能更改它們。",
-            "This repository has been archived by the owner. It is now read-only.": "此儲存庫已由所有者歸檔。它現在是唯讀的。",
+            "Most repository settings are hidden for archived repositories. This repository must be unarchived to change them.": "對於封存的儲存庫，大多數儲存庫設定都是隱藏的。 必須解除儲存庫封存才能更改它們。",
+            "This repository has been archived by the owner. It is now read-only.": "此儲存庫已由所有者封存。它現在是唯讀的。",
             "Repository settings saved.": "儲存庫設定已儲存。",
 
 
             // 左側選單
             "General": "常規",
 
-            "Access": "訪問",
+            "Access": "存取",
                 // "Collaborators": "協作者",
                 "Collaborators and teams": "協作者和團隊", // 組織儲存庫
                 "Team and member roles": "團隊和成員職責",  // 組織儲存庫
@@ -18115,7 +18115,7 @@ defineI18nPage(I18N["zh-TW"], "repository-settings-menu", () => ({ // 儲存庫�
                     "Code review": "程式碼審查",
                     "Coding agent": "程式設計AI 代理",
                     "Cloud": "雲端",
-                    "Internet access": "訪問網際網路",
+                    "Internet access": "存取網際網路",
                     "MCP servers": "MCP 伺服器",
                     "Dreaming": "夢境",
                 "Environments": "環境",
@@ -18145,7 +18145,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings", () => ({ // 儲存庫設定
         ...I18N["zh-TW"]["repository-settings-menu"]["static"],
 
         // 通常 - 設定頁面 /<user-name>/<repo-name>/settings ====================================
-            "You don't have access to repository options": "您沒有對儲存庫設定的訪問許可權",
+            "You don't have access to repository options": "您沒有對儲存庫設定的存取權限",
                 "Check the sidebar for available repository settings.": "在側邊欄中檢視可用的儲存庫設定。",
             "Repository name": "儲存庫名稱",
             "Rename": "重新命名",
@@ -18197,12 +18197,12 @@ defineI18nPage(I18N["zh-TW"], "repository/settings", () => ({ // 儲存庫設定
                         "open pull request for this branch.": "個該分支的提取要求。",
 
                     // 重新命名 GitHub Pages 所在分支
-                        "Will unpublish current GitHub Pages site.": "將取消當前釋出的 GitHub Pages 站點。",
-                            "Your current GitHub Pages site will become unpublished. A new commit on the renamed branch will publish the GitHub Pages site again.": "您當前的 GitHub Pages 站點將被取消釋出。重新命名分支上的新提交將再次釋出 GitHub Pages 站點。",
+                        "Will unpublish current GitHub Pages site.": "將取消當前釋出的 GitHub Pages 網站。",
+                            "Your current GitHub Pages site will become unpublished. A new commit on the renamed branch will publish the GitHub Pages site again.": "您當前的 GitHub Pages 網站將被取消釋出。重新命名分支上的新提交將再次釋出 GitHub Pages 網站。",
 
                     "Will not update your members' local environments.": "不會更新您成員的本地環境。",
                 "Renaming this branch will not update your members' local environments.": "重新命名此分支不會更新您成員的本地環境。",
-                    "Your members will have to manually update their local environments. We'll let them know when they visit the repository, or you can share the following commands.": "您的成員將不得不手動更新他們的本地環境。我們會在他們訪問儲存庫時通知他們，或者您可以共享以下命令。",
+                    "Your members will have to manually update their local environments. We'll let them know when they visit the repository, or you can share the following commands.": "您的成員將不得不手動更新他們的本地環境。我們會在他們存取儲存庫時通知他們，或者您可以共享以下命令。",
                 "Saving…": "儲存中…",
 
             "Switch to another branch": "切換到另一分支",
@@ -18239,7 +18239,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings", () => ({ // 儲存庫設定
             "Wikis": "Wiki",
                 "Wikis host documentation for your repository.": "使用 Wiki 託管儲存庫文件。",
                 "Restrict editing to collaborators only": "僅限協作者進行編輯",
-                "Restrict editing to users in teams with push access only": "僅限具有推送訪問許可權的團隊中的成員進行編輯", //組織儲存庫
+                "Restrict editing to users in teams with push access only": "僅限具有推送存取權限的團隊中的成員進行編輯", //組織儲存庫
                     "Public wikis will still be readable by everyone.": "所有人仍可閱讀公開的 Wiki。",
 
             // 私人庫 啟用 Wiki 提醒
@@ -18270,7 +18270,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings", () => ({ // 儲存庫設定
 
             "Preserve this repository": "保留這個儲存庫",
             "Include this code in the": "將此程式碼包含在",
-            "GitHub Archive Program": "GitHub 歸檔計劃中",
+            "GitHub Archive Program": "GitHub 封存計劃中",
 
             "Table of contents": "目錄",
             "Autogenerate table of contents for markdown files in this repository. the table of contents will be displayed near the top of the file.": "自動生成此儲存庫中 Markdown 檔案的目錄。目錄將顯示在檔案頂部附近。",
@@ -18282,12 +18282,12 @@ defineI18nPage(I18N["zh-TW"], "repository/settings", () => ({ // 儲存庫設定
             "Set up discussions": "建立討論",
 
             // 專案
-            "Projects on GitHub are created at the repository owner's level (organization or user) and can be linked to a repository's Projects tab. Projects are suitable for cross-repository development efforts such as feature work, complex product roadmaps or even Issue triage.": "GitHub 上的專案是在儲存庫所有者級別（組織或使用者）建立的，並且可以連結到儲存庫的專案選項卡。專案適用於跨儲存庫的開發工作，例如功能工作、複雜的產品路線圖，甚至問題分流。",
+            "Projects on GitHub are created at the repository owner's level (organization or user) and can be linked to a repository's Projects tab. Projects are suitable for cross-repository development efforts such as feature work, complex product roadmaps or even Issue triage.": "GitHub 上的專案是在儲存庫所有者級別（組織或使用者）建立的，並且可以連結到儲存庫的專案分頁。專案適用於跨儲存庫的開發工作，例如功能工作、複雜的產品路線圖，甚至問題分流。",
 
             // 提取要求
             "Pull requests allow others to suggest changes to your repository.": "提取要求允許其他人向您的儲存庫提出更改建議。",
-            "Pull request permissions": "提取要求許可權",
-            "Issue permissions": "議題許可權",
+            "Pull request permissions": "提取要求權限",
+            "Issue permissions": "議題權限",
                 "If restricted, issues will still be readable by everyone who can see this repository.": "即使設定了限制，所有能檢視此儲存庫的人仍可閱讀議題。",
                 "Creation allowed by:": "允許建立：",
                     "All users": "所有使用者",
@@ -18336,11 +18336,11 @@ defineI18nPage(I18N["zh-TW"], "repository/settings", () => ({ // 儲存庫設定
                     "Automatically delete head branches": "自動刪除頭部分支",
                         "Deleted branches will still be able to be restored.": "刪除的分支仍然可以恢復。",
 
-            "Archives": "歸檔檔案",
-            "When creating source code archives, you can choose to include files stored using Git LFS in the archive.": "建立原始碼歸檔檔案時，您可以選擇將使用 Git LFS 儲存的檔案包含在其中。",
+            "Archives": "封存檔案",
+            "When creating source code archives, you can choose to include files stored using Git LFS in the archive.": "建立原始碼封存檔案時，您可以選擇將使用 Git LFS 儲存的檔案包含在其中。",
 
-            "Include Git LFS objects in archives": "在歸檔檔案中包含 Git LFS 物件",
-            "Git LFS usage in archives is billed at the same rate as usage with the client.": "歸檔檔案中的 Git LFS 用量按與客戶端使用相同的費率計費。",
+            "Include Git LFS objects in archives": "在封存檔案中包含 Git LFS 物件",
+            "Git LFS usage in archives is billed at the same rate as usage with the client.": "封存檔案中的 Git LFS 用量按與客戶端使用相同的費率計費。",
 
             "Pushes": "推送",
             "Limit how many branches and tags can be updated in a single push": "限制一次推送中可以更新多少個分支和標籤",
@@ -18373,21 +18373,21 @@ defineI18nPage(I18N["zh-TW"], "repository/settings", () => ({ // 儲存庫設定
             "This repository is currently public.": "該儲存庫當前是公開的。",
             "This repository is currently private.": "該儲存庫當前是私有的。",
             "I want to make this repository public": "我想將此儲存庫設為公開",
-                "The code will be visible to everyone who can visit https://github.com": "所有可以訪問 https://github.com 的人都可以看到程式碼",
-                "Attachments uploaded to this repository's issues and pull requests will not be accessible unless it is made private again.": "上傳到此儲存庫的議題和提取要求的附件將無法訪問，除非再次設為私有。",
+                "The code will be visible to everyone who can visit https://github.com": "所有可以存取 https://github.com 的人都可以看到程式碼",
+                "Attachments uploaded to this repository's issues and pull requests will not be accessible unless it is made private again.": "上傳到此儲存庫的議題和提取要求的附件將無法存取，除非再次設為私有。",
                 "Anyone can fork your repository.": "任何人都可以Fork您的儲存庫。",
                 "All push rulesets will be disabled.": "所有推送規則集都將被停用。",
                 "Your changes will be published as activity.": "您的更改將作為活動釋出。",
                 "Actions history and logs will be visible to everyone.": "Actions 歷史和記錄將對所有人可見。",
                 "Make this repository public": "我想將此儲存庫設為公開",
             "I want to make this repository private": "我想將此儲存庫設為私有",
-                "Making this repository private could permanently erase these counts by removing stars and watchers associated to users that will no longer have access to this repository:": "該儲存庫私有化，將會通過解除星號者和關注者，刪除這些計數。他們將無法訪問該儲存庫：",
+                "Making this repository private could permanently erase these counts by removing stars and watchers associated to users that will no longer have access to this repository:": "該儲存庫私有化，將會通過解除星號者和追蹤者，刪除這些計數。他們將無法存取該儲存庫：",
                     "star": "星號者",
                     "stars": "星號者",
-                    "watcher": "關注者",
-                    "watchers": "關注者",
-                "If you decide to make this repository public in the future, it will not be possible to restore these stars and watchers and this will affect its repository rankings.": "即使您決定將來公開此儲存庫，也無法恢復這些星號者和關注者，這將影響其儲存庫排名。",
-                "Dependency graph and Dependabot alerts will remain enabled with permission to perform read-only analysis on this repository.": "依賴項關係圖和 Dependabot 警報將保持啟用，並有許可權對該儲存庫進行唯讀分析。",
+                    "watcher": "追蹤者",
+                    "watchers": "追蹤者",
+                "If you decide to make this repository public in the future, it will not be possible to restore these stars and watchers and this will affect its repository rankings.": "即使您決定將來公開此儲存庫，也無法恢復這些星號者和追蹤者，這將影響其儲存庫排名。",
+                "Dependency graph and Dependabot alerts will remain enabled with permission to perform read-only analysis on this repository.": "依賴項關係圖和 Dependabot 警報將保持啟用，並有權限對該儲存庫進行唯讀分析。",
                 "Dependency graph and Dependabot alerts will remain enabled with permission to perform read-only analysis on this repository. Any custom Dependabot alert rules will be disabled unless GitHub Advanced Security is enabled for this repository.": "依賴項關係圖和 Dependabot 警報將繼續啟用，並允許對該儲存庫執行唯讀分析。除非為該儲存庫啟用了 GitHub 高階安全功能，否則任何自訂的 Dependabot 警報規則都將被停用。",
                 "Any custom Dependabot alert rules will be disabled unless GitHub Advanced Security is enabled for this repository.": "除非為該儲存庫啟用了 GitHub 高階安全，否則任何自訂的 Dependabot 警報規則都將被停用。",
                 "Code scanning will become unavailable.": "程式碼掃描將變得不可用。",
@@ -18425,7 +18425,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings", () => ({ // 儲存庫設定
             "Transfer ownership": "轉讓所有權",
             "Transfer": "轉讓",
             "Transfer this repository to another user or to an organization where you have the ability to create repositories.": "將此儲存庫轉讓給另一位使用者或您可以建立儲存庫的組織。",
-            "Organization members cannot transfer repositories": "組織成員沒有轉讓所有權的許可權",
+            "Organization members cannot transfer repositories": "組織成員沒有轉讓所有權的權限",
 
             "Leave fork network": "離開Fork網路",
             "Can't leave the fork network because this fork has child forks.": "無法離開Fork網路，因為此Fork有子Fork。",
@@ -18435,50 +18435,50 @@ defineI18nPage(I18N["zh-TW"], "repository/settings", () => ({ // 儲存庫設定
             // 頂部提醒
                 "Detaching this repository.": "分離此儲存庫…",
 
-            "Archive this repository": "歸檔儲存庫",
-            "Mark this repository as archived and read-only.": "將此儲存庫標記為已歸檔和唯讀。",
+            "Archive this repository": "封存儲存庫",
+            "Mark this repository as archived and read-only.": "將此儲存庫標記為已封存和唯讀。",
 
-            // 歸檔儲存庫對話方塊
-            "Archive repository": "歸檔儲存庫",
+            // 封存儲存庫對話方塊
+            "Archive repository": "封存儲存庫",
             "This repository will become read-only.": "該儲存庫將設定為唯讀。",
-            "You will still be able to fork the repository and unarchive it at any time.": "您仍然可以Fork此儲存庫，也可以隨時解除歸檔。",
+            "You will still be able to fork the repository and unarchive it at any time.": "您仍然可以Fork此儲存庫，也可以隨時解除封存。",
             "Unexpected bad things will happen if you don’t read this!": "如果您不閱讀此說明，將會發生意想不到的事情！",
             "All scheduled workflows will stop running.": "所有預定的工作流程將停止執行。",
             "Security features will be unavailable:": "安全功能將無法使用：",
             "Security features will be interrupted:": "安全功能將停止",
             "Code scanning will be paused": "程式碼掃描將暫停",
             "Code scanning": "程式碼掃描",
-            "Before you archive, please consider:": "在您歸檔之前，請考慮：",
+            "Before you archive, please consider:": "在您封存之前，請考慮：",
             "Updating any repository settings": "更新儲存庫設定",
             "Closing all open issues and pull requests": "關閉所有開啟的議題和提取要求",
             "Making a note in your README": "在您的 README 中做個說明",
             "Please type": "請鍵入",
             "to confirm.": "進行確定。",
-            "I understand the consequences, archive this repository": "我明白後果，依然歸檔該儲存庫",
-            // "This repository has been archived by the owner. It is now read-only.": "此儲存庫已由所有者歸檔。它現在是唯讀的。",
+            "I understand the consequences, archive this repository": "我明白後果，依然封存該儲存庫",
+            // "This repository has been archived by the owner. It is now read-only.": "此儲存庫已由所有者封存。它現在是唯讀的。",
 
             // 頂部提醒
-            // [/Your repository \"([^ ]+)\" was successfully archived./, "您的儲存庫 “$1” 已成功歸檔。"], //儲存庫歸檔
+            // [/Your repository \"([^ ]+)\" was successfully archived./, "您的儲存庫 “$1” 已成功封存。"], //儲存庫封存
 
-            "Unarchive this repository": "解除儲存庫歸檔",
-            "Mark this repository as unarchived and read-write.": "將此儲存庫標記為未歸檔和可讀寫。",
+            "Unarchive this repository": "解除儲存庫封存",
+            "Mark this repository as unarchived and read-write.": "將此儲存庫標記為未封存和可讀寫。",
 
-            // 解除儲存庫歸檔對話方塊
-            "Unarchive repository": "解除儲存庫歸檔",
+            // 解除儲存庫封存對話方塊
+            "Unarchive repository": "解除儲存庫封存",
             "This will make": "這將使",
             "read-write.": "可讀寫。",
-            "Once unarchived, the following can be modified and commented on:": "一旦解除歸檔，就可以對以下內容進行修改和留言：",
+            "Once unarchived, the following can be modified and commented on:": "一旦解除封存，就可以對以下內容進行修改和留言：",
             "Pull Requests": "提取要求",
             "Labels": "標籤",
             "Releases": "發行版本",
             "Milestones": "里程碑",
             "Past due by": "已經過期於",
             "Security features will become available:": "安全功能將不可用：",
-            "I understand the consequences, unarchive this repository": "我明白後果，依然解除該儲存庫歸檔",
+            "I understand the consequences, unarchive this repository": "我明白後果，依然解除該儲存庫封存",
 
             "Delete this repository": "刪除儲存庫",
             "Once you delete a repository, there is no going back. Please be certain.": "您一旦刪除儲存庫，將再也無法恢復。請確認。",
-            "Organization members cannot delete repositories.": "組織成員沒有刪除儲存庫的許可權",
+            "Organization members cannot delete repositories.": "組織成員沒有刪除儲存庫的權限",
 
             // 離開Fork網路對話方塊
                 "This will permanently remove the fork relationship to the upstream repository": "這將永久移除與上游儲存庫的Fork關係：",
@@ -18486,7 +18486,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings", () => ({ // 儲存庫設定
                 "cannot rejoin the fork network.": "不能重新加入Fork網路。",
 
             // 頂部提醒
-            // [/Your repository \"([^ ]+)\" was successfully unarchived./, "您的儲存庫 “$1” 已成功解除歸檔。"], //儲存庫解除歸檔
+            // [/Your repository \"([^ ]+)\" was successfully unarchived./, "您的儲存庫 “$1” 已成功解除封存。"], //儲存庫解除封存
 
             // 刪除儲存庫對話方塊
                 // [/Delete/, "刪除"],
@@ -18505,10 +18505,10 @@ defineI18nPage(I18N["zh-TW"], "repository/settings", () => ({ // 儲存庫設定
         [/Make ([^ ]+) private/, "將 $1 設為私有"],
         [/Make ([^ ]+) public/, "將 $1 設為公開"],
         [/([\d,.]+[kKmM]?) stars?/, "$1 位星號者"],
-        [/(\d+) watchers?/, "$1 位關注者"],
+        [/(\d+) watchers?/, "$1 位追蹤者"],
         [/To confirm, type \"([^ ]+)\" in the box below/, "要確認，請在下面的方框中輸入 \"$1\""],
-        [/Your repository \"([^ ]+)\" was successfully archived./, "您的儲存庫 “$1” 已成功歸檔。"], //儲存庫歸檔
-        [/Your repository \"([^ ]+)\" was successfully unarchived./, "您的儲存庫 “$1” 已成功解除歸檔。"], //儲存庫解除歸檔
+        [/Your repository \"([^ ]+)\" was successfully archived./, "您的儲存庫 “$1” 已成功封存。"], //儲存庫封存
+        [/Your repository \"([^ ]+)\" was successfully unarchived./, "您的儲存庫 “$1” 已成功解除封存。"], //儲存庫解除封存
         [/is already the branch name./, "已經是分支的名稱了。"],
         [/Your branch name will be/, "您的分支的名稱將重新命名為"],
         [/Choose another branch to use as the default branch of ([^ ]+) instead of/,"選擇另一分支作為 $1 的預設分支而不是"], // 分支切換 對話方塊
@@ -18530,28 +18530,28 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/access", () => ({ // 儲存�
         ...I18N["zh-TW"]["repository-public"]["static"],
         ...I18N["zh-TW"]["repository-settings-menu"]["static"],
 
-        // 協作者 / 協作者和團隊 - 訪問管理頁面 /<user-name>/<repo-name>/settings/access ====================================
+        // 協作者 / 協作者和團隊 - 存取管理頁面 /<user-name>/<repo-name>/settings/access ====================================
             // 頂部提醒
                 "Repository invitation URLs work for invited users only. You may only share this URL with an invited user.": "儲存庫邀請 URL 僅適用於受邀請的使用者。您只能與受邀請的使用者共享此 URL。",
 
                 // [/Removed ([^ ]+) as a collaborator of ([^ ]+\/[^ ]+)/, "刪除 $1 為 $2 的協作者"],
 
-            "Who has access": "誰有權訪問",
-            "public repository": "公共儲存庫",
-            "Public repository": "公共儲存庫",
+            "Who has access": "誰有權存取",
+            "public repository": "公開儲存庫",
+            "Public repository": "公開儲存庫",
             "This repository is public and visible to anyone": "該儲存庫是公開的，對任何人都可見",
             "This repository is public and visible to anyone.": "該儲存庫是公開的，對任何人都可見。",
-            "private repository": "私有儲存庫",
-            "Only those with access to this repository can view it.": "只有擁有該儲存庫訪問權的使用者才能檢視。",
+            "private repository": "私人儲存庫",
+            "Only those with access to this repository can view it.": "只有擁有該儲存庫存取權的使用者才能檢視。",
             "Manage": "管理",
             "Manage visibility": "管理", // 內容重複，直接省略
 
-            "Direct access": "直接訪問",
-            "collaborators have access to this repository. Only you can contribute to this repository.": "個協作者有權訪問此儲存庫。 只有您可以對此儲存庫做出貢獻。",
-            "has access to this repository.": "位有權訪問此儲存庫。",
-            "have access to this repository.": "有權訪問此儲存庫。",
+            "Direct access": "直接存取",
+            "collaborators have access to this repository. Only you can contribute to this repository.": "個協作者有權存取此儲存庫。 只有您可以對此儲存庫做出貢獻。",
+            "has access to this repository.": "位有權存取此儲存庫。",
+            "have access to this repository.": "有權存取此儲存庫。",
             // 組織儲存庫
-            "teams or members have access to this repository. Only": "團隊或成員有權訪問此儲存庫。只有",
+            "teams or members have access to this repository. Only": "團隊或成員有權存取此儲存庫。只有",
             "Owners": "所有者",
             "can contribute to this repository.": "可以為此儲存庫做出貢獻。",
 
@@ -18559,9 +18559,9 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/access", () => ({ // 儲存�
             "Base role": "基本角色",
             "All": "全部",
             // [/(\d+) members?/, "$1 位成員"],
-            "can access this repository.": "可以訪問此儲存庫。",
+            "can access this repository.": "可以存取此儲存庫。",
 
-            "Manage access": "訪問管理",
+            "Manage access": "存取管理",
             "You haven't invited any collaborators yet": "您尚未邀請任何協作者",
             // "invite a collaborator": "邀請協作者",
             "Add people": "新增協作者",
@@ -18578,7 +18578,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/access", () => ({ // 儲存�
             "Select all": "全選",
                 // [/(\d+) members? selected…/, "已選擇 $1 名成員..."],
                 "Change role": "切換角色",
-                "Remove Access": "刪除訪問許可權",
+                "Remove Access": "刪除存取權限",
             "Type": "型別",
                 "Filter by member type": "按成員型別篩選",
                     "Organization Members": "組織成員",
@@ -18596,24 +18596,24 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/access", () => ({ // 儲存�
             // 移除邀請對話方塊
                 "Confirm you want to remove this invitation": "確認移除邀請",
                 "Once canceled,": "取消後，",
-                "will no longer be invited to access the": "將不再被邀請訪問",
+                "will no longer be invited to access the": "將不再被邀請存取",
                 "repository.": "儲存庫。",
                 // [/Cancel ([^ ]+)'s invitation/, "取消邀請 $1"],
                 // 頂部提醒
-                    // [/([^ ]+) is no longer invited to this repository./, "$1 不再受邀訪問該儲存庫。"],
+                    // [/([^ ]+) is no longer invited to this repository./, "$1 不再受邀存取該儲存庫。"],
 
             // 刪除協助者對話方塊
                 "Confirm you want to remove this member": "確認要刪除此成員？",
                 "Once removed,": "一旦刪除，",
-                "will no longer have direct access to this repository. However, they may still have access to this repository if they are a member of a team that is granted access.": "將不再能直接訪問此儲存庫。但是，如果他們是獲准訪問該儲存庫的團隊成員，則仍可訪問該儲存庫。",
+                "will no longer have direct access to this repository. However, they may still have access to this repository if they are a member of a team that is granted access.": "將不再能直接存取此儲存庫。但是，如果他們是獲准存取該儲存庫的團隊成員，則仍可存取該儲存庫。",
                 // 頂部提醒
                     // [/Remove ([^ ]+) from this repository/, "從該儲存庫移除 $1"],
 
             // 組織儲存庫
             "Create team": "建立組織",
             "You haven't added any teams or people yet": "您尚未新增團隊或成員",
-            "Organization owners can manage individual and team access to the organization's repositories. Team maintainers can also manage a team's repository access.": "組織所有者可以管理成員和團隊對組織儲存庫的訪問。團隊維護者也可以管理一個團隊的儲存庫訪問。",
-            "Learn more about organization access": "瞭解更多關於組織訪問許可權的資訊",
+            "Organization owners can manage individual and team access to the organization's repositories. Team maintainers can also manage a team's repository access.": "組織所有者可以管理成員和團隊對組織儲存庫的存取。團隊維護者也可以管理一個團隊的儲存庫存取。",
+            "Learn more about organization access": "瞭解更多關於組織存取權限的資訊",
             "Add teams": "新增團隊",
 
             // "Add people to": "新增成員到",
@@ -18636,14 +18636,14 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/access", () => ({ // 儲存�
         [/^Add people to (.+)$/, "向 $1 新增協作者"],
         [/([^ ]+) has been added as a collaborator on the repository./, "已將 $1 新增為儲存庫協作者。"],
         [/Cancel ([^ ]+)'s invitation/, "取消邀請 $1"],
-        [/([^ ]+) is no longer invited to this repository./, "$1 不再受邀訪問該儲存庫。"],
+        [/([^ ]+) is no longer invited to this repository./, "$1 不再受邀存取該儲存庫。"],
         [/Remove ([^ ]+) from this repository/, "從該儲存庫移除 $1"],
         [/Removed ([^ ]+) as a collaborator of ([^ ]+\/[^ ]+)/, "刪除 $1 為 $2 的協作者"],
         ...I18N["zh-TW"]["repository-public"]["regexp"],
     ],
     "title": {
         "static": {
-            "Manage access": "訪問管理",
+            "Manage access": "存取管理",
         },
     },
 }));
@@ -18658,10 +18658,10 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/interaction_limits", () => ({
             "Temporary interaction limits": "臨時互動限制",
             "Temporary interaction restrictions": "臨時互動限制",
             "Pull request limits": "提取要求限制",
-                "Restrict how many pull requests users without write access can have open at one time and add specific users to a bypass list. These settings stay in effect until you change them.": "限制無寫入許可權的使用者同時開啟的提取要求數量，並將指定使用者新增到繞過列表。這些設定將一直生效，直到您更改它們。",
-                "Restrict how many pull requests users without write access can have open at one time and add specific users to an exemption list. These settings stay in effect until you change them.": "限制無寫入許可權的使用者同時開啟的提取要求數量，並將指定使用者加入豁免列表。此設定在更改前持續生效。",
-                "Currently, users without write access can open an unlimited number of pull requests.": "目前，無寫入許可權的使用者可以開啟的提取要求數量不受限制。",
-                "Limit open pull requests from users without write access": "限制無寫入許可權使用者開啟的提取要求數量",
+                "Restrict how many pull requests users without write access can have open at one time and add specific users to a bypass list. These settings stay in effect until you change them.": "限制無寫入權限的使用者同時開啟的提取要求數量，並將指定使用者新增到繞過列表。這些設定將一直生效，直到您更改它們。",
+                "Restrict how many pull requests users without write access can have open at one time and add specific users to an exemption list. These settings stay in effect until you change them.": "限制無寫入權限的使用者同時開啟的提取要求數量，並將指定使用者加入豁免列表。此設定在更改前持續生效。",
+                "Currently, users without write access can open an unlimited number of pull requests.": "目前，無寫入權限的使用者可以開啟的提取要求數量不受限制。",
+                "Limit open pull requests from users without write access": "限制無寫入權限使用者開啟的提取要求數量",
             "Temporarily restrict which external users can interact with your repository (comment, open issues, or create pull requests) for a configurable period of time.": "在設定的時間段內，可臨時限制哪些外部使用者與您的儲存庫互動（留言、開啟議題或建立提取要求）。",
             "This may be used to force a \"cool-down\" period during heated discussions or prevent unwanted interactions.": "可用於在激烈討論期間，強制進入 “冷靜” 期或防止不必要的互動。",
 
@@ -18723,8 +18723,8 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/code_review_limits", () => ({
             "Restrict users who are permitted to approve or request changes on pull requests in this repository.": "限制允許批准或請求更改該儲存庫中提取要求的使用者。",
             "Limit to users explicitly granted": "限於明確授予",
             "read": "讀取",
-            "or higher access": "或 更高許可權的使用者",
-                "When enabled, only users explicitly granted access to this repository will be able to submit pull request reviews that \"approve\" or \"request changes\". All users able to submit comment pull request reviews will continue to be able to do so.": "啟用後，只有被明確授予本儲存庫訪問權的使用者才能對提取要求發表 “批准” 或 “請求更改” 的審查意見。所有能夠對提取要求留言性審查意見的使用者將繼續能夠這樣做。",
+            "or higher access": "或 更高權限的使用者",
+                "When enabled, only users explicitly granted access to this repository will be able to submit pull request reviews that \"approve\" or \"request changes\". All users able to submit comment pull request reviews will continue to be able to do so.": "啟用後，只有被明確授予本儲存庫存取權的使用者才能對提取要求發表 “批准” 或 “請求更改” 的審查意見。所有能夠對提取要求留言性審查意見的使用者將繼續能夠這樣做。",
 
             // 頂部提醒
                 "Code review limit settings saved.": "已儲存程式碼審查限制設定。",
@@ -18768,11 +18768,11 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/branches", () => ({ // 儲存
             //"Add branch protection rule": "新增分支保護規則",
 
             // 私有庫 分支保護 未執行 提醒
-            "Your protected branch rules won't be enforced on this private repository until you move to a GitHub Team or Enterprise organization account.": "您的受保護分支規則不會在這個私有儲存庫上執行，直到您遷移至 GitHub 團隊或企業組織帳戶。",
+            "Your protected branch rules won't be enforced on this private repository until you move to a GitHub Team or Enterprise organization account.": "您的受保護分支規則不會在這個私人儲存庫上執行，直到您遷移至 GitHub 團隊或企業組織帳戶。",
             "Move to an organization": "轉移到組織",
 
             "Not enforced": "未執行",
-                "Rules on your private repos can't be enforced until you upgrade to GitHub Team or Enterprise.": "在您升級到 GitHub 團隊或企業版之前，您的私有儲存庫的規則不能被執行。",
+                "Rules on your private repos can't be enforced until you upgrade to GitHub Team or Enterprise.": "在您升級到 GitHub 團隊或企業版之前，您的私人儲存庫的規則不能被執行。",
 
             // [/Currently applies to (\d+) branchs?/, "目前適用於 $1 個分支"], // 儲存庫設定-->分支-->分支保護規則
 
@@ -18813,9 +18813,9 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/branch_protection_rules", () 
 
                 "Your GitHub Free plan": "您的 GitHub 免費計劃",
                 "Your organization's GitHub Free plan": "您組織的 GitHub 免費計劃", // 組織儲存庫
-                "can only enforce rules on its public repositories, like this one.": "只能對其公共儲存庫執行規則，例如這個。",
+                "can only enforce rules on its public repositories, like this one.": "只能對其公開儲存庫執行規則，例如這個。",
 
-                "Your rules won't be enforced on this private repository until you": "您的規則將不會在此私有儲存庫上強制執行，直到您",
+                "Your rules won't be enforced on this private repository until you": "您的規則將不會在此私人儲存庫上強制執行，直到您",
                 "move to a GitHub Team or Enterprise organization account": "遷移至 GitHub 團隊或企業組織帳戶",
                 "upgrade this organization to GitHub Team or Enterprise": "升級組織至 GitHub 團隊或企業版", // 組織儲存庫
 
@@ -18901,7 +18901,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/branch_protection_rules", () 
                 "Lock branch": "鎖定分支",
                     "Branch is read-only. Users cannot push to the branch.": "分支為唯讀。使用者無法推送到該分支。",
                 "Do not allow bypassing the above settings": "不允許繞過上述設定",
-                    "The above settings will apply to administrators and custom roles with the \"bypass branch protections\" permission.": "上述設定將應用於具有 “繞過分支保護” 許可權的管理員和自訂角色。",
+                    "The above settings will apply to administrators and custom roles with the \"bypass branch protections\" permission.": "上述設定將應用於具有 “繞過分支保護” 權限的管理員和自訂角色。",
                 "Restrict who can push to matching branches": "限制誰可以推送到匹配的分支", // 組織儲存庫
                     "Specify people, teams, or apps allowed to push to matching branches. Required status checks will still prevent these people, teams, and apps from merging if the checks fail.": "指定允許推送到匹配分支的人員、團隊或應用。如果檢查失敗，所需的狀態檢查仍然會阻止這些人、團隊和應用的合併。",
 
@@ -18916,14 +18916,14 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/branch_protection_rules", () 
             "Rules applied to everyone including administrators": "規則適用於每個人，包括管理員",
                 "Allow force pushes": "允許強制推送",
                     "Everyone": "任何人",
-                        "Permit force pushes for all users with push access.": "允許所有有推送許可權的使用者強制推送。",
+                        "Permit force pushes for all users with push access.": "允許所有有推送權限的使用者強制推送。",
                     "Specify who can force push": "指定誰允許強制推送",
                         "Only these people, teams, or apps are allowed to force push.": "僅允許這些人、團隊或應用強制推送。",
                         "Search for people, teams, or apps": "搜尋人員、團隊或應用",
                         "People, teams, or apps who can force push": "允許強制推送的人員、團隊或應用",
                             "Organization and repository administrators (automatic)": "組織和儲存庫管理員（自動）",
                 "Allow deletions": "允許刪除",
-                    "Allow users with push access to delete matching branches.": "允許具有推送許可權的使用者刪除匹配的分支。",
+                    "Allow users with push access to delete matching branches.": "允許具有推送權限的使用者刪除匹配的分支。",
 
             // 頂部提醒
             "Branch protection rule created.": "分支保護規則已建立。",
@@ -18961,7 +18961,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/tag_protection", () => ({ // 
 
             "Protected tags": "受保護的標籤",
             "Protected tags are available to Pro, Team, and Enterprise users": "專業版、團隊版和企業版使用者均可使用受保護的標籤", //私有庫
-            "Protected tags can only be created or deleted by users with enhanced permissions defined by your organization owners.": "受保護的標籤只能由具有由組織所有者定義的增強許可權的使用者建立或刪除。",
+            "Protected tags can only be created or deleted by users with enhanced permissions defined by your organization owners.": "受保護的標籤只能由具有由組織所有者定義的增強權限的使用者建立或刪除。",
             "Learn more about protected tags": "瞭解更多關於受保護標籤的資訊",
             "No protected tag rules exist yet": "尚無受保護的標籤規則存在",
             "Protected tags have been deprecated": "受保護的標籤已棄用",
@@ -19019,7 +19019,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/rules", () => ({ // 儲存庫
 
         // 儲存庫規則集頁面 /<user-name>/<repo-name>/rules
         // 規則集 頁面 /<user-name>/<repo-name>/settings/rules
-            "Your rulesets won't be enforced on this private repository until you upgrade this organization account to GitHub Team.": "在您將此組織帳戶升級到 GitHub Team 之前，您的規則集不會在此私有儲存庫上強制執行。", // 組織 私有儲存庫
+            "Your rulesets won't be enforced on this private repository until you upgrade this organization account to GitHub Team.": "在您將此組織帳戶升級到 GitHub Team 之前，您的規則集不會在此私人儲存庫上強制執行。", // 組織 私人儲存庫
 
             "Organization rulesets won't be enforced": "在您將該組織帳戶升級到 GitHub 企業版之前，", // 組織設定
             "until you upgrade this organization account to GitHub Enterprise.": "組織規則集將不會強制執行。", // 組織設定
@@ -19147,7 +19147,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/rules", () => ({ // 儲存庫
                         "No repository targets have been added yet": "尚未新增儲存庫目標",
 
                         "Prevent renaming of target repositories": "防止重新命名目標儲存庫",
-                            "When checked, target repositories can only be renamed by those with bypass permission.": "選中後，目標儲存庫只能由具有繞過許可權的成員重新命名。",
+                            "When checked, target repositories can only be renamed by those with bypass permission.": "選中後，目標儲存庫只能由具有繞過權限的成員重新命名。",
 
                             "Repositories that match the matching pattern will be targeted by this ruleset.": "與匹配規則相匹配的儲存庫將成為該規則集的目標。",
                             "Repositories that do not match the matching pattern will be targeted by this ruleset.": "與匹配規則不匹配的儲存庫將成為該規則集的目標。",
@@ -19233,13 +19233,13 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/rules", () => ({ // 儲存庫
 
                 "protections": "保護",
                     "Restrict creations": "限制建立",
-                        "Only allow users with bypass permission to create matching refs.": "只允許具有繞過許可權的使用者建立匹配的引用。",
+                        "Only allow users with bypass permission to create matching refs.": "只允許具有繞過權限的使用者建立匹配的引用。",
                     "Restrict updates": "限制更新",
-                        "Only allow users with bypass permission to update matching refs.": "只允許具有繞過許可權的使用者更新匹配的引用。",
+                        "Only allow users with bypass permission to update matching refs.": "只允許具有繞過權限的使用者更新匹配的引用。",
                             "Allow fork syncing": "允許Fork儲存庫同步",
                                  "Branch can pull changes from its upstream repository": "分支可從上游儲存庫中拉取更改",
                     "Restrict deletions": "限制刪除",
-                        "Only allow users with bypass permissions to delete matching refs.": "只允許具有繞過許可權的使用者刪除匹配的引用。",
+                        "Only allow users with bypass permissions to delete matching refs.": "只允許具有繞過權限的使用者刪除匹配的引用。",
                     "Require linear history": "需要線性歷史",
                         "Prevent merge commits from being pushed to matching refs.": "防止合併後的提交被推送到匹配的引用。",
                     "Require merge queue": "要求合併佇列", // 組織儲存庫
@@ -19284,7 +19284,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/rules", () => ({ // 儲存庫
                             "Require conversation resolution before merging": "要求在合併前解決對話",
                                 "All conversations on code must be resolved before a pull request can be merged.": "在合併提取要求之前，必須解決有關程式碼的所有對話。",
                             "Request pull request review from Copilot": "請求 Copilot 進行提取要求審查",
-                                "Automatically request review from Copilot for new pull requests, if the author has access to Copilot code review.": "如果作者有權訪問 Copilot 程式碼審查，則自動請求 Copilot 審查新的提取要求。", //漢語中使用動詞結構更通順
+                                "Automatically request review from Copilot for new pull requests, if the author has access to Copilot code review.": "如果作者有權存取 Copilot 程式碼審查，則自動請求 Copilot 審查新的提取要求。", //漢語中使用動詞結構更通順
 
                             "Allowed merge methods": "允許合併方法",
                                 "Merge, Squash": "合併，壓縮",
@@ -19323,7 +19323,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/rules", () => ({ // 儲存庫
                                 "No checks have been added": "未新增任何檢查",
                                 "Learn more about status checks": "瞭解更多關於狀態檢查的資訊",
                     "Block force pushes": "阻止強制推送",
-                        "Prevent users with push access from force pushing to refs.": "防止具有推送許可權的使用者強制推送到引用。",
+                        "Prevent users with push access from force pushing to refs.": "防止具有推送權限的使用者強制推送到引用。",
                     "Require code scanning results": "需要程式碼掃描結果",
                         "Choose which tools must provide code scanning results before the reference is updated. When configured, code scanning must be enabled and have results for both the commit and the reference being updated.": "選擇哪些工具必須在更新引用之前提供程式碼掃描結果。設定後，程式碼掃描必須啟用，併為提交和正在更新的引用提供結果。",
                         "Required tools and alert thresholds": "所需工具和警報閾值",
@@ -19342,17 +19342,17 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/rules", () => ({ // 儲存庫
                         "Tools that must provide code scanning results for this rule to pass.": "必須提供程式碼掃描結果才能通過此規則的工具。",
                         "Learn more about enabling code scanning.": "瞭解更多關於啟用程式碼掃描的資訊。",
 
-                    "Require code quality results": "要求程式碼質量結果",
-                        "Choose which severity levels of code quality results should block pull request merges. When configured, a code quality analysis must be done on the pull request before the changes can be merged.": "選擇哪些程式碼質量結果嚴重級別應阻止提取要求合併。設定後，必須在提取要求上進行程式碼質量分析，才能合併更改。",
+                    "Require code quality results": "要求程式碼品質結果",
+                        "Choose which severity levels of code quality results should block pull request merges. When configured, a code quality analysis must be done on the pull request before the changes can be merged.": "選擇哪些程式碼品質結果嚴重級別應阻止提取要求合併。設定後，必須在提取要求上進行程式碼品質分析，才能合併更改。",
                         "Severity": "嚴重級別",
                             "Error": "錯誤",
                             "Warning": "警告",
                             "Warnings and higher": "警告及以上",
                             "Notes and higher": "備註及以上",
-                        "The lowest severity level at which code quality reviews need to be resolved before commits can be merged.": "在合併提交之前，需要解決的最低嚴重級別的程式碼質量審查。",
+                        "The lowest severity level at which code quality reviews need to be resolved before commits can be merged.": "在合併提交之前，需要解決的最低嚴重級別的程式碼品質審查。",
 
                     "Automatically request Copilot code review": "自動請求 Copilot 程式碼審查",
-                        "Request Copilot code review for new pull requests automatically if the author has access to Copilot code review and their premium requests quota has not reached the limit.": "如果作者有權訪問 Copilot 程式碼審查並且其高階請求配額尚未達到限制，則自動請求 Copilot 對新的提取要求進行程式碼審查。",
+                        "Request Copilot code review for new pull requests automatically if the author has access to Copilot code review and their premium requests quota has not reached the limit.": "如果作者有權存取 Copilot 程式碼審查並且其高階請求配額尚未達到限制，則自動請求 Copilot 對新的提取要求進行程式碼審查。",
                         "Request Copilot code review for new pull requests automatically if the author has access to Copilot code review and AI credits.": "如果作者有權使用 Copilot 程式碼審查且有可用的 AI 額度，則自動請求 Copilot 審查建立的提取要求。",
                         "Review new pushes": "審查新的推送",
                         "Copilot automatically reviews each new push to the pull request.": "Copilot 自動審查提取要求的每條新推送。",
@@ -19531,7 +19531,7 @@ defineI18nPage(I18N["zh-TW"], "orgs-settings-insights", () => ({ // 組織設定
         "Rule insights search timed out": "規則洞察搜尋超時",
         "No rule evaluations matched your search": "沒有與您的搜尋匹配的規則評估",
         "Try adjusting your filters or reducing the time range of your search": "請嘗試調整篩選條件或縮短搜尋的時間範圍",
-        "Try expanding your search or creating a new ruleset in evaluate mode": "請嘗試擴大搜索範圍，或以評估模式建立新規則集",
+        "Try expanding your search or creating a new ruleset in evaluate mode": "請嘗試擴大搜尋範圍，或以評估模式建立新規則集",
 
         "Filter rules insights": "篩選規則洞察",
         "Rule status": "規則狀態",
@@ -19630,7 +19630,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/actions", () => ({ // 儲存�
         ...I18N["zh-TW"]["repository-settings-menu"]["static"],
 
         // 操作頁面 /<user-name>/<repo-name>/settings/actions
-            "Actions permissions": "Actions 許可權",
+            "Actions permissions": "Actions 權限",
             "Actions policies": "Actions 策略",
             "Actions policy insights": "Actions 策略洞察",
                 "Filter rules insights": "篩選規則洞察",
@@ -19647,12 +19647,12 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/actions", () => ({ // 儲存�
             "Define whether actions can run in specific contexts.": "定義是否允許操作在特定上下文中執行。",
             "policies": "策略",
             "On December 2, 2026, GitHub will restrict": "自 2026 年 12 月 2 日起，GitHub 將預設限制",
-            "on public repositories by default. To continue allowing the event trigger, configure an Actions policy.": "在公共儲存庫中的觸發。若要繼續允許此事件觸發，請設定 Actions 策略。",
+            "on public repositories by default. To continue allowing the event trigger, configure an Actions policy.": "在公開儲存庫中的觸發。若要繼續允許此事件觸發，請設定 Actions 策略。",
                 "This setting has been disabled by organization administrators.": "此設定已被組織管理員停用。", // 組織儲存庫
                 "Allow all actions and reusable workflows": "允許所有操作和可複用的工作流程",
                     "Any action or reusable workflow can be used, regardless of who authored it or where it is defined.": "可以使用任何操作或可複用的工作流程，而不管它是誰創作的或在哪裡定義的。",
             "Disable actions": "停用 Actions",
-                "The Actions tab is hidden and no workflows can run.": "“Actions” 選項卡將被隱藏，無法執行任何工作流程。",
+                "The Actions tab is hidden and no workflows can run.": "“Actions” 分頁將被隱藏，無法執行任何工作流程。",
             // [/Allow ([^ ]+) actions and reusable workflows/, "允許 $1 的操作和可複用的工作流程"],
                 // [/Any action or reusable workflow defined in a repository within ([^ ]+) can be used./, "可以使用在 $1 的儲存庫中定義的任何操作或可複用的工作流程。"], // 操作頁面
             // [/Allow ([^ ]+), and select non-([^ ]+), actions and reusable workflows/, "允許 $1，並選擇非 $2、操作和可複用的工作流程"],
@@ -19702,17 +19702,17 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/actions", () => ({ // 儲存�
 
             "Fork pull request workflows": "Fork提取要求工作流程",
                 "Run workflows from fork pull requests": "從Fork提取要求執行工作流程",
-                    "This tells Actions to run workflows from pull requests originating from repository forks. Note that doing so will give maintainers of those forks the ability to use tokens with read permissions on the source repository.": "這告訴 Actions 執行工作流程，來自儲存庫Fork的提取要求。請注意，這樣做將使這些Fork的維護者有能力在原始碼庫上使用具有讀取許可權的權杖。",
+                    "This tells Actions to run workflows from pull requests originating from repository forks. Note that doing so will give maintainers of those forks the ability to use tokens with read permissions on the source repository.": "這告訴 Actions 執行工作流程，來自儲存庫Fork的提取要求。請注意，這樣做將使這些Fork的維護者有能力在原始碼庫上使用具有讀取權限的權杖。",
                 "Send write tokens to workflows from fork pull requests.": "從Fork提取要求，傳送可寫權杖到工作流程",
                     "This tells Actions to send tokens with": "這告訴 Actions 傳送權杖",
                     "write": "寫入",
-                    "permissions to workflows from pull requests originating from repository forks. Note that doing so will give maintainers of those forks": "許可權到工作流程，來自儲存庫Fork的提取要求。請注意，這樣做將授予這些Fork的維護者",
-                    "permissions against the source repository.": "許可權，針對源儲存庫。",
+                    "permissions to workflows from pull requests originating from repository forks. Note that doing so will give maintainers of those forks": "權限到工作流程，來自儲存庫Fork的提取要求。請注意，這樣做將授予這些Fork的維護者",
+                    "permissions against the source repository.": "權限，針對源儲存庫。",
                 "Send secrets to workflows from fork pull requests.": "從Fork提取要求，傳送機密到工作流程",
                     "This tells Actions to send repository secrets to workflows from pull requests originating from repository forks.": "這告訴 Actions 傳送儲存庫機密到工作流程，來自儲存庫Fork的提取要求。",
 
-            "Approval for running fork pull request workflows from contributors": "允許貢獻者運行Fork提取要求工作流程",
-                "Choose which subset of users will require approval before running workflows on their pull requests. Both the pull request author and the actor of the pull request event triggering the workflow will be checked to determine if approval is required. If approval is required, a user with write access to the repository must": "選擇在提取要求上執行工作流程之前需要批准的使用者子集。將檢查提取要求作者和觸發工作流程的提取要求事件的行為者，以確定是否需要批准。如果需要批准，則必須由具有寫許可權的使用者",
+            "Approval for running fork pull request workflows from contributors": "允許貢獻者執行Fork提取要求工作流程",
+                "Choose which subset of users will require approval before running workflows on their pull requests. Both the pull request author and the actor of the pull request event triggering the workflow will be checked to determine if approval is required. If approval is required, a user with write access to the repository must": "選擇在提取要求上執行工作流程之前需要批准的使用者子集。將檢查提取要求作者和觸發工作流程的提取要求事件的行為者，以確定是否需要批准。如果需要批准，則必須由具有寫權限的使用者",
                 "approve the pull request workflow to be run.": "批准才能執行提取要求工作流程。",
             "Fork pull request workflows from outside collaborators": "從外部協作者，Fork提取要求工作流程",
                 "Choose which subset of outside collaborators will require approval to run workflows on their pull requests.": "選擇哪些外部協作者的子集需要批准才能對他們的提取要求執行工作流程。",
@@ -19729,22 +19729,22 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/actions", () => ({ // 儲存�
                 "All users that are not a member or owner of this repository will require approval to run workflows.": "所有不是該儲存庫成員或所有者的使用者，均需獲得批准才能執行工作流程。",
                 // [/All users that are not a member or owner of this repository and not a member of the ([^ ]+) organization will require approval to run workflows./, "所有不是該儲存庫成員或所有者，且未加入 $1 組織的使用者，均需獲得批准才能執行工作流程。"], // 組織
 
-            "Workflow permissions": "工作流程許可權",
-                "Choose the default permissions granted to the GITHUB_TOKEN when running workflows in this repository. You can specify more granular permissions in the workflow using YAML.": "在儲存庫中執行工作流程時，選擇授予 GITHUB_TOKEN 的預設許可權。您可以使用 YAML 在工作流程中指定更細化的許可權。",
-                "Learn more about managing permissions.": "瞭解更多關於管理許可權的資訊。",
-                "Read and write permissions": "讀取和寫入許可權",
-                    "Workflows have read and write permissions in the repository for all scopes.": "工作流程在儲存庫中對所有作用域具有讀和寫的許可權。",
-                "Read repository contents and packages permissions": "讀取儲存庫的內容和套件的許可權",
-                    "Workflows have read permissions in the repository for the contents and packages scopes only.": "工作流程在儲存庫中僅對內容和套件作用域具有唯讀的許可權。",
+            "Workflow permissions": "工作流程權限",
+                "Choose the default permissions granted to the GITHUB_TOKEN when running workflows in this repository. You can specify more granular permissions in the workflow using YAML.": "在儲存庫中執行工作流程時，選擇授予 GITHUB_TOKEN 的預設權限。您可以使用 YAML 在工作流程中指定更細化的權限。",
+                "Learn more about managing permissions.": "瞭解更多關於管理權限的資訊。",
+                "Read and write permissions": "讀取和寫入權限",
+                    "Workflows have read and write permissions in the repository for all scopes.": "工作流程在儲存庫中對所有作用域具有讀和寫的權限。",
+                "Read repository contents and packages permissions": "讀取儲存庫的內容和套件的權限",
+                    "Workflows have read permissions in the repository for the contents and packages scopes only.": "工作流程在儲存庫中僅對內容和套件作用域具有唯讀的權限。",
                     "Choose whether GitHub Actions can create pull requests or submit approving pull request reviews.": "選擇 GitHub Actions 能否建立提取要求或發表審查意見批准提取要求。",
                         "Allow GitHub Actions to create and approve pull requests": "允許 GitHub Actions 建立和批准提取要求",
 
                 // 頂部提醒
-                    "Default workflow permissions settings saved.": "已儲存預設工作流程許可權設定。",
+                    "Default workflow permissions settings saved.": "已儲存預設工作流程權限設定。",
 
         // 執行器頁面 /<user-name>/<repo-name>/settings/actions/runners
             "New self-hosted runner": "建立自託管執行器",
-            "Host your own runners and customize the environment used to run jobs in your GitHub Actions workflows.": "託管您自己的執行器，並定製用於在您的 GitHub Actions 工作流程中執行作業的環境。",
+            "Host your own runners and customize the environment used to run jobs in your GitHub Actions workflows.": "託管您自己的執行器，並自訂用於在您的 GitHub Actions 工作流程中執行作業的環境。",
             "Learn more about self-hosted runners": "瞭解更多關於自託管執行器的資訊",
             "There are no runners configured": "暫無設定執行器",
             "Learn more about using runners": "瞭解更多關於使用執行器的資訊",
@@ -19773,19 +19773,19 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/actions", () => ({ // 儲存�
                 "GitHub Terms of Service": "GitHub 服務條款",
                 "GitHub Corporate Terms of Service": "GitHub 企業服務條款",
                 ", as applicable.": "，如適用。",
-            "Runner image": "執行器映象",
+            "Runner image": "執行器映像",
             "Architecture": "架構",
             "Download": "下載",
-            "We recommend configuring the runner under \"\\actions-runner\". This will help avoid issues related to service identity folder permissions and long path restrictions on Windows.": "我們建議在 “\\actions-runner” 下設定執行器。這將有助於避免與 Windows 上的服務標識資料夾許可權和長路徑限制相關的議題。",
+            "We recommend configuring the runner under \"\\actions-runner\". This will help avoid issues related to service identity folder permissions and long path restrictions on Windows.": "我們建議在 “\\actions-runner” 下設定執行器。這將有助於避免與 Windows 上的服務標識資料夾權限和長路徑限制相關的議題。",
             "Configure": "設定",
             "Using your self-hosted runner": "使用您的自託管執行器",
             "For additional details about configuring, running, or shutting down the runner, please check out our": "關於設定、執行或關閉執行器的其他細節，請檢視我們的",
             "product docs": "產品文件",
             "Add new self-hosted runner": "新增新的自託管執行器",
-            "Using self-hosted runners in public repositories is not recommended.": "在公共儲存庫中使用自託管執行器不推薦。",
-            "Forks of your public repository can potentially run dangerous code on your self-hosted runner by creating a pull request.": "公共儲存庫的Fork可以潛在地在您的自託管執行器上執行危險程式碼，通過建立提取要求。",
+            "Using self-hosted runners in public repositories is not recommended.": "在公開儲存庫中使用自託管執行器不推薦。",
+            "Forks of your public repository can potentially run dangerous code on your self-hosted runner by creating a pull request.": "公開儲存庫的Fork可以潛在地在您的自託管執行器上執行危險程式碼，通過建立提取要求。",
             "Learn more about security hardening for self-hosted runners": "瞭解更多關於自託管執行器的安全強化",
-            "Adding a self-hosted runner requires that you download, configure, and execute the GitHub Actions Runner. If you do not already have an existing volume licensing agreement for your GitHub purchases, by downloading and configuring the GitHub Actions Runner, you agree to the": "新增一個自託管執行器需要您下載、設定並執行 GitHub Actions 執行器。如果您還沒有現有的 GitHub 購買量許可證協議，通過下載並設定 GitHub Actions 執行器，您同意",
+            "Adding a self-hosted runner requires that you download, configure, and execute the GitHub Actions Runner. If you do not already have an existing volume licensing agreement for your GitHub purchases, by downloading and configuring the GitHub Actions Runner, you agree to the": "新增一個自託管執行器需要您下載、設定並執行 GitHub Actions 執行器。如果您還沒有現有的 GitHub 購買量授權協議，通過下載並設定 GitHub Actions 執行器，您同意",
             "GitHub Customer Agreement": "GitHub 客戶協議",
 
         // OIDC 設定 /<user-name>/<repo-name>/settings/actions/oidc-configuration
@@ -19797,7 +19797,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/actions", () => ({ // 儲存�
                 "Use default template": "使用預設範本",
                     "When selected, use upstream template for the subject claim. Unselect to set a custom template.": "選中時，主體宣告使用上游範本。取消選中可設定自訂範本。",
                 "Use immutable subject claim": "使用不可變主體宣告",
-                    "Improve security by including unique identifiers in the subject claim, ensuring that trust policies cannot be assumed by a different repository or organization with the same name.": "在主體宣告中包含唯一識別符號以提高安全性，確保其他同名儲存庫或組織無法通過這些信任策略獲取許可權。",
+                    "Improve security by including unique identifiers in the subject claim, ensuring that trust policies cannot be assumed by a different repository or organization with the same name.": "在主體宣告中包含唯一識別符號以提高安全性，確保其他同名儲存庫或組織無法通過這些信任策略獲取權限。",
                     "Learn more about immutable subject claims.": "瞭解更多關於不可變主體宣告的資訊。",
                 "Default subject claim prefix": "預設主體宣告字首",
                     "Use this prefix when configuring trust policies in your cloud provider.": "在雲提供商中設定信任策略時使用此字首。",
@@ -19909,13 +19909,13 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/models/access-policy", () => 
         //"Models": "模型",
 
         "Models in this repository": "此儲存庫模型",
-            "If disabled, the Models tab will be hidden, and the prompt editor and comparison tooling evaluations will be unavailable.": "如果停用，模型選項卡將被隱藏，提示編輯器和對比工具評估也將不可用。",
+            "If disabled, the Models tab will be hidden, and the prompt editor and comparison tooling evaluations will be unavailable.": "如果停用，模型分頁將被隱藏，提示編輯器和對比工具評估也將不可用。",
             "Learn more about Models.": "瞭解更多關於模型。",
     },
     "regexp": [],
     "title": {
         "regexp": [
-            [/settings · GitHub Models access policy/, "設定 · GitHub 模型訪問政策"],
+            [/settings · GitHub Models access policy/, "設定 · GitHub 模型存取政策"],
         ],
     },
 }));
@@ -19996,7 +19996,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/hooks", () => ({ // 儲存庫
                     "Code scanning alerts": "程式碼掃描警報",
                         "Code Scanning alert created, fixed in branch, or closed": "程式碼掃描警報的建立、在分支中的修復或關閉。",
                     "Collaborator add, remove, or changed": "協作者的新增、刪除或更改",
-                        "Collaborator added to, removed from, or has changed permissions for a repository.": "協作者新增到儲存庫、從儲存庫中刪除或更改了儲存庫的許可權。",
+                        "Collaborator added to, removed from, or has changed permissions for a repository.": "協作者新增到儲存庫、從儲存庫中刪除或更改了儲存庫的權限。",
                     "Commit comments": "提交留言",
                         "Commit or diff commented on.": "提交或差異留言。",
                     "Custom property": "自訂屬性",
@@ -20038,13 +20038,13 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/hooks", () => ({ // 儲存庫
                     // "Packages": "套件",
                         "GitHub Packages published or updated in a repository.": "儲存庫中 GitHub Packages的釋出或更新 。",
                     "Page builds": "構建 GitHub Pages",
-                        "Pages site built.": "GitHub Pages 站點的建立。",
+                        "Pages site built.": "GitHub Pages 網站的建立。",
                     "Project cards": "專案面板卡",
                         "Project card created, updated, or deleted.": "專案面板卡的建立、更新或刪除。",
                     "Project columns": "專案欄目",
                         "Project column created, updated, moved or deleted.": "專案列目的建立、更新、移動或刪除。",
                     "Project v2 items": "專案項 v2", // 組織設定
-                        "Project item created, edited, deleted, archived, restored, converted, or reordered. Feedback is welcome in": "專案條目的建立、編輯、刪除、歸檔、恢復、轉換或重新排序。歡迎提供意見提供意見在",
+                        "Project item created, edited, deleted, archived, restored, converted, or reordered. Feedback is welcome in": "專案條目的建立、編輯、刪除、封存、恢復、轉換或重新排序。歡迎提供意見提供意見在",
                         "this discussion": "這個討論",
                     // "": "專案",
                         "Project created, updated, or deleted.": "專案的建立、更新或刪除。",
@@ -20065,7 +20065,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/hooks", () => ({ // 儲存庫
                     "Releases": "發行版本",
                         "Release created, edited, published, unpublished, or deleted.": "發行版本的建立、編輯、釋出、取消釋出或刪除。",
                     // "": "儲存庫",
-                        "Repository created, deleted, archived, unarchived, publicized, privatized, edited, renamed, or transferred.": "儲存庫的建立、刪除、歸檔、取消歸檔、公開、私有化、編輯、重新命名或轉讓。",
+                        "Repository created, deleted, archived, unarchived, publicized, privatized, edited, renamed, or transferred.": "儲存庫的建立、刪除、封存、取消封存、公開、私有化、編輯、重新命名或轉讓。",
                     "Repository advisories": "儲存庫公告",
                         "Repository advisory published or reported.": "儲存庫公告發布或報告。",
                     "Repository imports": "儲存庫匯入",
@@ -20092,7 +20092,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/hooks", () => ({ // 儲存庫
                         "Team is created, deleted, edited, or added to/removed from a repository.": "團隊的建立、刪除、編輯以及向儲存庫新增團隊、從儲存庫中移除團隊。",
                     "Visibility changes": "可見性變化",
                         "Repository changes from private to public.": "儲存庫從私有更改為公共。",
-                    "Watches": "關注",
+                    "Watches": "追蹤",
                         "User stars a repository.": "使用者加上星號儲存庫。",
                     "Wiki": "",
                         "Wiki page updated.": "Wiki 頁面的更新。",
@@ -20104,7 +20104,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/hooks", () => ({ // 儲存庫
                 "We will deliver event details when this hook is triggered.": "當鉤子被觸發時，我們將提供事件詳細資訊。",
 
             // 頂部提醒
-            "Okay, that hook was successfully created. We sent a ping payload to test it out! Read more about it at https://docs.github.com/webhooks/#ping-event.": "好的，這個鉤子已經成功建立。我們傳送了一個 ping 負載來測試它! 閱讀更多關於它的資訊，請訪問 https://docs.github.com/webhooks/#ping-event。",
+            "Okay, that hook was successfully created. We sent a ping payload to test it out! Read more about it at https://docs.github.com/webhooks/#ping-event.": "好的，這個鉤子已經成功建立。我們傳送了一個 ping 負載來測試它! 閱讀更多關於它的資訊，請存取 https://docs.github.com/webhooks/#ping-event。",
 
         // 管理 鉤子 /<user-name>/<repo-name>/settings/hooks/<id>
             "Manage webhook": "管理 Web 鉤子",
@@ -20125,7 +20125,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/hooks", () => ({ // 儲存庫
             "Issue dependencies": "議題依賴關係",
                 "Issue dependencies - such as blocked by or blocking - added or removed.": "新增或移除了議題依賴關係，例如「受阻於」或「阻塞」關係。",
             "Issue opened, edited, deleted, transferred, pinned, unpinned, closed, reopened, assigned, unassigned, labeled, unlabeled, milestoned, demilestoned, locked, unlocked, typed, untyped, field_added, or field_removed.": "議題被開啟、編輯、刪除、轉移、置頂、取消置頂、關閉、重新開啟、鎖定或解鎖，或新增或移除了受理人、標籤、里程碑、型別或欄位。",
-            "Label created, edited, deleted, archived, or unarchived.": "標籤被建立、編輯、刪除、歸檔或取消歸檔。",
+            "Label created, edited, deleted, archived, or unarchived.": "標籤被建立、編輯、刪除、封存或取消封存。",
             "Pull request assigned, auto merge disabled, auto merge enabled, closed, converted to draft, demilestoned, dequeued, edited, enqueued, labeled, locked, milestoned, opened, ready for review, reopened, review request removed, review requested, stacked, synchronized, unassigned, unlabeled, or unlocked.": "提取要求被分配或取消分配，停用或啟用自動合併，關閉、轉為草稿、編輯、開啟、標記為可供審查、重新開啟、加入提取要求棧或同步，或新增或移除里程碑、標籤和審查請求，加入或移出合併佇列，以及鎖定或解鎖。",
             "Secret scanning alert created, resolved, reopened, validated, publicly leaked, assigned, or unassigned.": "機密掃描警報被建立、解決、重新開啟、驗證、標記為公開洩露、分配或取消分配。",
             "Sub issues": "子議題",
@@ -20178,7 +20178,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/copilot/code_review", () => (
             "Copilot code review": "Copilot 程式碼審查",
                 "Copilot reviews your pull requests, flagging bugs and suggesting improvements as inline comments.": "Copilot 審查您的提取要求，以行內留言標記錯誤並提出改進建議。",
                 "Learn more about Copilot code review.": "瞭解更多關於 Copilot 程式碼審查的資訊。",
-            "No Copilot code review access": "無 Copilot 程式碼審查訪問許可權",
+            "No Copilot code review access": "無 Copilot 程式碼審查存取權限",
                 "Copilot code review isn't enabled for your account, but these settings still apply to people who have access to Copilot code review.": "您的帳戶尚未啟用 Copilot 程式碼審查，但這些設定仍適用於有權使用 Copilot 程式碼審查的人員。",
             "Enable automatic code review": "啟用自動程式碼審查",
                 "You can enable Copilot to automatically review pull requests by enabling it inside Repository rules.": "您可以在儲存庫規則中啟用 Copilot，從而讓 Copilot 自動審查提取要求。",
@@ -20239,10 +20239,10 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/copilot/code_review", () => (
         "No rulesets": "暫無規則集",
         "View all rulesets": "檢視所有規則集",
         "Automate Copilot code reviews": "自動執行 Copilot 程式碼審查",
-        "Access and licensing": "訪問許可權與許可",
-            "Block reviews requested with an external Copilot license": "阻止通過外部 Copilot 許可證請求的審查",
-                "External licenses": "外部許可證",
-                "include personal Copilot licenses.": "包括個人 Copilot 許可證。",
+        "Access and licensing": "存取權限與許可",
+            "Block reviews requested with an external Copilot license": "阻止通過外部 Copilot 授權請求的審查",
+                "External licenses": "外部授權",
+                "include personal Copilot licenses.": "包括個人 Copilot 授權。",
                 "In a personal repository, only the owner and direct collaborators can request reviews.": "在個人儲存庫中，只有所有者和直接協作者可以請求審查。",
                 "Automatic reviews from rulesets still run.": "規則集觸發的自動審查仍會執行。",
         "Create a ruleset to automate code reviews for pull requests targeting your default branch": "就針對您的預設分支的提取要求，建立規則集以自動化程式碼審查",
@@ -20271,7 +20271,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/copilot/coding_agent", () => 
         "Copilot cloud agent": "Copilot 雲端AI 代理",
         "Cloud agent": "雲端AI 代理",
         "Copilot in the cloud": "雲端 Copilot",
-        "No Copilot in the cloud access": "無雲端 Copilot 訪問許可權",
+        "No Copilot in the cloud access": "無雲端 Copilot 存取權限",
 
         "Sandbox resources": "沙盒資源",
             "Choose the compute size for new cloud agent sandboxes. Existing sandboxes keep their current size. For tasks using multiple repositories, the largest repository setting is used.": "為建立的雲端AI 代理沙盒選擇計算資源規格。現有沙盒繼續使用當前規格。任務涉及多個儲存庫時，採用這些儲存庫中設定的最高規格。",
@@ -20283,8 +20283,8 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/copilot/coding_agent", () => 
                 "No repository-specific size is set. Choose a size to save a repository default.": "此儲存庫尚未設定沙盒規格。選擇規格並儲存，即可將其設為儲存庫預設規格。",
                 "Save sandbox size": "儲存沙盒規格",
 
-        "You can configure Copilot cloud agent for other users with access to this repository, but you won't be able to assign tasks to Copilot because you don't have a Copilot Pro, Copilot Pro+, Copilot Business or Copilot Enterprise license.": "您可以為其他具有此儲存庫訪問許可權的使用者設定 Copilot 雲端AI 代理，但由於您沒有 Copilot Pro、Copilot Pro+、Copilot Business 或 Copilot Enterprise 許可證，因此無法向 Copilot 分配任務。",
-        "You can configure Copilot coding agent for other users with access to this repository, but you won't be able to assign tasks to Copilot because you don't have a Copilot Pro+ or Copilot Enterprise license.": "您可以為其他具有此儲存庫訪問許可權的使用者設定 Copilot 程式設計AI 代理，但由於您沒有 Copilot Pro+ 或 Copilot 企業版許可證，因此無法向 Copilot 分配任務。",
+        "You can configure Copilot cloud agent for other users with access to this repository, but you won't be able to assign tasks to Copilot because you don't have a Copilot Pro, Copilot Pro+, Copilot Business or Copilot Enterprise license.": "您可以為其他具有此儲存庫存取權限的使用者設定 Copilot 雲端AI 代理，但由於您沒有 Copilot Pro、Copilot Pro+、Copilot Business 或 Copilot Enterprise 授權，因此無法向 Copilot 分配任務。",
+        "You can configure Copilot coding agent for other users with access to this repository, but you won't be able to assign tasks to Copilot because you don't have a Copilot Pro+ or Copilot Enterprise license.": "您可以為其他具有此儲存庫存取權限的使用者設定 Copilot 程式設計AI 代理，但由於您沒有 Copilot Pro+ 或 Copilot 企業版授權，因此無法向 Copilot 分配任務。",
 
         "With Copilot cloud agent, developers can delegate tasks to Copilot, freeing them to focus on the creative, complex, and high-impact work that matters most. Assign a task to Copilot, wait for the agent to request review, then leave feedback on the pull request to iterate.": "藉助 Copilot 雲端AI 代理，開發者可以將任務委託給 Copilot，從而專注於最重要的創造性、複雜和高影響力工作。將任務分配給 Copilot，等待AI 代理請求審查，然後在提取要求中留下意見回饋以繼續迭代。",
         "With": "藉助",
@@ -20295,28 +20295,28 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/copilot/coding_agent", () => 
         "With Copilot coding agent, developers can delegate tasks to Copilot, freeing them to focus on the creative, complex, and high-impact work that matters most. Assign an issue to Copilot, wait for the agent to request review, then leave feedback on the pull request to iterate.": "使用 Copilot 程式設計AI 代理，開發者可以將任務委派給 Copilot，從而專注於創造性的、複雜的和高衝擊力的最重要工作。只需將議題分配給 Copilot，等待AI 代理來請求審查，然後就提取要求留言意見回饋以供迭代。",
         "Learn more about Copilot coding agent": "瞭解更多關於 Copilot 程式設計AI 代理的資訊",
 
-        "Internet access": "訪問網際網路",
-            "Ensure that Copilot code review only accesses approved network resources while reviewing changes.": "確保 Copilot 程式碼審查在審查更改時只訪問已批准的網路資源。",
-            "Ensure that Copilot in the cloud only accesses approved network resources while working on tasks.": "確保雲端 Copilot 在執行任務時只訪問已批准的網路資源。",
-                "Learn more about customizing network access.": "瞭解更多關於自訂網路訪問的資訊。",
-            "Ensure that the agent only accesses approved network resources during code generation and execution.": "確保AI 代理在程式碼生成和執行過程中只訪問已批准其訪問的網路資源。",
-                "Learn more about customizing network access": "瞭解更多關於自訂網路訪問",
+        "Internet access": "存取網際網路",
+            "Ensure that Copilot code review only accesses approved network resources while reviewing changes.": "確保 Copilot 程式碼審查在審查更改時只存取已批准的網路資源。",
+            "Ensure that Copilot in the cloud only accesses approved network resources while working on tasks.": "確保雲端 Copilot 在執行任務時只存取已批准的網路資源。",
+                "Learn more about customizing network access.": "瞭解更多關於自訂網路存取的資訊。",
+            "Ensure that the agent only accesses approved network resources during code generation and execution.": "確保AI 代理在程式碼生成和執行過程中只存取已批准其存取的網路資源。",
+                "Learn more about customizing network access": "瞭解更多關於自訂網路存取",
 
             "Enable firewall": "啟用防火牆",
-                "Limit Internet access for Copilot code review to only allow access to allowlisted locations": "將 Copilot 程式碼審查的網際網路訪問許可權限制為僅允許訪問白名單中的位置",
+                "Limit Internet access for Copilot code review to only allow access to allowlisted locations": "將 Copilot 程式碼審查的網際網路存取權限限制為僅允許存取白名單中的位置",
                 "The firewall will not be enforced on self-hosted runners.": "自託管執行器不會強制執行此防火牆。",
-                "Limit Internet access for Copilot in the cloud to only allow access to allowlisted locations": "將雲端 Copilot 的網際網路訪問許可權限制為僅允許訪問白名單中的位置",
+                "Limit Internet access for Copilot in the cloud to only allow access to allowlisted locations": "將雲端 Copilot 的網際網路存取權限限制為僅允許存取白名單中的位置",
                 "Recommended": "推薦",
-                "Limit Copilot cloud agent’s Internet access to only allow access to allowlisted locations": "將 Copilot 雲端AI 代理的網際網路訪問許可權限制為僅允許訪問白名單中的位置",
-                "Limit Copilot coding agent’s Internet access to only allow access to allowlisted locations": "將 Copilot 程式設計AI 代理的網際網路訪問許可權限制為僅允許訪問白名單中的位置。",
+                "Limit Copilot cloud agent’s Internet access to only allow access to allowlisted locations": "將 Copilot 雲端AI 代理的網際網路存取權限限制為僅允許存取白名單中的位置",
+                "Limit Copilot coding agent’s Internet access to only allow access to allowlisted locations": "將 Copilot 程式設計AI 代理的網際網路存取權限限制為僅允許存取白名單中的位置。",
             "Recommended allowlist": "推薦白名單",
-                "Allow access to locations frequently used to install tools, packages, and dependencies": "允許訪問常用於安裝工具、套件和依賴項的位置",
-                "Allow access to locations frequently used to install tools, packages, and dependencies.": "允許訪問常用於安裝工具、套件和依賴項的位置。",
+                "Allow access to locations frequently used to install tools, packages, and dependencies": "允許存取常用於安裝工具、套件和依賴項的位置",
+                "Allow access to locations frequently used to install tools, packages, and dependencies.": "允許存取常用於安裝工具、套件和依賴項的位置。",
             "Custom allowlist": "自訂白名單",
-                "Allow access to specific domains, IP addresses, or URLs.": "允許訪問特定網域、IP 地址或 URL。",
+                "Allow access to specific domains, IP addresses, or URLs.": "允許存取特定網域、IP 地址或 URL。",
 
             // settings/copilot/coding_agent/allowlist 自訂白名單
-                "Add items to the allowlist to enable Copilot coding agent to access specific domains, IP addresses, or URLs.": "將專案新增到允許列表，以便 Copilot 程式設計AI 代理能夠訪問特定的網域、IP 地址或 URL。",
+                "Add items to the allowlist to enable Copilot coding agent to access specific domains, IP addresses, or URLs.": "將專案新增到允許列表，以便 Copilot 程式設計AI 代理能夠存取特定的網域、IP 地址或 URL。",
                     "See the GitHub Docs for syntax and examples.": "請參閱 GitHub 文件以獲取語法和示例。",
 
                 "e.g. https://example.com/a/path or example.com": "例：https://example.com/a/path 或 example.com",
@@ -20332,24 +20332,24 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/copilot/coding_agent", () => 
 
         "Policy": "策略",
             "Allow automations": "允許自動化",
-                "Let users with write access create automations that run on a schedule or in response to events.": "允許具有寫入許可權的使用者建立按計劃或由事件觸發的自動化。",
-                "When enabled, users with write access can create automations that automatically run agents on a schedule or in response to events like new issues or updated pull requests.": "啟用後，具有寫入許可權的使用者可以建立自動化，按計劃或在建立議題、更新提取要求等事件發生時自動執行AI 代理。",
+                "Let users with write access create automations that run on a schedule or in response to events.": "允許具有寫入權限的使用者建立按計劃或由事件觸發的自動化。",
+                "When enabled, users with write access can create automations that automatically run agents on a schedule or in response to events like new issues or updated pull requests.": "啟用後，具有寫入權限的使用者可以建立自動化，按計劃或在建立議題、更新提取要求等事件發生時自動執行AI 代理。",
             "Allow shared automations": "允許共享自動化",
                 "Shared automations belong to the repository and run as its owner, so their usage is billed to the owner. When disabled, shared automations are hidden and the owner isn't billed for them.": "共享自動化屬於儲存庫，代表儲存庫所有者執行，使用費用由儲存庫所有者承擔。關閉此設定後，共享自動化將被隱藏，儲存庫所有者無需為其付費。",
-            "Only allow automations to be triggered by users with write access": "僅允許具有寫入許可權的使用者觸發自動化",
-                "When enabled, automations will only run if the user triggering the event has write access to the repository. When disabled, users can create automations that listen for events triggered by users without write access.": "啟用後，只有觸發事件的使用者具有儲存庫寫入許可權時才會執行自動化。停用後，使用者可以建立監聽無寫入許可權使用者所觸發事件的自動化。",
-                "Allowing automations to be triggered by users without write access to the repository increases risk of prompt injection attacks, where an untrusted user can cause an agent to take actions in the repository using the agent's permissions.": "允許沒有儲存庫寫入許可權的使用者觸發自動化，會增加提示詞注入攻擊的風險：不受信任的使用者可能誘使AI 代理利用其自身許可權在儲存庫中執行操作。",
-            "Require write access to trigger automations": "僅允許具有寫入許可權的使用者觸發自動化",
-                "Automations only run for events from users with write access.": "只有在事件由具有寫入許可權的使用者觸發時，自動化才會響應該事件。",
+            "Only allow automations to be triggered by users with write access": "僅允許具有寫入權限的使用者觸發自動化",
+                "When enabled, automations will only run if the user triggering the event has write access to the repository. When disabled, users can create automations that listen for events triggered by users without write access.": "啟用後，只有觸發事件的使用者具有儲存庫寫入權限時才會執行自動化。停用後，使用者可以建立監聽無寫入權限使用者所觸發事件的自動化。",
+                "Allowing automations to be triggered by users without write access to the repository increases risk of prompt injection attacks, where an untrusted user can cause an agent to take actions in the repository using the agent's permissions.": "允許沒有儲存庫寫入權限的使用者觸發自動化，會增加提示詞注入攻擊的風險：不受信任的使用者可能誘使AI 代理利用其自身權限在儲存庫中執行操作。",
+            "Require write access to trigger automations": "僅允許具有寫入權限的使用者觸發自動化",
+                "Automations only run for events from users with write access.": "只有在事件由具有寫入權限的使用者觸發時，自動化才會回應該事件。",
             "Limit automation writes to the triggering resource": "將自動化寫入限制為觸發它的資源",
                 "When enabled, automation runs can only change the issue, pull request, or discussion that triggered them, and anything they create. This does not apply to scheduled runs, security alert runs, or runs started by another automation.": "啟用後，自動化執行只能修改觸發它的議題、提取要求或討論，以及它建立的內容。此限制不適用於計劃執行、安全警報觸發的執行或由其他自動化啟動的執行。",
             "Only allow automations to update the resource that triggered them": "僅允許自動化更新觸發它的資源",
                 "Runs can only change the issue, pull request, or discussion that triggered them, and anything the run created. Doesn't apply to scheduled runs, security alert runs, or runs started by another automation.": "自動化執行只能修改觸發它的議題、提取要求或討論，以及該次執行建立的內容。此限制不適用於計劃執行、安全警報觸發的執行或由其他自動化啟動的執行。",
             "Require approval for workflow runs": "要求審批工作流程執行",
-                "Actions workflows wait for approval from someone with write access before they run on Copilot's changes.": "針對 Copilot 更改執行的 Actions 工作流程，須先由具有寫入許可權的使用者批准。",
-                "When Copilot pushes changes, require approval from a maintainer with write access before Actions workflows are run.": "當 Copilot 推送更改時，要求具有寫入許可權的維護者批准後再執行 Actions 工作流程。",
-                "When Copilot pushes changes, require approval from a maintainer with write access before Actions workflows are run. When this policy is disabled, Actions workflows run automatically when Copilot pushes, except when the push comes from an automation that requires approval.": "當 Copilot 推送更改時，要求具有寫入許可權的維護者批准後再執行 Actions 工作流程。停用此策略後，Copilot 推送時將自動執行 Actions 工作流程，但推送來自需要批准的自動化時除外。",
-                "Allowing GitHub Actions workflows to run without approval may allow unreviewed code written by Copilot to gain write access to your repository or access your GitHub Actions secrets.": "允許 GitHub Actions 工作流程未經審批即執行，可能會讓 Copilot 編寫的未經審查程式碼獲得儲存庫寫入許可權，或訪問您的 GitHub Actions 機密。",
+                "Actions workflows wait for approval from someone with write access before they run on Copilot's changes.": "針對 Copilot 更改執行的 Actions 工作流程，須先由具有寫入權限的使用者批准。",
+                "When Copilot pushes changes, require approval from a maintainer with write access before Actions workflows are run.": "當 Copilot 推送更改時，要求具有寫入權限的維護者批准後再執行 Actions 工作流程。",
+                "When Copilot pushes changes, require approval from a maintainer with write access before Actions workflows are run. When this policy is disabled, Actions workflows run automatically when Copilot pushes, except when the push comes from an automation that requires approval.": "當 Copilot 推送更改時，要求具有寫入權限的維護者批准後再執行 Actions 工作流程。停用此策略後，Copilot 推送時將自動執行 Actions 工作流程，但推送來自需要批准的自動化時除外。",
+                "Allowing GitHub Actions workflows to run without approval may allow unreviewed code written by Copilot to gain write access to your repository or access your GitHub Actions secrets.": "允許 GitHub Actions 工作流程未經審批即執行，可能會讓 Copilot 編寫的未經審查程式碼獲得儲存庫寫入權限，或存取您的 GitHub Actions 機密。",
 
         "Automations": "自動化",
             "Require approval for workflows on automation pull requests": "要求審批自動化提取要求的工作流程",
@@ -20361,7 +20361,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/copilot/coding_agent", () => 
             "CodeQL code scanning": "CodeQL 程式碼掃描",
                 "Use CodeQL to scan for security vulnerabilities.": "使用 CodeQL 掃描安全漏洞。",
             "Copilot code review": "Copilot 程式碼審查",
-                "Use Copilot code review to identify code quality issues.": "使用 Copilot 程式碼審查識別程式碼質量問題。",
+                "Use Copilot code review to identify code quality issues.": "使用 Copilot 程式碼審查識別程式碼品質問題。",
             "Secret scanning": "機密掃描",
                 "Scan for accidentally committed secrets and credentials.": "掃描意外提交的機密和憑證。",
             "Dependency vulnerability checks": "依賴漏洞檢查",
@@ -20369,9 +20369,9 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/copilot/coding_agent", () => 
 
         "Model Context Protocol (MCP)": "模型上下文協議（MCP）",
             "Custom allowlist for Copilot in the cloud": "雲端 Copilot 自訂白名單",
-            "Add items to the allowlist to enable Copilot in the cloud to access specific domains, IP addresses, or URLs.": "將條目加入白名單，以允許雲端 Copilot 訪問指定的網域、IP 地址或 URL。",
+            "Add items to the allowlist to enable Copilot in the cloud to access specific domains, IP addresses, or URLs.": "將條目加入白名單，以允許雲端 Copilot 存取指定的網域、IP 地址或 URL。",
             "Custom allowlist for Copilot code review": "Copilot 程式碼審查自訂白名單",
-            "Add items to the allowlist to enable Copilot code review to access specific domains, IP addresses, or URLs.": "將條目加入白名單，以允許 Copilot 程式碼審查訪問指定的網域、IP 地址或 URL。",
+            "Add items to the allowlist to enable Copilot code review to access specific domains, IP addresses, or URLs.": "將條目加入白名單，以允許 Copilot 程式碼審查存取指定的網域、IP 地址或 URL。",
             "Rule to add": "要新增的規則",
             "Supported agents": "支援的AI 代理",
             "With MCP, you can extend the capabilities of Copilot in the cloud and Copilot code review by connecting them to other tools and services. The": "藉助 MCP，您可以將雲端 Copilot 和 Copilot 程式碼審查連線到其他工具和服務，從而擴充套件它們的能力。",
@@ -20382,12 +20382,12 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/copilot/coding_agent", () => 
             "With MCP, you can extend the capabilities of": "藉助 MCP，您可以擴充套件",
             "by connecting it to other tools and services. The": "的能力，將其連線到其他工具和服務。",
             "MCP servers are enabled by default.": "MCP 伺服器預設啟用。",
-            "You can configure your own MCP servers by adding JSON configuration below. MCP servers can optionally access secrets defined in the repository's": "您可以在下方新增 JSON 設定來設定自己的 MCP 伺服器。MCP 伺服器可選擇訪問儲存庫的",
+            "You can configure your own MCP servers by adding JSON configuration below. MCP servers can optionally access secrets defined in the repository's": "您可以在下方新增 JSON 設定來設定自己的 MCP 伺服器。MCP 伺服器可選擇存取儲存庫的",
             "environment.": "環境中定義的機密。",
-            "You can configure your own MCP servers by adding JSON configuration below. MCP servers can optionally access secrets defined in the repository's .copilot environment.": "您可以在下方新增 JSON 設定來設定自己的 MCP 伺服器。MCP 伺服器可選擇訪問儲存庫 .copilot 環境中定義的機密。",
-            "You can configure your own MCP servers by adding JSON configuration below. MCP servers can optionally access secrets defined in the repository's .copilot environment. Learn more about configuring MCP servers.": "您可以在下方新增 JSON 設定來設定自己的 MCP 伺服器。MCP 伺服器可選擇訪問儲存庫 .copilot 環境中定義的機密。瞭解更多關於設定 MCP 伺服器的資訊。",
-            "You can configure your own MCP servers by adding JSON configuration below. MCP servers can optionally access secrets defined in the repository's copilot environment.": "您可以在下方新增 JSON 設定來設定自己的 MCP 伺服器。MCP 伺服器可選擇訪問儲存庫 copilot 環境中定義的機密。",
-            "You can configure your own MCP servers by adding JSON configuration below. MCP servers can optionally access secrets defined in the repository's copilot environment. Learn more about configuring MCP servers.": "您可以在下方新增 JSON 設定來設定自己的 MCP 伺服器。MCP 伺服器可選擇訪問儲存庫 copilot 環境中定義的機密。瞭解更多關於設定 MCP 伺服器的資訊。",
+            "You can configure your own MCP servers by adding JSON configuration below. MCP servers can optionally access secrets defined in the repository's .copilot environment.": "您可以在下方新增 JSON 設定來設定自己的 MCP 伺服器。MCP 伺服器可選擇存取儲存庫 .copilot 環境中定義的機密。",
+            "You can configure your own MCP servers by adding JSON configuration below. MCP servers can optionally access secrets defined in the repository's .copilot environment. Learn more about configuring MCP servers.": "您可以在下方新增 JSON 設定來設定自己的 MCP 伺服器。MCP 伺服器可選擇存取儲存庫 .copilot 環境中定義的機密。瞭解更多關於設定 MCP 伺服器的資訊。",
+            "You can configure your own MCP servers by adding JSON configuration below. MCP servers can optionally access secrets defined in the repository's copilot environment.": "您可以在下方新增 JSON 設定來設定自己的 MCP 伺服器。MCP 伺服器可選擇存取儲存庫 copilot 環境中定義的機密。",
+            "You can configure your own MCP servers by adding JSON configuration below. MCP servers can optionally access secrets defined in the repository's copilot environment. Learn more about configuring MCP servers.": "您可以在下方新增 JSON 設定來設定自己的 MCP 伺服器。MCP 伺服器可選擇存取儲存庫 copilot 環境中定義的機密。瞭解更多關於設定 MCP 伺服器的資訊。",
             "Learn more about configuring MCP servers.": "瞭解更多關於設定 MCP 伺服器的資訊。",
             "You can use MCP to extend the capabilities of Copilot cloud agent by connecting it to other tools and services.": "您可以使用 MCP 將 Copilot 雲端AI 代理連線到其他工具和服務，從而擴充套件其能力。",
             "You can use MCP to extend the capabilities of Copilot coding agent by connecting it to other tools and services. For information on how to write your JSON MCP configuration, see the": "您可以使用 MCP 通過將其連線到其他工具和服務，來擴充套件 Copilot 程式設計AI 代理的功能。有關如何編寫您的 JSON MCP 設定的詳細資訊，請參見",
@@ -20416,7 +20416,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/copilot/coding_agent", () => 
             "Copilot coding agent": "Copilot 程式設計AI 代理",
             "Copilot cloud agent": "Copilot 雲端AI 代理",
             "Copilot in the cloud": "雲端 Copilot",
-            "Settings · GitHub Copilot · Internet access": "設定 · GitHub Copilot · 訪問網際網路",
+            "Settings · GitHub Copilot · Internet access": "設定 · GitHub Copilot · 存取網際網路",
             "MCP servers": "MCP 伺服器",
         },
     },
@@ -20440,7 +20440,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/copilot/dreaming", () => ({ /
         "Dreaming proposes changes to files checked into your repository for review.": "夢境會對儲存庫中已納入版本控制的檔案提出更改建議，供審查。",
         "Dreaming runs only where repository Memory and other required policies and features are enabled. Session-based Dreams also require session upload.": "只有在啟用儲存庫記憶以及其他必需的策略和功能時，夢境才會執行。基於會話的夢境還需上傳會話。",
         "Learn more about Copilot Dreaming": "瞭解更多關於 Copilot 夢境",
-        "Repository Dreaming requires a Copilot Pro, Pro+ or Max plan.": "儲存庫夢境功能需要 Copilot Pro、Pro+ 或 Max 套餐。",
+        "Repository Dreaming requires a Copilot Pro, Pro+ or Max plan.": "儲存庫夢境功能需要 Copilot Pro、Pro+ 或 Max 方案。",
     },
     "title": {
         "static": {
@@ -20516,7 +20516,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/environments", () => ({ // �
                 "Configure reviewers, timers, and custom rules that must pass before deployments to this environment can proceed.": "設定審查者、計時器和自訂規則，在繼續部署到此環境之前必須通過這些規則。",
 
                 "Required reviewers": "所需的審查者",
-                    "Specify people or teams that may approve workflow runs when they access this environment.": "指定訪問此環境時可以批准工作流程執行的人員或團隊。",
+                    "Specify people or teams that may approve workflow runs when they access this environment.": "指定存取此環境時可以批准工作流程執行的人員或團隊。",
                         "Add up to": "最多新增",
                         "more": " ",
                         "reviewers": "位審查者",
@@ -20572,7 +20572,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/environments", () => ({ // �
                     // [/Deployment branch rule \"([^ ]+)\" removed./, "部署分支規則 “$1” 已刪除。",]
 
             "Environment secrets": "環境機密",
-                "Secrets are encrypted environment variables. They are accessible only by GitHub Actions in the context of this environment by using the": "機密是加密的環境變數。它們只能由 GitHub Actions 在這個環境中訪問",
+                "Secrets are encrypted environment variables. They are accessible only by GitHub Actions in the context of this environment by using the": "機密是加密的環境變數。它們只能由 GitHub Actions 在這個環境中存取",
                     "secret context": "機密上下文",
 
                 "Name": "名稱",
@@ -20596,7 +20596,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/environments", () => ({ // �
                         "secret": "機密",
 
             "Environment variables": "環境變數",
-                "Variables are used for non-sensitive configuration data. They are accessible only by GitHub Actions in the context of this environment by using the": "變數用於非敏感設定資料。它們只能由 GitHub Actions 在此環境中訪問",
+                "Variables are used for non-sensitive configuration data. They are accessible only by GitHub Actions in the context of this environment by using the": "變數用於非敏感設定資料。它們只能由 GitHub Actions 在此環境中存取",
                     "variable context": "變數上下文",
 
                 "This environment has no variables.": "該環境尚無變數。",
@@ -20681,7 +20681,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/codespaces", () => ({ // 儲�
             "Configuration File:": "設定檔案：",
             "Default Codespaces Configuration": "預設程式碼空間設定",
 
-            "Access and cost control": "訪問和成本控制",
+            "Access and cost control": "存取和成本控制",
             "Prebuild triggers": "預構建觸發器",
             "You can specify how often to prebuild your codespace based on changes to your repository or a schedule to manage Actions usage.": "您可以根據對儲存庫的更改或管理 Actions 使用的計劃來指定預構建程式碼空間的頻率。",
             "Learn about prebuild triggers": "瞭解預構建觸發器",
@@ -20712,7 +20712,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/codespaces", () => ({ // 儲�
 
             "Region availability": "區域可用性",
             "Reduce prebuild availability to only specific regions": "僅在特定區域提供預構建",
-                "By default, your prebuilt image will be available to all regions where codespaces are available and storage costs will apply for each region. You can adjust this to manage your storage usage.": "預設情況下，您的預構建映象將在所有提供程式碼空間的區域可用，並且每個區域都會產生儲存費用。您可以對此進行調整，以管理儲存空間的使用。",
+                "By default, your prebuilt image will be available to all regions where codespaces are available and storage costs will apply for each region. You can adjust this to manage your storage usage.": "預設情況下，您的預構建映像將在所有提供程式碼空間的區域可用，並且每個區域都會產生儲存費用。您可以對此進行調整，以管理儲存空間的使用。",
                 "Learn about region availability": "瞭解區域可用性",
                     "US East": "美國東部",
                     "US West": "美國西部",
@@ -20771,17 +20771,17 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/pages", () => ({ // 儲存庫
             "Upgrade or make this repository public to enable Pages": "升級或公開該儲存庫，以啟用 GitHub Pages",
             "GitHub Pages is designed to host your personal, organization, or project pages from a GitHub repository.": "GitHub Pages 旨在從 GitHub 儲存庫中託管您的個人、組織或專案頁面。",
             "Learn more about GitHub Pages": "瞭解更多關於 GitHub Pages 的資訊",
-            // 歸檔時 提醒
-            "This repository has been archived. The associated GitHub Pages site remains published but settings are read-only.": "該儲存庫已歸檔。相關的 GitHub Pages 網站仍然釋出，但設定是唯讀的。",
+            // 封存時 提醒
+            "This repository has been archived. The associated GitHub Pages site remains published but settings are read-only.": "該儲存庫已封存。相關的 GitHub Pages 網站仍然釋出，但設定是唯讀的。",
 
             // 已釋出時
-            "Your site is live at": "您的站點在",
+            "Your site is live at": "您的網站在",
                 "Last": "最近",
                 "deployed": "部署",
-            "Visit site": "訪問網站",
-            "Additional site options": "站點附加選項",
-            "Unpublish site": "取消站點發布",
-                "Unpublishing will remove this GitHub Pages site and prevent it from being served, but it will not prevent it from being rebuilt. To completely disable the site, remove the GitHub Actions workflow that builds the page.": "取消釋出將移除此 GitHub Pages 站點並停止提供訪問，但不會阻止重新構建。若要徹底停用此站點，請移除用於構建頁面的 GitHub Actions 工作流程。",
+            "Visit site": "造訪網站",
+            "Additional site options": "網站附加選項",
+            "Unpublish site": "取消網站發布",
+                "Unpublishing will remove this GitHub Pages site and prevent it from being served, but it will not prevent it from being rebuilt. To completely disable the site, remove the GitHub Actions workflow that builds the page.": "取消釋出將移除此 GitHub Pages 網站並停止提供存取，但不會阻止重新構建。若要徹底停用此網站，請移除用於構建頁面的 GitHub Actions 工作流程。",
                 // 頂部提醒
                     "GitHub Pages unpublished.": "GitHub  Pages 未釋出。",
 
@@ -20803,10 +20803,10 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/pages", () => ({ // 儲存庫
 
                 "Configure": "設定",
 
-                "Workflow details will appear here once your site has been deployed.": "部署站點後，工作流程詳細資訊將顯示在此處。",
+                "Workflow details will appear here once your site has been deployed.": "部署網站後，工作流程詳細資訊將顯示在此處。",
                 "View workflow runs.": "檢視工作流程執行情況。",
 
-                "Your site was last deployed to the": "您的站點上次部署到",
+                "Your site was last deployed to the": "您的網站上次部署到",
                 "environment by the": "環境，由",
                 "pages build and deployment": "頁面構建和部署",
                 "workflow.": "工作流程。",
@@ -20816,9 +20816,9 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/pages", () => ({ // 儲存庫
             "Branch": "分支",
                 // 停用時
                 "GitHub Pages is currently disabled. Select a source below to enable GitHub Pages for this repository.": "GitHub Pages 目前已被停用。在下面選擇一個源，為該儲存庫啟用 GitHub Pages。",
-                "GitHub Pages is currently disabled. You must first add content to your repository before you can publish a GitHub Pages site.": "GitHub Pages 目前已被停用。您必須先將內容新增到您的儲存庫，然後才能釋出 GitHub Pages 站點。",
+                "GitHub Pages is currently disabled. You must first add content to your repository before you can publish a GitHub Pages site.": "GitHub Pages 目前已被停用。您必須先將內容新增到您的儲存庫，然後才能釋出 GitHub Pages 網站。",
                 // 啟用時
-                "Your GitHub Pages site is currently being built from the": "您的 GitHub Pages 站點，目前正建立於",
+                "Your GitHub Pages site is currently being built from the": "您的 GitHub Pages 網站，目前正建立於",
                 "folder in the": "目錄在",
                 "branch.": "分支。",
                 "Learn more about configuring the publishing source for your site": "瞭解更多關於設定網站釋出源的資訊",
@@ -20832,10 +20832,10 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/pages", () => ({ // 儲存庫
 
                 "Learn how to": "瞭解如何",
                 "add a Jekyll theme": "新增 Jekyll 主題",
-                "to your site.": "到您的站點。",
+                "to your site.": "到您的網站。",
 
             "Custom domain": "自訂域",
-                "Custom domains allow you to serve your site from a domain other than": "自訂域允許您從其他域為您的站點提供服務，而不是",
+                "Custom domains allow you to serve your site from a domain other than": "自訂域允許您從其他域為您的網站提供服務，而不是",
                 "Learn more about configuring custom domains": "瞭解更多關於設定自訂域的資訊",
                     "Remove": "移除",
                     "Check again": "再檢查一次",
@@ -20864,20 +20864,20 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/pages", () => ({ // 儲存庫
                     "— Unavailable for your site because your domain is not properly configured to support HTTPS (": "— 您的網站不可用，因為您的域未正確設定為支援 HTTPS (",
                     "— Unavailable for your site because a certificate has not yet been issued for your domain (": "— 您的網站不可用，因為您的域尚未頒發證書 (",
                     "Troubleshooting custom domains": "自訂域故障排除",
-                    "— Required for your site because you are using the default domain (": "— 此站點必須啟用 HTTPS，因為正在使用預設域 (",
+                    "— Required for your site because you are using the default domain (": "— 此網站必須啟用 HTTPS，因為正在使用預設域 (",
 
-                    "HTTPS provides a layer of encryption that prevents others from snooping on or tampering with traffic to your site.": "HTTPS 提供了一層加密，防止他人窺探或篡改您站點的流量。",
-                    "When HTTPS is enforced, your site will only be served over HTTPS.": "當開啟強制 HTTPS 時，您的站點將只通過 HTTPS 提供服務。",
-                    "Learn more about securing your GitHub Pages site with HTTPS": "瞭解更多關於使用 HTTPS 保護 GitHub Pages 站點安全的資訊",
+                    "HTTPS provides a layer of encryption that prevents others from snooping on or tampering with traffic to your site.": "HTTPS 提供了一層加密，防止他人窺探或篡改您網站的流量。",
+                    "When HTTPS is enforced, your site will only be served over HTTPS.": "當開啟強制 HTTPS 時，您的網站將只通過 HTTPS 提供服務。",
+                    "Learn more about securing your GitHub Pages site with HTTPS": "瞭解更多關於使用 HTTPS 保護 GitHub Pages 網站安全的資訊",
 
             "Visibility": "可見性",
                 "GitHub Enterprise": "GitHub 企業版",
-                "With a GitHub Enterprise account, you can restrict access to your GitHub Pages site by publishing it privately. You can use privately published sites to share your internal documentation or knowledge base with members of your enterprise. You can try GitHub Enterprise risk-free for 30 days.": "使用 GitHub 企業版帳戶，您可以通過私下發布來限制對 GitHub Pages 站點的訪問。您可以使用私下發布的站點與企業成員共享您的內部文件或知識庫。 您可以免費試用 GitHub 企業版 30 天。",
-                //"With a GitHub Enterprise account, you can restrict access to your GitHub Pages site by publishing it privately. You can use privately published sites to share your internal documentation or knowledge base with members of your enterprise.": "使用 GitHub 企業版帳戶，您可以通過私下發布來限制對 GitHub Pages 站點的訪問。您可以使用私下發布的站點與企業成員共享您的內部文件或知識庫。",
+                "With a GitHub Enterprise account, you can restrict access to your GitHub Pages site by publishing it privately. You can use privately published sites to share your internal documentation or knowledge base with members of your enterprise. You can try GitHub Enterprise risk-free for 30 days.": "使用 GitHub 企業版帳戶，您可以通過私下發布來限制對 GitHub Pages 網站的存取。您可以使用私下發布的網站與企業成員共享您的內部文件或知識庫。 您可以免費試用 GitHub 企業版 30 天。",
+                //"With a GitHub Enterprise account, you can restrict access to your GitHub Pages site by publishing it privately. You can use privately published sites to share your internal documentation or knowledge base with members of your enterprise.": "使用 GitHub 企業版帳戶，您可以通過私下發布來限制對 GitHub Pages 網站的存取。您可以使用私下發布的網站與企業成員共享您的內部文件或知識庫。",
                 "Try GitHub Enterprise": "試用 GitHub 企業版",
                 "Try GitHub Enterprise risk-free for 30 days": "免費無風險試用 GitHub 企業版 30 天",
                 "Start free for 30 days": "免費試用 30 天",
-                "Learn more about the visibility of your GitHub Pages site.": "瞭解更多關於 GitHub Pages 站點可見性的資訊。",
+                "Learn more about the visibility of your GitHub Pages site.": "瞭解更多關於 GitHub Pages 網站可見性的資訊。",
 
     },
     "regexp": [ // 正規表示式翻譯
@@ -20908,7 +20908,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/security_analysis", () => ({ 
             "View CodeQL workflow": "檢視 CodeQL 工作流程",
             "Advanced setup": "進階設定",
             "Block pushes that contain": "阻止包含以下內容的推送：",
-            "Continuously monitor this repository to prevent secret exposures and protect credentials. GitHub will always send alerts to partners for detected secrets in public repositories.": "持續監控此儲存庫，防止機密洩露並保護憑證。對於在公共儲存庫中檢測到的機密，GitHub 始終會向合作伙伴傳送警報。",
+            "Continuously monitor this repository to prevent secret exposures and protect credentials. GitHub will always send alerts to partners for detected secrets in public repositories.": "持續監控此儲存庫，防止機密洩露並保護憑證。對於在公開儲存庫中檢測到的機密，GitHub 始終會向合作伙伴傳送警報。",
             "Agentic autofix": "AI 代理自動修復",
                 "Assign code scanning alerts to Copilot to create a fix and open a pull request. This feature consumes AI credits.": "將程式碼掃描警報分配給 Copilot，以建立修復並提交提取要求。此功能會消耗 AI 點數。",
             "AI Scan": "AI 掃描",
@@ -20937,7 +20937,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/security_analysis", () => ({ 
                 "Identify and understand your project's dependencies.": "識別並瞭解專案的依賴項。",
                 "Understand the packages this repository depends on and secure its": "瞭解此儲存庫依賴的套件，並保護其",
                 "software supply chain": "軟體供應鏈",
-            "Advanced Security features help keep your repository secure and updated. By enabling these features, you're granting us permission to perform read-only analysis on your repository. Unarchive your repository to access additional features.": "高階安全功能有助於保護您的儲存庫安全並及時更新。啟用這些功能，即表示您授權我們對您的程式碼庫執行唯讀分析。請解除儲存庫的歸檔狀態以使用更多功能。", // 歸檔儲存庫
+            "Advanced Security features help keep your repository secure and updated. By enabling these features, you're granting us permission to perform read-only analysis on your repository. Unarchive your repository to access additional features.": "高階安全功能有助於保護您的儲存庫安全並及時更新。啟用這些功能，即表示您授權我們對您的程式碼庫執行唯讀分析。請解除儲存庫的封存狀態以使用更多功能。", // 封存儲存庫
             "Advanced Security features help keep your repository secure and updated. By enabling these features, you're granting us permission to perform read-only analysis on your repository.": "高階安全功能有助於保護您的儲存庫安全並保持更新。啟用這些功能，即表示您授權我們對您的儲存庫執行唯讀分析。",
 
             "Private vulnerability reporting": "私下漏洞報告",
@@ -21046,7 +21046,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/security_analysis", () => ({ 
                                 "CodeQL will automatically find the best configuration for your repository.": "CodeQL 將自動給您的儲存庫找到最佳設定。",
                                 // "Languages detected in this repository are not compatible with this setup type at this time. Use the advanced setup instead.": "目前，該儲存庫中檢測到的語言與該設定型別不相容。請使用進階設定。",
                             "Advanced": "高階",
-                                "Customize your CodeQL configuration via a YAML file checked into the repository.": "通過儲存庫中的 YAML 檔案定製您的 CodeQL 設定。",
+                                "Customize your CodeQL configuration via a YAML file checked into the repository.": "通過儲存庫中的 YAML 檔案自訂您的 CodeQL 設定。",
                             // "Not supported": "不支援",
                             // "Languages on this repository are not compatible with this feature. Learn more about": "該儲存庫上的語言與此功能不相容。瞭解更多關於",
                             // "supported languages and frameworks": "所支援的語言和框架",
@@ -21128,7 +21128,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/security_analysis", () => ({ 
                 "Code Scanning alert severity settings saved.": "程式碼掃描警報嚴重性設定已儲存。",
 
             "Secret Protection": "機密保護",
-                "GitHub will always send alerts to partners for detected secrets in public repositories.": "GitHub 會始終向合作伙伴傳送檢測到公共儲存庫中機密的警報。",
+                "GitHub will always send alerts to partners for detected secrets in public repositories.": "GitHub 會始終向合作伙伴傳送檢測到公開儲存庫中機密的警報。",
                 "Learn more about partner patterns": "瞭解更多關於合作伙伴模式的資訊",
 
                 // 開啟對話方塊
@@ -21143,15 +21143,15 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/security_analysis", () => ({ 
                     "supported secrets": "支援的機密",
 
             // 組織儲存庫
-                "Access to alerts": "訪問警報",
-                "Admins, users, and teams in the list below have permission to view and manage code scanning, Dependabot, or secret scanning alerts. These users may be notified when a new vulnerability is found in one of this repository's dependencies and when a secret or key is checked in. They will also see additional details when viewing Dependabot security updates. Individuals can manage how they receive these alerts in their": "以下列表中的管理員、使用者和團隊有許可權檢視和管理程式碼掃描、Dependabot 或機密掃描警報。當在此儲存庫的依賴項之一中發現新的漏洞，以及當機密或權杖被嵌入時，可能會通知這些使用者。在檢視 Dependabot 安全更新時，他們還會看到其他詳細資訊。使用者可以管理他們如何接收這些警報，在他們的",
+                "Access to alerts": "存取警報",
+                "Admins, users, and teams in the list below have permission to view and manage code scanning, Dependabot, or secret scanning alerts. These users may be notified when a new vulnerability is found in one of this repository's dependencies and when a secret or key is checked in. They will also see additional details when viewing Dependabot security updates. Individuals can manage how they receive these alerts in their": "以下列表中的管理員、使用者和團隊有權限檢視和管理程式碼掃描、Dependabot 或機密掃描警報。當在此儲存庫的依賴項之一中發現新的漏洞，以及當機密或權杖被嵌入時，可能會通知這些使用者。在檢視 Dependabot 安全更新時，他們還會看到其他詳細資訊。使用者可以管理他們如何接收這些警報，在他們的",
                 "notification settings": "通知設定",
 
-                "Choose the people or teams you would like to grant access": "選擇您希望授予訪問許可權的人員或團隊",
+                "Choose the people or teams you would like to grant access": "選擇您希望授予存取權限的人員或團隊",
                     "Search for people or teams": "搜尋人員或團隊",
                         "You have reached the maximum number of people and teams you can add.": "您已達到可新增的人員和團隊數量上限。",
                         "Remove one or more to continue adding others.": "請移除一個或多個以繼續新增其他成員。",
-                "People and teams with access": "擁有訪問許可權的人員和團隊",
+                "People and teams with access": "擁有存取權限的人員和團隊",
                 "Organization administrators, repository administrators, and teams with the security manager role": "具有安全管理員角色的組織管理員、儲存庫管理員和團隊",
                 "These members always see code scanning, Dependabot, and secret scanning alerts.": "這些成員始終能夠檢視程式碼掃描、Dependabot 和機密掃描警報。",
 
@@ -21177,7 +21177,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/keys", () => ({ // 儲存庫�
             "We recommend using": "我們建議使用",
             "instead for fine grained control over repositories and": "來對儲存庫進行細粒度控制並",
             "enhanced security": "增強安全性",
-            "use an SSH key to grant readonly or write access to a single repository. They are not protected by a passphrase and can be a security risk if your server is compromised. If you have a complex project or want more fine-grain control over permissions, consider using": "使用 SSH 金鑰授予對單個儲存庫的唯讀或寫入訪問許可權。它們不受密碼保護，如果您的伺服器受到威脅，則可能存在安全風險。如果您的專案很複雜或想要更精細地控制權限，請考慮使用",
+            "use an SSH key to grant readonly or write access to a single repository. They are not protected by a passphrase and can be a security risk if your server is compromised. If you have a complex project or want more fine-grain control over permissions, consider using": "使用 SSH 金鑰授予對單個儲存庫的唯讀或寫入存取權限。它們不受密碼保護，如果您的伺服器受到威脅，則可能存在安全風險。如果您的專案很複雜或想要更精細地控制權限，請考慮使用",
             "instead.": "。",
             "Add deploy key": "新增部署金鑰",
             "There are no deploy keys for this repository": "此儲存庫暫無部署金鑰",
@@ -21185,8 +21185,8 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/keys", () => ({ // 儲存庫�
             "guide on deploy keys": "部署金鑰指南",
             "to learn more.": "瞭解更多。",
             "Last used within the last week": "最後一次使用是最近 1 周之內",
-            "— Read/write": "— 讀取和寫入許可權",
-            "— Read": "— 讀取許可權",
+            "— Read/write": "— 讀取和寫入權限",
+            "— Read": "— 讀取權限",
 
             // 金鑰刪除對話方塊
             "Are you sure you want to delete this SSH key?": "您確定要刪除此 SSH 金鑰嗎？",
@@ -21203,11 +21203,11 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/keys", () => ({ // 儲存庫�
             "/ Add new": "/ 新添",
             "Title": "標題",
             "Key": "金鑰",
-            "Allow write access": "允許寫訪問",
+            "Allow write access": "允許寫存取",
             "Can this key be used to": "該金鑰允許",
             "push": "推送",
             "Begins with": "以",
-            "to this repository? Deploy keys always have pull access.": "到這個儲存庫？部署金鑰始終具有拉取訪問許可權。",
+            "to this repository? Deploy keys always have pull access.": "到這個儲存庫？部署金鑰始終具有拉取存取權限。",
             "Add key": "新增金鑰",
             // 頂部提醒
             "Key is invalid. You must supply a key in OpenSSH public key format": "金鑰無效。您必須提供 OpenSSH 公鑰格式的金鑰",
@@ -21236,18 +21236,18 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/secrets", () => ({ // 儲存�
             "Agents secrets and variables": "AI 代理機密和變數",
             "Agents secrets": "AI 代理機密",
             "New secret": "建立機密",
-                "Anyone with collaborator access to this repository can use these secrets and variables for the Copilot cloud agent.": "任何擁有此儲存庫協作者許可權的人都可以將這些機密和變數用於 Copilot 雲端AI 代理。",
+                "Anyone with collaborator access to this repository can use these secrets and variables for the Copilot cloud agent.": "任何擁有此儲存庫協作者權限的人都可以將這些機密和變數用於 Copilot 雲端AI 代理。",
             "New repository secret": "建立儲存庫機密",
             "Secrets and variables allow you to manage reusable configuration data. Secrets are": "機密和變數允許您管理可重複使用的設定資料。機密是",
             "encrypted": "被加密",
             "and are used for sensitive data.": "並用于敏感資料。",
             "Learn more about encrypted secrets": "瞭解更多關於加密機密的資訊",
-            ". Variables are shown as plain text and are used for": "。變數顯示為純文本，用於",
+            ". Variables are shown as plain text and are used for": "。變數顯示為純文字，用於",
             "non-sensitive": "不敏感",
             "data.": "資料。",
             "Learn more about variables": "瞭解更多關於變數的資訊",
 
-            "Anyone with collaborator access to this repository can use these secrets and variables for actions. They are not passed to workflows that are triggered by a pull request from a fork.": "任何有協作者許可權的人都可以將這些機密和變數用於 Actions。它們不會被傳遞到由Fork的提取要求觸發的工作流程中。",
+            "Anyone with collaborator access to this repository can use these secrets and variables for actions. They are not passed to workflows that are triggered by a pull request from a fork.": "任何有協作者權限的人都可以將這些機密和變數用於 Actions。它們不會被傳遞到由Fork的提取要求觸發的工作流程中。",
 
             "Secrets": "機密",
             "Variables": "變數",
@@ -21271,8 +21271,8 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/secrets", () => ({ // 儲存�
             "Secrets can also be created at the organization level and authorized for use in this repository.": "機密也可以在組織層面上建立，並授權在這個儲存庫中使用。",
             "Organization secrets": "組織機密",
             "Manage organization secrets": "管理組織機密",
-            "Organization secrets can only be used by public repositories on your plan.": "組織機密只能由您計劃中的公共儲存庫使用。",
-            "If you would like to use organization secrets in a private repository, you will need to upgrade your plan.": "如果您想在私有儲存庫中使用組織機密，則需要升級您的計劃。",
+            "Organization secrets can only be used by public repositories on your plan.": "組織機密只能由您計劃中的公開儲存庫使用。",
+            "If you would like to use organization secrets in a private repository, you will need to upgrade your plan.": "如果您想在私人儲存庫中使用組織機密，則需要升級您的計劃。",
 
             // 刪除機密對話方塊
             "Delete secret": "刪除機密",
@@ -21314,7 +21314,7 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/secrets", () => ({ // 儲存�
         // 建立儲存庫變數 /<user-name>/<repo-name>/settings/variables/actions/new
             "Actions variables": "Actions 變數",
             "/ New variable": "/ 建立變數",
-            "Note: Variable values are exposed as plain text. If you need to encrypt and mask sensitive information,": "注意：變數值是以純文本形式暴露的。如果您需要對敏感資訊進行加密和遮蔽，請使用",
+            "Note: Variable values are exposed as plain text. If you need to encrypt and mask sensitive information,": "注意：變數值是以純文字形式暴露的。如果您需要對敏感資訊進行加密和遮蔽，請使用",
             "create a secret": "建立機密",
             "instead.": "代替。",
 
@@ -21346,9 +21346,9 @@ defineI18nPage(I18N["zh-TW"], "repository/settings/secrets", () => ({ // 儲存�
             "Secrets are credentials that are": "機密是憑證",
             ". Anyone with": "。任何對此儲存庫具有",
             "collaborator": "協作者",
-            "access to this repository can use these secrets for Dependabot.": "訪問許可權的人可以將這些機密用於 Dependabot。",
+            "access to this repository can use these secrets for Dependabot.": "存取權限的人可以將這些機密用於 Dependabot。",
             "Secrets are not passed to forks.": "機密不會傳遞給Fork。",
-            "Encrypted secrets allow you to store private access tokens so that Dependabot can update dependencies from private registries.": "加密的機密允許您儲存私有訪問權杖，以便 Dependabot 可以從私有登入檔更新依賴項。",
+            "Encrypted secrets allow you to store private access tokens so that Dependabot can update dependencies from private registries.": "加密的機密允許您儲存私有存取權杖，以便 Dependabot 可以從私有登入檔更新依賴項。",
 
             // 組織儲存庫
             "No organization secrets have been authorized for this repository.": "該儲存庫暫無授權任何組織機密。",
@@ -21479,7 +21479,7 @@ defineI18nPage(I18N["zh-TW"], "repository/transfer", () => ({ // 轉讓儲存庫
         // 轉讓儲存庫 /<user-name>/<repo-name>/transfer
             "Transfer this repository to another user or to an organization where you have the ability to create repositories.": "將該儲存庫轉讓給另一位使用者或一個您可以建立儲存庫的組織。",
             "Required fields are marked with an asterisk (*).": "帶星號 (*) 的為必填項。",
-            "To understand admin access, teams, issue assignments, and redirects after a repository is transferred, see": "要了解儲存庫轉移後的管理員訪問許可權、團隊、議題分配和重定向，請參閱",
+            "To understand admin access, teams, issue assignments, and redirects after a repository is transferred, see": "要了解儲存庫轉移後的管理員存取權限、團隊、議題分配和重新導向，請參閱",
             "Transferring a repository": "轉讓儲存庫",
             "in GitHub Help.": "在 GitHub 幫助中。",
             "Transferring may be delayed until the new owner approves the transfer.": "轉讓可能會延遲，直到新所有者批准轉讓。",
@@ -21499,11 +21499,11 @@ defineI18nPage(I18N["zh-TW"], "repository/transfer", () => ({ // 轉讓儲存庫
                 "Your new repository will be created as": "您的新儲存庫將被建立為",
                 "New repository name must not be blank": "新儲存庫名稱不能為空",
 
-            // 私有儲存庫轉讓
+            // 私人儲存庫轉讓
                 "If": "如果",
                 "username": "使用者名稱",
                 "is using": "使用",
-                "and accepts the transfer, they will lose access to private repository features:": "並接受轉移，他們將失去對私有儲存庫功能的訪問：",
+                "and accepts the transfer, they will lose access to private repository features:": "並接受轉移，他們將失去對私人儲存庫功能的存取：",
                 "Code owners": "程式碼擁有者",
                 "Any existing": "任何已存在的",
                 "wikis": "WiKi",
@@ -21511,7 +21511,7 @@ defineI18nPage(I18N["zh-TW"], "repository/transfer", () => ({ // 轉讓儲存庫
                 "Forks": "Fork",
                 "on the": "在",
                 "Insights": "洞察",
-                "tab": "標籤頁",
+                "tab": "分頁",
                 "Draft": "草案",
                 "PRs": "提取要求",
                 "Multiple assignees": "多個受理人",
@@ -21522,7 +21522,7 @@ defineI18nPage(I18N["zh-TW"], "repository/transfer", () => ({ // 轉讓儲存庫
 
                 "can": "可",
                 "upgrade": "升級",
-                "their plan before accepting the transfer to avoid losing access.": "他們的計劃在接受轉讓之前，以避免失去訪問權。",
+                "their plan before accepting the transfer to avoid losing access.": "他們的計劃在接受轉讓之前，以避免失去存取權。",
 
             "Individual users, teams, and apps will be removed from the following options:": "個人使用者、團隊和應用將從以下選項中刪除：",
                 "Repository ruleset bypassers": "儲存庫規則旁路設定",
@@ -21560,7 +21560,7 @@ defineI18nPage(I18N["zh-TW"], "repository/codespaces", () => ({ // 儲存庫 - �
                     "secret management": "機密管理",
                     "port forwarding": "埠轉發",
                 "Develop locally": "在本地開發",
-                    "Access codespaces from within": "從內部訪問程式碼空間，使用",
+                    "Access codespaces from within": "從內部存取程式碼空間，使用",
 
             "Go to docs": "轉到文件",
             // [/Create codespace on ([^ ]+)/, "在 $1 上建立程式碼空間"],
@@ -21583,7 +21583,7 @@ defineI18nPage(I18N["zh-TW"], "repository/codespaces", () => ({ // 儲存庫 - �
                     "Checking branch status": "檢查分支情況",
                     "Create branch": "建立分支",
                 "Export changes to a fork": "將更改匯出到Fork",
-                    "You do not have write access to this codespace's repository. This will create a new fork of the repository at": "您沒有對此程式碼空間的儲存庫的寫訪問許可權。這將建立一個新的儲存庫分支在",
+                    "You do not have write access to this codespace's repository. This will create a new fork of the repository at": "您沒有對此程式碼空間的儲存庫的寫存取權限。這將建立一個新的儲存庫分支在",
                     ", reassign your codespace to that fork, and export your changes to a new branch.": "，將程式碼空間重新分配給該Fork，並將更改匯出到新分支。",
                     "Create fork": "建立Fork",
                 "Change machine type": "修改機器型別",
@@ -21659,7 +21659,7 @@ defineI18nPage(I18N["zh-TW"], "homepage", () => ({ // 未登入的首頁
         "with you": "始於您",
 
         // 頂部橫幅及註冊
-        "Enter your email": "輸入您的郵箱",
+        "Enter your email": "輸入您的電子郵件信箱",
         "Sign up for GitHub": "註冊 GitHub",
         "Download GitHub Copilot app": "下載 GitHub Copilot 應用",
         "Try GitHub Copilot free": "免費試用 GitHub Copilot",
@@ -21702,7 +21702,7 @@ defineI18nPage(I18N["zh-TW"], "homepage", () => ({ // 未登入的首頁
                 "Read customer story": "閱讀客戶故事",
 
             "2025 Gartner® Magic Quadrant™ for AI Code Assistants": "2025 Gartner® AI 程式碼助手魔力象限™",
-                "Read industry report": "閱讀行業報告",
+                "Read industry report": "閱讀產業報告",
 
         "Automate your path to production": "自動化通往生產的路徑",
             "Ship faster with secure, reliable CI/CD.": "使用安全可靠的 CI/CD，更快交付。",
@@ -21714,7 +21714,7 @@ defineI18nPage(I18N["zh-TW"], "homepage", () => ({ // 未登入的首頁
 
             "Keep momentum on the go": "隨時隨地保持開發節奏",
             "Manage projects and assign tasks to Copilot, all from your mobile device.": "在手機上就能管理專案、給 Copilot 派任務。",
-            "Explore GitHub Mobile": "探索 GitHub 移動端",
+            "Explore GitHub Mobile": "探索 GitHub 行動裝置",
 
             "Shape your toolchain": "塑造您的工具鏈",
             "Extend your stack with apps, actions, and AI models.": "通過應用、Actions 和 AI 模型擴充套件您的技術棧。",
@@ -21775,9 +21775,9 @@ defineI18nPage(I18N["zh-TW"], "homepage", () => ({ // 未登入的首頁
 
         // 客戶案例
         "From startups to enterprises,": "從初創公司到大型企業，",
-            "GitHub scales with teams of any size in any industry.": "GitHub 能適配任何規模、任何行業的團隊。",
+            "GitHub scales with teams of any size in any industry.": "GitHub 能適配任何規模、任何產業的團隊。",
 
-            "By industry": "按行業",
+            "By industry": "按產業",
                 "Technology": "技術",
                 "Figma streamlines development and strengthens security": "Figma 簡化開發並增強安全性",
                 "Automotive": "汽車",
@@ -21786,10 +21786,10 @@ defineI18nPage(I18N["zh-TW"], "homepage", () => ({ // 未登入的首頁
 
             "By size": "規模",
                 "Buffer enhances collaboration and control with GitHub Team": "Buffer 通過 GitHub 團隊 提升協作與控制力",
-                "Accenture customizes GitHub Copilot for its 12,000 developers": "埃森哲為其 12,000 名開發者定製 GitHub Copilot",
+                "Accenture customizes GitHub Copilot for its 12,000 developers": "埃森哲為其 12,000 名開發者自訂 GitHub Copilot",
                 "Philips reduces infrastructure costs by 80%": "飛利浦將基礎設施成本降低 80%",
 
-            "By use case": "按使用場景",
+            "By use case": "按使用情境",
                 "TELUS saves $16.9M with GitHub": "TELUS 使用 GitHub 節省 1690 萬美元",
                 "Automation": "自動化",
                 "Fullstory automates DevSecOps at scale with GitHub": "Fullstory 使用 GitHub 大規模自動化 DevSecOps",
@@ -21811,10 +21811,10 @@ defineI18nPage(I18N["zh-TW"], "homepage", () => ({ // 未登入的首頁
         "More ways to use GitHub": "更多使用 GitHub 的方式",
             "CI/CD and automation": "CI/CD 與自動化",
                 "Explore Actions": "探索 Actions",
-            "Quality analysis, fixes, and enforcement": "質量分析、修復與強制執行",
-                "Explore Code Quality": "探索程式碼質量",
+            "Quality analysis, fixes, and enforcement": "品質分析、修復與強制執行",
+                "Explore Code Quality": "探索程式碼品質",
             "Code Security": "程式碼安全",
-                "Vulnerability detection and response": "漏洞檢測與響應",
+                "Vulnerability detection and response": "漏洞檢測與回應",
                 "Explore Code Security": "探索程式碼安全",
             "Secret Protection": "機密保護",
                 "Secret scanning and leak prevention": "機密掃描與防洩露",
@@ -21867,7 +21867,7 @@ defineI18nPage(I18N["zh-TW"], "homepage", () => ({ // 未登入的首頁
             "Compare GitHub": "比較 GitHub",
             "GitHub": "GitHub",
             "Actions": "Actions",
-            "Code Quality": "程式碼質量",
+            "Code Quality": "程式碼品質",
             "Copilot": "GitHub Copilot",
             "Codespaces": "程式碼空間",
             "Code Security": "程式碼安全",
@@ -21935,7 +21935,7 @@ defineI18nPage(I18N["zh-TW"], "session-authentication", () => ({ // 登入頁 �
 
             "Sign in to GitHub": "登入 GitHub",
             "Sign in to": "登入",
-            "Signed in as": "登入身份為",
+            "Signed in as": "登入身分為",
             "to continue to": "繼續登入",
             "Username or email address": "使用者名稱或電子郵件信箱",
             "Password": "密碼",
@@ -21963,7 +21963,7 @@ defineI18nPage(I18N["zh-TW"], "session-authentication", () => ({ // 登入頁 �
 
             // 驗證狀態提醒
             "Incorrect username or password.": "使用者名稱或密碼不正確。",
-            "Recovery code authentication failed.": "恢復碼身份驗證失敗。",
+            "Recovery code authentication failed.": "復原碼身分驗證失敗。",
 
         // 裝置授權啟用 https://github.com/login/device
             "Device Activation": "裝置啟用",
@@ -21974,14 +21974,14 @@ defineI18nPage(I18N["zh-TW"], "session-authentication", () => ({ // 登入頁 �
         // 裝置授權第2頁面 https://github.com/login/device/confirmation
             // [/Authorize/, "授權"],
             "This authorization was requested from": "此授權請求來自",
-            "Make sure you trust this device as it will get access to your account.": "請確保您信任該裝置，因為它可以訪問您的帳戶。",
-            "wants to access your": "希望訪問您的",
+            "Make sure you trust this device as it will get access to your account.": "請確保您信任該裝置，因為它可以存取您的帳戶。",
+            "wants to access your": "希望存取您的",
             "account": "帳戶",
-            "Organization access": "組織訪問",
+            "Organization access": "組織存取",
             "Requested from": "請求自",
 
             "Owned & operated by GitHub": "由 GitHub 擁有和運營",
-            "Created": "創建於",
+            "Created": "建立於",
             "More than 1K": "超過1K",
             "GitHub users": "GitHub 使用者",
             "Learn more about OAuth": "瞭解更多關於 OAuth 的資訊",
@@ -22007,19 +22007,19 @@ defineI18nPage(I18N["zh-TW"], "session-authentication", () => ({ // 登入頁 �
                 "Re-send the authentication code": "重新發送驗證碼",
                 "Try GitHub Mobile for simplified device verification": "嘗試 GitHub Mobile 的簡化裝置驗證",
             "If you'd like to require verification on every sign in, consider enabling": "如果您想在每次登入時都要求進行驗證，請考慮在您的帳戶上啟用",
-                "two-factor authentication": "雙因素身份驗證",
+                "two-factor authentication": "雙重身分驗證",
                 "on your account.": "。",
             // 黃色橫幅
             "Incorrect verification code provided.": "提供的驗證碼錯誤。",
 
-        // 雙因素身份驗證登入 https://github.com/sessions/two-factor/app
+        // 雙重身分驗證登入 https://github.com/sessions/two-factor/app
             // "Learn more": "瞭解更多",
             // "Learn more.": "瞭解更多。",
             "Confirm password to continue": "確認密碼以繼續",
             "Confirm password": "確認密碼",
             "Tip:": "提示：",
 
-            "Two-factor authentication": "雙因素身份驗證",
+            "Two-factor authentication": "雙重身分驗證",
             "Authentication code": "驗證碼",
                 "More information about Authentication Codes": "更多關於驗證碼的資訊",
             //"Signing in…": "登入中…",
@@ -22027,7 +22027,7 @@ defineI18nPage(I18N["zh-TW"], "session-authentication", () => ({ // 登入頁 �
             "Verify": "驗證",
                 "Verifying": "驗證中",
                 "Verifying…": "驗證中…",
-            "Open the two-factor authenticator (TOTP) app on your mobile device to view your authentication code.": "開啟您的移動裝置上的 “雙因素身份驗證器” 應用（TOTP），以檢視您的身份驗證碼。",
+            "Open the two-factor authenticator (TOTP) app on your mobile device to view your authentication code.": "開啟您的移動裝置上的 “雙重身分驗證器” 應用（TOTP），以檢視您的身分驗證碼。",
 
             "Use this method for future logins": "今後的登入中使用此方法",
                 "Future logins on this device will prompt you to use": "今後在該裝置上的登入將提示您使用",
@@ -22036,28 +22036,28 @@ defineI18nPage(I18N["zh-TW"], "session-authentication", () => ({ // 登入頁 �
 
             "Having problems?": "有問題嗎？",
                 "Use your passkey": "使用您的通行金鑰",
-                "Authenticate with GitHub Mobile": "使用 GitHub Mobile 進行身份驗證",
-                "Use a recovery code or begin 2FA account recovery": "使用恢復碼或開始 2FA 帳戶恢復",
+                "Authenticate with GitHub Mobile": "使用 GitHub Mobile 進行身分驗證",
+                "Use a recovery code or begin 2FA account recovery": "使用復原碼或開始 2FA 帳戶恢復",
 
         // https://github.com/sessions/two-factor/mobile
-            "We sent you a sign-in request on your GitHub Mobile app. Approve the request to verify your identity.": "我們向您的 GitHub Mobile 應用傳送了一個登入請求。批准驗證您的身份的請求。",
-            "We sent you a sign-in request on your GitHub Mobile app. Enter the digits shown below to verify your identity.": "我們向您的 GitHub Mobile 應用傳送了一個登入請求。輸入下面顯示的數字以驗證您的身份。",
-            "We could not verify your identity": "我們無法核實您的身份",
+            "We sent you a sign-in request on your GitHub Mobile app. Approve the request to verify your identity.": "我們向您的 GitHub Mobile 應用傳送了一個登入請求。批准驗證您的身分的請求。",
+            "We sent you a sign-in request on your GitHub Mobile app. Enter the digits shown below to verify your identity.": "我們向您的 GitHub Mobile 應用傳送了一個登入請求。輸入下面顯示的數字以驗證您的身分。",
+            "We could not verify your identity": "我們無法核實您的身分",
             "Retry": "請重試",
 
             "Unable to verify with GitHub Mobile?": "無法使用 GitHub Mobile 進行驗證？",
-                "Enter two-factor authentication code": "輸入雙因素身份驗證碼",
+                "Enter two-factor authentication code": "輸入雙重身分驗證碼",
 
             // 驗證狀態提醒
             "Sign-in request timed out.": "登入請求超時。",
 
         // https://github.com/sessions/two-factor/webauthn
             "Passkey": "通行金鑰",
-            "When you are ready, authenticate using the button below.": "就緒後，請使用下面的按鈕進行身份驗證。",
-            "Authenticate using your passkey.": "使用您的通行金鑰進行身份驗證。",
+            "When you are ready, authenticate using the button below.": "就緒後，請使用下面的按鈕進行身分驗證。",
+            "Authenticate using your passkey.": "使用您的通行金鑰進行身分驗證。",
             "Use passkey": "使用通行金鑰",
 
-            "2FA recovery code": "雙重身份驗證恢復碼",
+            "2FA recovery code": "雙重身分驗證復原碼",
 
             "More options": "更多選項",
 
@@ -22066,40 +22066,40 @@ defineI18nPage(I18N["zh-TW"], "session-authentication", () => ({ // 登入頁 �
 
             "Unable to verify with your passkey?": "無法驗證您的通行金鑰？",
 
-        // 雙因素身份驗證恢復 https://github.com/sessions/two-factor/recovery
-            "Two-factor recovery": "雙因素身份驗證恢復",
-            "Recovery code": "恢復碼",
+        // 雙重身分驗證恢復 https://github.com/sessions/two-factor/recovery
+            "Two-factor recovery": "雙重身分驗證恢復",
+            "Recovery code": "復原碼",
 
-            "If you are unable to access your mobile device, enter one of your recovery codes to verify your identity.": "如果您無法訪問您的移動裝置，請輸入您的一個恢復碼以驗證您的身份。",
+            "If you are unable to access your mobile device, enter one of your recovery codes to verify your identity.": "如果您無法存取您的移動裝置，請輸入您的一個復原碼以驗證您的身分。",
 
-            "Don't have a recovery code?": "沒有恢復碼？",
-            "Where to find recovery codes": "哪裡可以找到恢復碼",
+            "Don't have a recovery code?": "沒有復原碼？",
+            "Where to find recovery codes": "哪裡可以找到復原碼",
 
             "Locked out?": "被鎖在外面了嗎？",
-            "Try recovering your account, or unlink your account email address(es)": "請嘗試恢復您的帳戶，或取消關聯您的帳戶電子電子郵件地址。",
+            "Try recovering your account, or unlink your account email address(es)": "請嘗試恢復您的帳戶，或取消關聯您的帳戶電子郵件地址。",
 
             // 恢復帳戶對話方塊
             "Recovering your account": "恢復您的帳戶",
-            "If you can’t access a verified device or recovery codes you can request a reset of your authentication settings. For security reasons": "如果您無法訪問已驗證的裝置或恢復碼，您可以請求重置您的驗證設定。出於安全考慮",
+            "If you can’t access a verified device or recovery codes you can request a reset of your authentication settings. For security reasons": "如果您無法存取已驗證的裝置或復原碼，您可以請求重設您的驗證設定。出於安全考慮",
             "this can take 1-3 days": "這可能需要 1-3 天",
             "Step 1": "第一步",
             "Verify an email associated with this account.": "驗證與該帳戶相關的電子郵件信箱。",
             "Step 2": "第二步",
-            "Verify a device, SSH key or personal access token.": "驗證一個裝置、SSH 金鑰或個人訪問權杖。",
+            "Verify a device, SSH key or personal access token.": "驗證一個裝置、SSH 金鑰或個人存取權杖。",
             "Step 3": "第三步",
             "GitHub support will review your request": "GitHub 支援將審查您的請求",
             "within 1-3 days": "在 1-3 天內",
             "I understand, get started": "我知道了，開始吧",
 
-            "Two-factor authentication failed.": "雙因素身份驗證失敗。",
+            "Two-factor authentication failed.": "雙重身分驗證失敗。",
 
         // 帳戶恢復 https://github.com/sessions/recovery
             "Account recovery": "帳戶恢復",
             "The account recovery process can take 1-3 business days. We recommend one of the following if possible.": "帳戶恢復過程可能需要 1-3 個工作日。如果可能，我們推薦以下其中一項。",
-            "Enter a recovery code": "輸入恢復碼",
-                "The file containing your recovery codes may exist on your computer - check for a file named": "包含恢復碼的檔案可能存在於您的計算機上——請檢查一個名為",
-            //使用 GitHub Mobile 應用進行身份驗證
-            "It looks like you have a GitHub Mobile session that could be used for two-factor authentication. If you have access to your mobile device, you may be able to use it to login.": "看起來您有一個 GitHub Mobile 會話，可以用來進行雙因素身份驗證。如果您能訪問您的移動裝置，您也許能用它來登入。",
+            "Enter a recovery code": "輸入復原碼",
+                "The file containing your recovery codes may exist on your computer - check for a file named": "包含復原碼的檔案可能存在於您的計算機上——請檢查一個名為",
+            //使用 GitHub Mobile 應用進行身分驗證
+            "It looks like you have a GitHub Mobile session that could be used for two-factor authentication. If you have access to your mobile device, you may be able to use it to login.": "看起來您有一個 GitHub Mobile 會話，可以用來進行雙重身分驗證。如果您能存取您的移動裝置，您也許能用它來登入。",
 
             "First we need to verify an email address": "首先，我們需要驗證一個電子郵件信箱地址",
             "by sending a one-time password to all addresses associated with this account.": "用於通過向該帳戶關聯的所有地址傳送一次性密碼。",
@@ -22110,15 +22110,15 @@ defineI18nPage(I18N["zh-TW"], "session-authentication", () => ({ // 登入頁 �
 
             "One-time password": "一次性密碼",
             "Verify email address": "驗證電子郵件信箱地址",
-            "We sent an email to all addresses associated with this account containing a one-time password.": "我們向與該帳戶相關的所有郵箱地址傳送了一封電子郵件，其中包含一個一次性的密碼。",
+            "We sent an email to all addresses associated with this account containing a one-time password.": "我們向與該帳戶相關的所有電子郵件地址傳送了一封電子郵件，其中包含一個一次性的密碼。",
             "Resend email": "重新發送郵件",
 
             "Next we need to verify an alternative factor.": "接下來，我們需要驗證另一個因素。",
-            "This can be a verified device, an SSH key or a personal access token associated with this account.": "這可以是一個經過驗證的裝置，一個SSH 金鑰或一個與此帳戶相關的個人訪問權杖。",
+            "This can be a verified device, an SSH key or a personal access token associated with this account.": "這可以是一個經過驗證的裝置，一個SSH 金鑰或一個與此帳戶相關的個人存取權杖。",
             "Cannot verify this device": "無法驗證該裝置",
             "or verify a": "或者驗證",
             "SSH key": "SSH 金鑰",
-            "Personal access token": "個人訪問權杖",
+            "Personal access token": "個人存取權杖",
 
             "Unable to verify an alternative factor?": "無法驗證另一個因素？",
             "Contact support": "聯絡支援部門",
@@ -22133,54 +22133,54 @@ defineI18nPage(I18N["zh-TW"], "session-authentication", () => ({ // 登入頁 �
                 "View and update your email addresses": "檢視和更新您的電子郵件信箱地址",
 
                 "Verified emails": "經過驗證的電子郵件信箱",
-                    // [/(\d+) verified emails?/, "$1 個經過驗證的郵箱"],
+                    // [/(\d+) verified emails?/, "$1 個經過驗證的電子郵件信箱"],
                 "Verified emails give you access to more features on GitHub.": "經過驗證的電子郵件信箱讓您可以使用 GitHub 上的更多功能。",
                 "Unverified emails": "未經驗證的電子郵件信箱",
-                "Unverified emails cannot receive notifications or be used to reset your password.": "未經驗證的電子郵件信箱無法接收通知或用於重置密碼。",
+                "Unverified emails cannot receive notifications or be used to reset your password.": "未經驗證的電子郵件信箱無法接收通知或用於重設密碼。",
             "Password Alternatives": "密碼替代方案",
                 "Passkeys": "通行金鑰",
                 // [/(\d+) keys?/, "$1 個通行金鑰"],
-                "Passkeys are webauthn credentials that validate your identity using touch, facial recognition, a device password, or a PIN. They can be used as a password replacement or as a 2FA method.": "通行金鑰是一種 WebAuthn 憑證，可以使用觸控、面部識別、裝置密碼或 PIN 碼驗證您的身份。它們可以作為密碼替代品或作為雙因素身份驗證（2FA）方法使用。",
+                "Passkeys are webauthn credentials that validate your identity using touch, facial recognition, a device password, or a PIN. They can be used as a password replacement or as a 2FA method.": "通行金鑰是一種 WebAuthn 憑證，可以使用觸控、面部識別、裝置密碼或 PIN 碼驗證您的身分。它們可以作為密碼替代品或作為雙重身分驗證（2FA）方法使用。",
                     "This browser or device is reporting partial passkey support, but you may be able to use a passkey from a nearby device.": "此瀏覽器或裝置報告支援部分通行金鑰，但您也許可以嘗試使用附近裝置的通行金鑰。",
-            "Two-factor methods": "雙因素身份驗證方式",
+            "Two-factor methods": "雙重身分驗證方式",
                 "Your preferred 2FA method is": "您首選的 2FA 方式是",
                 "Configured": "已設定",
                 "Not configured": "未設定",
 
-                "Authenticator app": "身份驗證器應用",
-                    "Use an authentication app or browser extension to get two-factor authentication codes when prompted.": "在出現提示時，使用身份驗證應用或瀏覽器擴充套件獲取雙因素身份驗證碼。",
+                "Authenticator app": "身分驗證器應用",
+                    "Use an authentication app or browser extension to get two-factor authentication codes when prompted.": "在出現提示時，使用身分驗證應用或瀏覽器擴充套件獲取雙重身分驗證碼。",
                 "SMS/Text message": "簡訊/文字資訊",
                     // [/You will receive one-time codes at this phone number:/, "您將通過以下電話號碼收到一次性驗證碼："], // 已設定簡訊/文字資訊
                 "Security keys": "安全金鑰",
                     "Security keys are hardware devices that can be used as your second factor of authentication.": "安全金鑰是一種硬體裝置，可以作為您的第二驗證因素。",
                 "GitHub Mobile": "GitHub Mobile",
-                    "GitHub Mobile can be used for two-factor authentication by installing the GitHub Mobile app and signing in to your account.": "通過安裝 GitHub Mobile 應用並登入帳戶，可以使用 GitHub Mobile 來進行雙因素身份驗證。",
+                    "GitHub Mobile can be used for two-factor authentication by installing the GitHub Mobile app and signing in to your account.": "通過安裝 GitHub Mobile 應用並登入帳戶，可以使用 GitHub Mobile 來進行雙重身分驗證。",
                     "No devices": "沒有裝置",
                 "SMS number": "手機號碼",
             "Recovery options": "恢復選項",
-                "Recovery codes": "恢復碼",
-                    "Recovery codes can be used to access your account in the event you lose access to your device and cannot receive two-factor authentication codes.": "恢復碼可用於在您無法訪問裝置且無法接收雙因素身份驗證碼的情況下訪問您的帳戶。",
+                "Recovery codes": "復原碼",
+                    "Recovery codes can be used to access your account in the event you lose access to your device and cannot receive two-factor authentication codes.": "復原碼可用於在您無法存取裝置且無法接收雙重身分驗證碼的情況下存取您的帳戶。",
                     "Viewed": "已檢視",
 
             "Make changes": "進行更改",
             "Confirm": "確認",
             "Remind me later": "稍後提醒我",
 
-        // 驗證個人訪問權杖 https://github.com/sessions/recovery/token
-            "Verify a personal access token": "驗證個人訪問權杖",
+        // 驗證個人存取權杖 https://github.com/sessions/recovery/token
+            "Verify a personal access token": "驗證個人存取權杖",
             "you've used in the past to verify your account. The token must have": "您過去曾用於驗證您的帳戶。權杖必須具有",
             "scope.": "範圍。",
             "Verify and submit for review": "驗證並提交以供審查",
 
             // 驗證提醒
-            "Unable to verify personal access token": "無法驗證個人訪問權杖",
+            "Unable to verify personal access token": "無法驗證個人存取權杖",
 
-        // 設定無密碼身份驗證 https://github.com/sessions/trusted-device?return_to=%2Fsettings%2Fsecurity
-            "Configure passwordless authentication": "設定無密碼身份驗證",
+        // 設定無密碼身分驗證 https://github.com/sessions/trusted-device?return_to=%2Fsettings%2Fsecurity
+            "Configure passwordless authentication": "設定無密碼身分驗證",
             "Add a passkey": "新增通行金鑰",
-            "Your device supports passkeys, a password replacement that validates your identity using touch, facial recognition, a device password, or a PIN.": "您的裝置支援密碼替代方案，通過觸控、面部識別、裝置密碼或者 PIN 碼來驗證您的身份。",
+            "Your device supports passkeys, a password replacement that validates your identity using touch, facial recognition, a device password, or a PIN.": "您的裝置支援密碼替代方案，通過觸控、面部識別、裝置密碼或者 PIN 碼來驗證您的身分。",
 
-            "Passkeys can be used for sign-in as a simple and secure alternative to your password and two-factor credentials.": "通行金鑰可以作為一種簡單且安全的替代方式，用於登入而不需要密碼和雙因素身份驗證。",
+            "Passkeys can be used for sign-in as a simple and secure alternative to your password and two-factor credentials.": "通行金鑰可以作為一種簡單且安全的替代方式，用於登入而不需要密碼和雙重身分驗證。",
             "Add passkey": "新增通行金鑰",
             "Passkey registration failed.": "金鑰註冊失敗。",
             "Ask me later": "稍後再問",
@@ -22192,29 +22192,29 @@ defineI18nPage(I18N["zh-TW"], "session-authentication", () => ({ // 登入頁 �
             "Passkey nickname": "通行金鑰暱稱",
             "Continue...": "繼續中…",
 
-        // 重置密碼 https://github.com/password_reset
-            "Reset your password": "重置您的密碼",
-            "Enter your user account's verified email address and we will send you a password reset link.": "輸入您的使用者帳戶經過驗證的電子郵件信箱，我們將向您傳送一份帶密碼重置連結的郵件。",
-            "Enter your email address": "輸入您的郵箱地址",
+        // 重設密碼 https://github.com/password_reset
+            "Reset your password": "重設您的密碼",
+            "Enter your user account's verified email address and we will send you a password reset link.": "輸入您的使用者帳戶經過驗證的電子郵件信箱，我們將向您傳送一份帶密碼重設連結的郵件。",
+            "Enter your email address": "輸入您的電子郵件地址",
             "Verify your account": "驗證您的帳戶",
-            "Send password reset email": "傳送密碼重置郵件",
-            "Check your email for a link to reset your password. If it doesn’t appear within a few minutes, check your spam folder.": "檢查您的電子郵件以獲取重置密碼的連結。如果它在幾分鐘內沒有出現，請檢查您的垃圾郵件資料夾。",
+            "Send password reset email": "傳送密碼重設郵件",
+            "Check your email for a link to reset your password. If it doesn’t appear within a few minutes, check your spam folder.": "檢查您的電子郵件以獲取重設密碼的連結。如果它在幾分鐘內沒有出現，請檢查您的垃圾郵件資料夾。",
             "Return to Sign in": "返回登入",
 
-        // ...I18N["zh-TW"]["confirm-access"]["static"], // [留待後期合併] 授權訪問 sudo 模式身份驗證
-            "Confirm access": "授權訪問",
-            "Signed in as": "登入身份為",
+        // ...I18N["zh-TW"]["confirm-access"]["static"], // [留待後期合併] 授權存取 sudo 模式身分驗證
+            "Confirm access": "授權存取",
+            "Signed in as": "登入身分為",
             "Authentication code": "驗證碼",
-                "More information about sudo mode authentication": "更多關於 sudo 模式身份驗證的資訊",
+                "More information about sudo mode authentication": "更多關於 sudo 模式身分驗證的資訊",
             "Verifying…": "驗證中…",
-            "Open your two-factor authenticator (TOTP) app or browser extension to view your authentication code.": "開啟您的雙因素身份驗證器 (TOTP) 應用或瀏覽器擴充套件以檢視您的身份驗證碼。",
+            "Open your two-factor authenticator (TOTP) app or browser extension to view your authentication code.": "開啟您的雙重身分驗證器 (TOTP) 應用或瀏覽器擴充套件以檢視您的身分驗證碼。",
             "Verify": "驗證",
             "Verify": "驗證",
             "Your authentication code has been sent.": "您的驗證碼已傳送。",
 
             "Having problems?": "有問題嗎？",
             "Use GitHub Mobile": "使用 GitHub Mobile",
-            "Use your authenticator app": "使用您的身份驗證器應用",
+            "Use your authenticator app": "使用您的身分驗證器應用",
             "Send a code via email": "通過電子郵件傳送驗證碼",
             "Send a code via SMS": "通過簡訊傳送驗證碼",
             "Resend SMS": "重新發送簡訊",
@@ -22224,10 +22224,10 @@ defineI18nPage(I18N["zh-TW"], "session-authentication", () => ({ // 登入頁 �
             "Creating a verification request for your GitHub Mobile app.": "為您的 GitHub Mobile 應用建立驗證請求。",
             "When your phone is ready, click the button below.": "您的手機就緒後，請點選下面的按鈕。",
             "We sent you a verification request on your GitHub Mobile app. Enter the digits shown below to enter sudo mode.": "我們向您的 GitHub Mobile 應用傳送了一個驗證請求。輸入下面顯示的數字以進入 sudo 模式。",
-            "We could not verify your identity": "我們無法核實您的身份",
+            "We could not verify your identity": "我們無法核實您的身分",
             "Retry": "請重試",
 
-            "We just sent you a message via SMS with your authentication code. Enter the code in the form above to verify your identity.": "我們剛剛通過簡訊向您傳送了一條訊息，其中包含您的驗證碼。在上面的表格中輸入驗證碼以驗證您的身份。",
+            "We just sent you a message via SMS with your authentication code. Enter the code in the form above to verify your identity.": "我們剛剛通過簡訊向您傳送了一條訊息，其中包含您的驗證碼。在上面的表格中輸入驗證碼以驗證您的身分。",
 
             // "Password": "密碼",
             // "Forgot password?": "忘記密碼？",
@@ -22235,30 +22235,30 @@ defineI18nPage(I18N["zh-TW"], "session-authentication", () => ({ // 登入頁 �
 
             "You are entering": "您正在進入",
             "sudo mode": "Sudo 模式",
-            ". After you've performed a sudo-protected action, you'll only be asked to re-authenticate again after a few hours of inactivity.": "。在您執行了受 sudo 保護的操作後，在幾個小時不活動後才會要求您重新進行身份驗證。",
+            ". After you've performed a sudo-protected action, you'll only be asked to re-authenticate again after a few hours of inactivity.": "。在您執行了受 sudo 保護的操作後，在幾個小時不活動後才會要求您重新進行身分驗證。",
 
-        // 首次設定雙因素身份驗證 https://github.com/settings/two_factor_authentication/setup/intro
+        // 首次設定雙重身分驗證 https://github.com/settings/two_factor_authentication/setup/intro
 
-            "Enable two-factor authentication (2FA)": "啟用雙因素身份驗證 (2FA)",
+            "Enable two-factor authentication (2FA)": "啟用雙重身分驗證 (2FA)",
             "Loading…": "載入中…",
 
             // 第1步
-                "Setup authenticator app": "設定身份驗證器應用",
-                "Authenticator apps and browser extensions like": "身份驗證器應用和瀏覽器擴充套件，例如",
-                ", etc. generate one-time passwords that are used as a second factor to verify your identity when prompted during sign-in.": "等生成一次性密碼，在登入過程中出現提示時用作第二驗證因素來驗證您的身份。",
+                "Setup authenticator app": "設定身分驗證器應用",
+                "Authenticator apps and browser extensions like": "身分驗證器應用和瀏覽器擴充套件，例如",
+                ", etc. generate one-time passwords that are used as a second factor to verify your identity when prompted during sign-in.": "等生成一次性密碼，在登入過程中出現提示時用作第二驗證因素來驗證您的身分。",
 
-                "Scan the QR code": "掃描二維碼",
-                "Re-scan the QR code": "重新掃描二維碼",
-                "Use an authenticator app or browser extension to scan.": "請使用身份驗證器應用或瀏覽器擴充套件進行掃描。",
+                "Scan the QR code": "掃描QR 碼",
+                "Re-scan the QR code": "重新掃描QR 碼",
+                "Use an authenticator app or browser extension to scan.": "請使用身分驗證器應用或瀏覽器擴充套件進行掃描。",
                 "Learn more about enabling 2FA": "瞭解更多關於啟用 2FA 的資訊",
 
                 "Unable to scan? You can use the": "無法掃描？您可以使用",
                 "setup key": "設定金鑰",
-                "to manually configure your authenticator app.": "手動設定您的身份驗證器應用。",
-                    "Your two-factor secret": "您的雙因素金鑰",
+                "to manually configure your authenticator app.": "手動設定您的身分驗證器應用。",
+                    "Your two-factor secret": "您的雙重金鑰",
 
-                "Verify the code from the app": "驗證來自身份驗證器應用的驗證碼",
-                "Two-factor code verification failed. Please try again.": "雙因素身份驗證碼驗證失敗。請重試。",
+                "Verify the code from the app": "驗證來自身分驗證器應用的驗證碼",
+                "Two-factor code verification failed. Please try again.": "雙重身分驗證碼驗證失敗。請重試。",
 
                 "Setup SMS authentication": "設定簡訊驗證",
                     "Get authentication codes by SMS on your mobile phone when signing into GitHub. Make sure that": "登入 GitHub 時通過手機簡訊獲取驗證碼。確保",
@@ -22275,26 +22275,26 @@ defineI18nPage(I18N["zh-TW"], "session-authentication", () => ({ // 登入頁 �
                 "Alternative 2FA option:": "備選 2FA 選項:",
                 "SMS authentication": "簡訊驗證",
                     "Get one-time codes sent to your phone via SMS to complete authentication requests.": "通過簡訊向您的手機發送一次性程式碼，以完成認證請求。",
-                "Authenticator app": "身份驗證器應用",
-                    "Use an authentication app or browser extension to generate one-time codes.": "使用身份驗證應用或瀏覽器擴充套件生成一次性程式碼。",
+                "Authenticator app": "身分驗證器應用",
+                    "Use an authentication app or browser extension to generate one-time codes.": "使用身分驗證應用或瀏覽器擴充套件生成一次性程式碼。",
                 "Select": "選擇",
 
             // 第2步
-                "Download your recovery codes": "下載您的恢復碼",
-                "You can use recovery codes as a second factor to authenticate in case you lose access to your device. We recommend saving them with a secure password manager such as": "您可以使用恢復碼作為第二驗證因素來進行身份驗證，以防您無法訪問您的裝置。我們建議使用安全的密碼管理器儲存它們，例如",
-                "Keep your recovery codes in a safe spot": "將您的恢復碼儲存在安全的地方",
-                "If you lose your device and don't have the recovery codes, you will lose access to your account.": "如果您丟失了您的裝置，並且沒有恢復碼，您將無法訪問您的帳戶。",
+                "Download your recovery codes": "下載您的復原碼",
+                "You can use recovery codes as a second factor to authenticate in case you lose access to your device. We recommend saving them with a secure password manager such as": "您可以使用復原碼作為第二驗證因素來進行身分驗證，以防您無法存取您的裝置。我們建議使用安全的密碼管理器儲存它們，例如",
+                "Keep your recovery codes in a safe spot": "將您的復原碼儲存在安全的地方",
+                "If you lose your device and don't have the recovery codes, you will lose access to your account.": "如果您丟失了您的裝置，並且沒有復原碼，您將無法存取您的帳戶。",
 
                 "Download": "下載",
-                "I have saved my recovery codes": "我已經儲存了我的恢復碼",
+                "I have saved my recovery codes": "我已經儲存了我的復原碼",
 
             // 第3步
-                "Two-factor authentication (2FA) is now enabled for your GitHub account": "現已為您的 GitHub 帳戶啟用雙因素身份驗證 (2FA)",
-                "You have enabled two-factor authentication using SMS.": "您已使用 SMS 啟用雙因素身份驗證",
-                "You have enabled two-factor authentication using your authenticator app.": "您已使用身份驗證應用啟用雙因素身份驗證",
+                "Two-factor authentication (2FA) is now enabled for your GitHub account": "現已為您的 GitHub 帳戶啟用雙重身分驗證 (2FA)",
+                "You have enabled two-factor authentication using SMS.": "您已使用 SMS 啟用雙重身分驗證",
+                "You have enabled two-factor authentication using your authenticator app.": "您已使用身分驗證應用啟用雙重身分驗證",
 
-                "Don't get locked out, configure additional authentication methods": "別被鎖在外面，設定額外的身份驗證方法",
-                "Configuring additional authentication methods will help you gain access to your account in case you lose your device and don't have your recovery codes.": "設定額外的認證方法將幫助您在丟失裝置和沒有恢復碼的情況下獲得對帳戶的訪問。",
+                "Don't get locked out, configure additional authentication methods": "別被鎖在外面，設定額外的身分驗證方法",
+                "Configuring additional authentication methods will help you gain access to your account in case you lose your device and don't have your recovery codes.": "設定額外的認證方法將幫助您在丟失裝置和沒有復原碼的情況下獲得對帳戶的存取。",
 
                 "Security key": "安全金鑰",
                     "Use your device with Touch ID, Windows Hello, etc. or a physical security key (e.g. YubiKey)": "使用您的裝置配合 Touch ID、Windows Hello 等功能或物理安全金鑰（例如YubiKey）。",
@@ -22307,44 +22307,44 @@ defineI18nPage(I18N["zh-TW"], "session-authentication", () => ({ // 登入頁 �
 
                 "GitHub Mobile": "GitHub Mobile",
                     "Install": "安裝",
-                    "The GitHub Mobile app on your phone can be used as a 2FA method. Enable it by installing the GitHub Mobile app for": "您手機上的 GitHub Mobile 應用可用作雙因素身份驗證方法。通過安裝 GitHub Mobile 應用（",
+                    "The GitHub Mobile app on your phone can be used as a 2FA method. Enable it by installing the GitHub Mobile app for": "您手機上的 GitHub Mobile 應用可用作雙重身分驗證方法。通過安裝 GitHub Mobile 應用（",
                     "and signing in to your account.": "）並登入您的帳戶來啟用它。",
                 "Done": "完成",
 
-        // 定期驗證雙因素身份驗證（2FA）設定
-            "Verify your two-factor authentication (2FA) settings": "驗證您的雙因素身份驗證（2FA）設定",
-            "This is a one-time verification of your recent configured 2FA credentials.": "這是對您最近設定的雙因素身份驗證憑證進行一次性驗證。",
-            "Make sure that 2FA is correctly configured, and avoid a potential account lockout disaster. If you're having trouble verifying, you'll be able to reconfigure 2FA for your account.": "確保正確設定雙因素身份驗證，避免可能的帳戶鎖定災難。如果您在驗證時遇到問題，可以重新為您的帳戶設定雙因素身份驗證。",
-            "Verify 2FA now": "現在驗證雙因素身份驗證",
+        // 定期驗證雙重身分驗證（2FA）設定
+            "Verify your two-factor authentication (2FA) settings": "驗證您的雙重身分驗證（2FA）設定",
+            "This is a one-time verification of your recent configured 2FA credentials.": "這是對您最近設定的雙重身分驗證憑證進行一次性驗證。",
+            "Make sure that 2FA is correctly configured, and avoid a potential account lockout disaster. If you're having trouble verifying, you'll be able to reconfigure 2FA for your account.": "確保正確設定雙重身分驗證，避免可能的帳戶鎖定災難。如果您在驗證時遇到問題，可以重新為您的帳戶設定雙重身分驗證。",
+            "Verify 2FA now": "現在驗證雙重身分驗證",
             "You can choose to": "您可以選擇",
-            "skip 2FA verification": "跳過雙因素身份驗證",
+            "skip 2FA verification": "跳過雙重身分驗證",
             "at this moment, we'll remind you again tomorrow.": "此刻，我們會在明天再次提醒您。",
 
         // https://github.com/settings/two_factor_checkup?
-            "Open your two-factor authenticator (TOTP) app or browser extension to view your authentication code.": "開啟您的雙因素身份驗證器（TOTP）應用或瀏覽器擴充套件，以檢視您的身份驗證碼。",
-            "Verify your 2FA setup tomorrow": "明天驗證您的雙因素身份驗證設定",
-            "Reconfigure 2FA on this account": "重新設定雙因素身份驗證",
+            "Open your two-factor authenticator (TOTP) app or browser extension to view your authentication code.": "開啟您的雙重身分驗證器（TOTP）應用或瀏覽器擴充套件，以檢視您的身分驗證碼。",
+            "Verify your 2FA setup tomorrow": "明天驗證您的雙重身分驗證設定",
+            "Reconfigure 2FA on this account": "重新設定雙重身分驗證",
 
         // https://github.com/settings/two_factor_checkup
-            "2FA verification successful!": "雙因素身份驗證成功！",
-            "Keep your recovery codes safe and easy to access": "請將您的恢復碼保管好以便於訪問。",
-            "As a reminder, recovery codes can be used as a second factor to authenticate in case you lose your device. If you don't have your recovery codes, you may lose access to your account.": "作為提醒，恢復碼可用作第二驗證因素，以防您丟失裝置。如果您沒有恢復碼，則可能無法訪問您的帳戶。",
+            "2FA verification successful!": "雙重身分驗證成功！",
+            "Keep your recovery codes safe and easy to access": "請將您的復原碼保管好以便於存取。",
+            "As a reminder, recovery codes can be used as a second factor to authenticate in case you lose your device. If you don't have your recovery codes, you may lose access to your account.": "作為提醒，復原碼可用作第二驗證因素，以防您丟失裝置。如果您沒有復原碼，則可能無法存取您的帳戶。",
             "Not sure where you saved them?": "您不確定把它們儲存在哪裡了嗎？",
 
         // https://github.com/settings/security
-            "Two-factor authentication (2FA)": "雙因素身份驗證 (2FA)",
+            "Two-factor authentication (2FA)": "雙重身分驗證 (2FA)",
             "is required for your GitHub account": "您的 GitHub 帳戶需要",
 
             "This will only take a minute.": "只需一分鐘時間。",
-            "Enable 2FA now. You'll be able to continue on with your work right after.": "立即啟用雙因素身份驗證。之後您將能夠繼續您的工作。",
+            "Enable 2FA now. You'll be able to continue on with your work right after.": "立即啟用雙重身分驗證。之後您將能夠繼續您的工作。",
 
-            "Two-factor authentication adds an": "雙因素身份驗證增加了一個",
+            "Two-factor authentication adds an": "雙重身分驗證增加了一個",
             "additional layer of account security": "額外的帳戶安全保護",
             ". It is a proven method of keeping you safe from hackers and account takeover, even if your password is stolen or compromised.": "。這是一種行之有效的方法，即使您的密碼被盜或洩露，也能保證您不被駭客和帳戶接管。",
-            "Enable 2FA now": "立即啟用雙因素身份驗證",
+            "Enable 2FA now": "立即啟用雙重身分驗證",
 
             "You have": "您還有",
-            "left to enable 2FA. Take action now to avoid additional interruptions.": "時間啟用雙因素身份驗證。請立即採取行動以避免額外的干擾。",
+            "left to enable 2FA. Take action now to avoid additional interruptions.": "時間啟用雙重身分驗證。請立即採取行動以避免額外的干擾。",
             "Remind me tomorrow": "明天提醒我",
 
         // 登出頁面 https://github.com/logout
@@ -22355,7 +22355,7 @@ defineI18nPage(I18N["zh-TW"], "session-authentication", () => ({ // 登入頁 �
             "Sign out from all accounts": "登出所有帳戶",
 
         // 接受邀請 /<user-name>/<repo-name>/invitations
-        // 跳轉至 協作者 / 協作者和團隊 - 訪問管理頁面 /<user-name>/<repo-name>/settings/access 驗證
+        // 前往 協作者 / 協作者和團隊 - 存取管理頁面 /<user-name>/<repo-name>/settings/access 驗證
             // 頂部提醒
                 "Repository invitation URLs work for invited users only. You may only share this URL with an invited user.": "儲存庫邀請 URL 僅適用於受邀請的使用者。您只能與受邀請的使用者共享此 URL。",
 
@@ -22365,12 +22365,12 @@ defineI18nPage(I18N["zh-TW"], "session-authentication", () => ({ // 登入頁 �
 
     },
     "regexp": [ // 正規表示式翻譯
-        [/(\d+) verified emails?/, "$1 個經過驗證的郵箱"],
-        [/(\d+) unverified emails?/, "$1 個未經驗證的郵箱"],
+        [/(\d+) verified emails?/, "$1 個經過驗證的電子郵件信箱"],
+        [/(\d+) unverified emails?/, "$1 個未經驗證的電子郵件信箱"],
         [/(\d+) keys?/, "$1 個通行金鑰"],
         [/(\d+) devices?/, "$1 裝置"],
         [/You will receive one-time codes at this phone number:/, "您將通過以下電話號碼收到一次性驗證碼："], // 已設定簡訊/文字資訊
-        [/Continue as (.*)/, "以 $1 身份繼續使用"],
+        [/Continue as (.*)/, "以 $1 身分繼續使用"],
         [/Authorize/, "授權"],
 
         // 裝置驗證 https://github.com/sessions/verified-device
@@ -22378,7 +22378,7 @@ defineI18nPage(I18N["zh-TW"], "session-authentication", () => ({ // 登入頁 �
     ],
     "title": {
         "static": {
-            "Confirm access": "授權訪問",
+            "Confirm access": "授權存取",
             "Forgot your password?": "忘記您的密碼了嗎？",
             "Sign in to GitHub · GitHub": "登入 GitHub · GitHub",
             "Oh no · GitHub": "糟糕 · GitHub",
@@ -22396,12 +22396,12 @@ defineI18nPage(I18N["zh-TW"], "signup", () => ({ // 註冊頁
         "Create your free account": "建立免費帳戶",
             "Explore GitHub's core features for individuals and organizations.": "探索 GitHub 為個人及組織提供的核心功能。",
             "See what's included": "包含內容",
-                "Access to GitHub Copilot": "訪問 GitHub Copilot",
+                "Access to GitHub Copilot": "存取 GitHub Copilot",
                     "Increase your productivity and accelerate software development.": "提升生產力，加快軟體開發程序。",
                 "Unlimited repositories": "無限儲存庫",
                     "Collaborate securely on public and private projects.": "在公開和私有專案上安全協作。",
                 "Integrated code reviews": "整合程式碼審查",
-                    "Boost code quality with built-in review tools.": "通過內建審查工具提升程式碼質量。",
+                    "Boost code quality with built-in review tools.": "通過內建審查工具提升程式碼品質。",
                 "Automated workflows": "自動化工作流程",
                     "Save time with CI/CD integrations and GitHub Actions.": "使用 CI/CD 整合和 GitHub Actions 節省時間。",
                 "Community support": "社群支援",
@@ -22420,7 +22420,7 @@ defineI18nPage(I18N["zh-TW"], "signup", () => ({ // 註冊頁
                 "Email is invalid or already taken": "電子郵件信箱地址無效或已被佔用",
                 "Email cannot be blank": "電子郵件不能為空",
                 "The email you have provided is already associated with an account.": "該郵件已被註冊。",
-                "reset your password": "重置密碼",
+                "reset your password": "重設密碼",
             "Password": "密碼",
                 "Password is too short": "密碼太短",
                 "Password needs a number and lowercase letter": "密碼需要有數字和小寫字母",
@@ -22463,12 +22463,12 @@ defineI18nPage(I18N["zh-TW"], "account_verifications", () => ({
     "static": {
         ...I18N["zh-TW"]["signup"]["static"],
 
-        "Confirm your email address": "驗證您的郵箱",
+        "Confirm your email address": "驗證您的電子郵件信箱",
             "We have sent a code to": "已傳送驗證碼至",
         "Enter code": "鍵入驗證碼",
         "Didn't get your email?": "未收到郵件？",
             "Resend the code": "重發驗證碼",
-            "update your email address": "修改郵箱",
+            "update your email address": "修改電子郵件信箱",
     },
     "regexp": [],
 }));
@@ -22537,7 +22537,7 @@ defineI18nPage(I18N["zh-TW"], "notifications", () => ({ // 通知頁面
         "Clear out the clutter.": "清除混亂。",
         "Get the most out of your new inbox by quickly and easily marking all of your previously read notifications as done.": "快速輕鬆地將所有已閱讀的通知標記為已完成，以充分利用新的收件箱。",
         "Overwhelmed by notifications? We've found some repositories that may be causing notifications you don't need.": "通知不知所措？我們發現了一些儲存庫，這些儲存庫可能會導致您不需要的通知。",
-        "Update watching settings": "更新關注設定",
+        "Update watching settings": "更新追蹤設定",
         "Get started": "開始使用",
             "Clean up your inbox": "清理收件箱",
             "Marking your notifications as \"done\" helps to create a more focused inbox. Don't worry - if there is new activity, you'll still be notified.": "將您的通知標記為 “已完成” 有助於建立一個更加集中的收件箱。不用擔心 - 如果有新的活動，您仍然會收到通知。",
@@ -22548,9 +22548,9 @@ defineI18nPage(I18N["zh-TW"], "notifications", () => ({ // 通知頁面
 
         "Manage notifications": "管理通知",
         "Notification settings": "通知設定",
-        "Watched repositories": "關注的儲存庫",
+        "Watched repositories": "追蹤的儲存庫",
         "Subscriptions": "訂閱",
-        "Watching": "關注",
+        "Watching": "追蹤",
 
         "assigned": "分配",
         "subscribed": "訂閱",
@@ -22571,9 +22571,9 @@ defineI18nPage(I18N["zh-TW"], "notifications", () => ({ // 通知頁面
 
         "change notification settings": "更改通知設定",
         "you can change how you receive notifications from your account settings.": "您可以從帳戶設定更改接收通知的方式。",
-        "unwatch suggestions": "取消關注建議",
+        "unwatch suggestions": "取消追蹤建議",
         "these repositories may be causing unnecessary notifications.": "這些儲存庫可能導致不必要的通知。",
-        "unwatch all": "取消所有關注",
+        "unwatch all": "取消所有追蹤",
         "customize": "自訂",
 
         // 不帶表情為電腦UA，帶表情為手機UA
@@ -22607,7 +22607,7 @@ defineI18nPage(I18N["zh-TW"], "notifications", () => ({ // 通知頁面
 
         // /notifications?query=repo 某個儲存庫
         "We've noticed that you rarely interact with this repository, are you sure you need notifications?": "我們注意到您很少與此儲存庫互動，您確定需要通知嗎？",
-        "Unwatch": "取消關注",
+        "Unwatch": "取消追蹤",
         // "Notifications": "通知",
             "Participating and @mentions": "參與和 @您",
             "Only receive notifications from this repository when participating or @mentioned.": "僅在參與或 @您 時接收來自此儲存庫的通知。",
@@ -22630,7 +22630,7 @@ defineI18nPage(I18N["zh-TW"], "notifications", () => ({ // 通知頁面
             "When viewing a notification, press": "在檢視一條通知時，按下",
             "to mark it as Done.": "將其標記為 “已完成”。",
             "to mark it as Unread.": "將其標記為 “未讀”。",
-            "Create custom filters to quickly access your most important notifications.": "建立自訂篩選器以快速訪問最重要的通知。",
+            "Create custom filters to quickly access your most important notifications.": "建立自訂篩選器以快速存取最重要的通知。",
             "Filter by": "使用",
             "to see what's new.": "檢視新通知。",
             "then bulk select and mark all as": "然後批次選擇並將所有內容標記為",
@@ -22651,42 +22651,42 @@ defineI18nPage(I18N["zh-TW"], "notifications", () => ({ // 通知頁面
     },
 }));
 
-defineI18nPage(I18N["zh-TW"], "watching", () => ({ // 關注的儲存庫頁面
+defineI18nPage(I18N["zh-TW"], "watching", () => ({ // 追蹤的儲存庫頁面
     "static": { // 靜態翻譯
         "Notifications": "通知",
-        "Watching": "關注",
+        "Watching": "追蹤",
         "Subscriptions": "訂閱",
         "Custom": "自訂",
         // "Ignoring": "忽略",
 
-        "Unwatch suggestions": "取消關注建議",
+        "Unwatch suggestions": "取消追蹤建議",
         "These repositories may be causing unnecessary notifications.": "這些儲存庫可能導致不必要的通知。",
 
         //
         "Are you sure?": "您確定嗎?",
-        // [/By unwatching these (\d+) repositor(y|ies), you will only receive notifications when participating or @mentioned./, "取消對這 $1 個儲存庫的關注，您將只在參與或 @您 時收到通知。"], //取消所以關注
+        // [/By unwatching these (\d+) repositor(y|ies), you will only receive notifications when participating or @mentioned./, "取消對這 $1 個儲存庫的追蹤，您將只在參與或 @您 時收到通知。"], //取消所以追蹤
 
         "Ignoring": "忽略",
         "Stop ignoring": "取消忽略",
-        "Watch": "關注",
-        "Unwatch": "取消關注",
+        "Watch": "追蹤",
+        "Unwatch": "取消追蹤",
 
-        //"Watched repositories": "關注的儲存庫",
+        //"Watched repositories": "追蹤的儲存庫",
 
         // "Stop ignoring": "取消忽略",
-        //"Sorted by most recently watched.": "按最近關注排序",
-        "Unwatch all": "取消所有關注",
-            "Unwatch repositories by owner": "按所有者取消關注儲存庫",
+        //"Sorted by most recently watched.": "按最近追蹤排序",
+        "Unwatch all": "取消所有追蹤",
+            "Unwatch repositories by owner": "按所有者取消追蹤儲存庫",
             "Find a repository owner": "查詢儲存庫所有者",
             "All repositories": "所有儲存庫",
              // [/([^ ]+)'s repositories/, "$1 的儲存庫"],
-        "Stop watching all repositories": "取消關注所有的儲存庫",
+        "Stop watching all repositories": "取消追蹤所有的儲存庫",
 
-        // 取消所有者關注儲存庫對話方塊
-        // [/Confirm unwatching ([^ ]+)'s repositories/, "確認不關注 $1 的儲存庫"],
-        // [/You will stop receiving notifications for all repositories owned by ([^ ]+) that you are watching./, "您將停止接收您所關注的 $1 擁有的所有儲存庫的通知。"],
+        // 取消所有者追蹤儲存庫對話方塊
+        // [/Confirm unwatching ([^ ]+)'s repositories/, "確認不追蹤 $1 的儲存庫"],
+        // [/You will stop receiving notifications for all repositories owned by ([^ ]+) that you are watching./, "您將停止接收您所追蹤的 $1 擁有的所有儲存庫的通知。"],
 
-        // 關注 & 訂閱通知設定 下拉選單
+        // 追蹤 & 訂閱通知設定 下拉選單
         // "Notifications": "通知",
         "Participating and @mentions": "參與和 @您",
         "Only receive notifications from this repository when participating or @mentioned.": "僅在參與或 @您 時接收來自此儲存庫的通知。",
@@ -22709,11 +22709,11 @@ defineI18nPage(I18N["zh-TW"], "watching", () => ({ // 關注的儲存庫頁面
         "Change notification settings": "更改通知設定",
     },
     "regexp": [ // 正規表示式翻譯
-        [/By unwatching these (\d+) repositor(y|ies), you will only receive notifications when participating or @mentioned./, "取消對這 $1 個儲存庫的關注，您將只在參與或 @您 時收到通知。"],
-        [/Unwatch (\d+) repositor(y|ies)/, "取消對 $1 個儲存庫關注"],
-        [/You will stop receiving notifications for the (\d+) repositor(y|ies) you are watching./, "您將停止接收您正在關注的 $1 個儲存庫的通知。"],
-        [/Confirm unwatching ([^ ]+)'s repositories/, "確定不關注 $1 的儲存庫"],
-        [/You will stop receiving notifications for all repositories owned by ([^ ]+) that you are watching./, "您將停止接收您所關注的 $1 擁有的所有儲存庫的通知。"],
+        [/By unwatching these (\d+) repositor(y|ies), you will only receive notifications when participating or @mentioned./, "取消對這 $1 個儲存庫的追蹤，您將只在參與或 @您 時收到通知。"],
+        [/Unwatch (\d+) repositor(y|ies)/, "取消對 $1 個儲存庫追蹤"],
+        [/You will stop receiving notifications for the (\d+) repositor(y|ies) you are watching./, "您將停止接收您正在追蹤的 $1 個儲存庫的通知。"],
+        [/Confirm unwatching ([^ ]+)'s repositories/, "確定不追蹤 $1 的儲存庫"],
+        [/You will stop receiving notifications for all repositories owned by ([^ ]+) that you are watching./, "您將停止接收您所追蹤的 $1 擁有的所有儲存庫的通知。"],
         [/([^ ]+)'s repositories/, "$1 的儲存庫"],
     ],
 }));
@@ -22721,7 +22721,7 @@ defineI18nPage(I18N["zh-TW"], "watching", () => ({ // 關注的儲存庫頁面
 defineI18nPage(I18N["zh-TW"], "notifications/subscriptions", () => ({ //訂閱的儲存庫頁面
     "static": { // 靜態翻譯
         "Notifications": "通知",
-        "Watching": "關注",
+        "Watching": "追蹤",
         "Subscriptions": "訂閱",
 
         "Reason": "原因",
@@ -22837,7 +22837,7 @@ defineI18nPage(I18N["zh-TW"], "issues", () => ({ // 議題頁面
 
         "View options": "檢視選項",
             "Set as default view": "設為預設檢視",
-            "Default to this view when visiting": "訪問以下頁面時預設開啟此檢視：",
+            "Default to this view when visiting": "存取以下頁面時預設開啟此檢視：",
 
         "Assigned to me": "分配給您",
         "Created by me": "由您建立",
@@ -22856,7 +22856,7 @@ defineI18nPage(I18N["zh-TW"], "issues", () => ({ // 議題頁面
                 "No saved views": "沒有已儲存的檢視",
             "Create view": "建立檢視",
                 "Build powerful views to keep track of work": "構建強大的檢視來跟蹤工作",
-                "Create your own views to quickly find and access your work.": "建立您自己的檢視以快速查詢和訪問您的工作。",
+                "Create your own views to quickly find and access your work.": "建立您自己的檢視以快速查詢和存取您的工作。",
                 "You have unsaved changes": "您有未儲存的更改",
                     "Are you sure you want to discard them?": "您確定要丟棄它們嗎？",
                     "OK": "確定",
@@ -22870,8 +22870,8 @@ defineI18nPage(I18N["zh-TW"], "issues", () => ({ // 議題頁面
 
         "Visibility": "可見性",
         "Repository visibility": "儲存庫可見性",
-        "Private repositories only": "只有私有儲存庫",
-        "Public repositories only": "只有公共儲存庫",
+        "Private repositories only": "只有私人儲存庫",
+        "Public repositories only": "只有公開儲存庫",
 
         "Organization": "組織",
         "Filter by organization or owner": "按組織或所有者篩選",
@@ -22944,7 +22944,7 @@ defineI18nPage(I18N["zh-TW"], "issues", () => ({ // 議題頁面
                 "Open pull request"  : "建立提取要求",
             "Pull request - Conversation tab": "提取要求 - 對話",
                 "Open in github.dev editor"  : "在 github.dev 編輯器中開啟",
-                "Open github.dev editor in a new tab"  : "在新標籤頁中開啟 github.dev 編輯器",
+                "Open github.dev editor in a new tab"  : "在新分頁中開啟 github.dev 編輯器",
                 "Submit comment": "提交留言",
                 "Submit comment and close or open pull request": "提交留言並關閉或重新開啟提取要求",
                 "Submit comment and close issue": "提交留言並關閉議題", // 議題
@@ -22957,8 +22957,8 @@ defineI18nPage(I18N["zh-TW"], "issues", () => ({ // 議題頁面
                 "Filter by or edit projects"   : "按專案篩選或編輯專案",
                 "Filter by or edit milestones" : "按里程碑篩選或編輯里程碑",
                 "Link an issue or pull request from the same repository": "連結同一儲存庫的議題或提取要求",
-                "Reply (quoting selected text)": "答覆（引用所選文本）",
-                "Open saved replies": "開啟快捷回覆（引用所選文本）",
+                "Reply (quoting selected text)": "答覆（引用所選文字）",
+                "Open saved replies": "開啟快捷回覆（引用所選文字）",
                 "Insert saved reply (with open saved replies)": "插入快捷回覆（開啟快捷回覆）",
                 "Toggle visibility of all collapsed review comments instead of just the current one": "切換所有已摺疊的審查意見的可見性，而不僅僅是當前的審查意見",
             "Pull request - Files changed tab": "提取要求 - 檔案更改標籤卡",
@@ -23104,9 +23104,9 @@ defineI18nPage(I18N["zh-TW"], "issues", () => ({ // 議題頁面
             "Linked": "已連結",
                 "Has linked": "包含已連結",
                 "Exclude linked": "排除已連結",
-            "Archived": "已歸檔",
-                "Has archived": "包含已歸檔",
-                "Exclude archived": "排除已歸檔",
+            "Archived": "已封存",
+                "Has archived": "包含已封存",
+                "Exclude archived": "排除已封存",
                 "True": "是",
                 "False": "否",
             "Reaction count": "表情回應數",
@@ -23232,7 +23232,7 @@ defineI18nPage(I18N["zh-TW"], "pulls", () => ({ // 提取要求頁面
             "Default view options": "預設檢視選項",
             "View options": "檢視選項",
             "Set as default view": "設為預設檢視",
-            "Default to this view when visiting /pulls": "訪問 /pulls 時預設使用此檢視",
+            "Default to this view when visiting /pulls": "存取 /pulls 時預設使用此檢視",
 
         "Inbox": "收件箱",
             "Needs your review": "需要您的審查",
@@ -23254,7 +23254,7 @@ defineI18nPage(I18N["zh-TW"], "pulls", () => ({ // 提取要求頁面
             "About the “Waiting for review or checks” section": "關於“等待審查或檢查”版塊",
             "About the “Needs action” section": "關於“需要操作”版塊",
             "About the “Ready to merge” section": "關於“準備合併”版塊",
-            "When a pull request needs your review or attention, it'll appear here.": "當一個提取要求需要您的審查或關注時，它將出現在這裡。",
+            "When a pull request needs your review or attention, it'll appear here.": "當一個提取要求需要您的審查或追蹤時，它將出現在這裡。",
             "Awaiting approval": "等待批准",
             "Customize sections": "自訂版塊", // 右上角設定
                 "Loading customize sections...": "正在載入自訂版塊…",
@@ -23271,7 +23271,7 @@ defineI18nPage(I18N["zh-TW"], "pulls", () => ({ // 提取要求頁面
                 "Your pull requests that are ready to merge": "已準備好合併的提取要求",
                 "Merging": "合併中",
                 "Your pull requests that are currently merging or are in the merge queue": "正在合併中或處於合併佇列的提取要求",
-                "Reset to default": "重置為預設",
+                "Reset to default": "重設為預設",
                     "More options for Needs your review": "需要您的審查",
                     "More options for Needs your teams' review": "需要您團隊的審查",
                     "More options for Your drafts": "您的草案",
@@ -23293,14 +23293,14 @@ defineI18nPage(I18N["zh-TW"], "pulls", () => ({ // 提取要求頁面
                 "Select all": "全選",
                 "Select": "選擇",
                 "Loading repositories...": "載入儲存庫中...",
-                "Use the search to find specific items": "使用搜索查詢特定專案",
+                "Use the search to find specific items": "使用搜尋查詢特定專案",
                 "Search or filter": "搜尋或篩選",
                 // "Fork": "Fork",
                     "Exclude fork": "排除Fork",
-                "Mirror": "映象",
-                    "Exclude mirror": "排除映象",
-                "License": "許可證",
-                    "Exclude license": "排除許可證",
+                "Mirror": "鏡像",
+                    "Exclude mirror": "排除鏡像",
+                "License": "授權",
+                    "Exclude license": "排除授權",
                 "Visibility": "可見性",
                     "Exclude visibility": "排除可見性",
                     "Internal": "內部",
@@ -23309,16 +23309,16 @@ defineI18nPage(I18N["zh-TW"], "pulls", () => ({ // 提取要求頁面
                 "Total good-first issues": "好的首發議題總數",
                 "Has": "包含檔案",
                 "Total help-wanted issues": "求助議題總數",
-                "License": "許可證",
-                "Mirror": "映象",
+                "License": "授權",
+                "Mirror": "鏡像",
                 "Size (Kb)": "大小 (Kb)",
                 "Sponsorable": "可接受贊助",
-                "Text": "文本",
+                "Text": "文字",
                 "Total topics": "主題總數",
                 "Template": "範本",
                 "Topic": "話題",
                 "Visibility": "可見性",
-                "Admin Access": "管理員訪問許可權",
+                "Admin Access": "管理員存取權限",
                 "Contributions": "貢獻",
 
         // 搜尋結果框上邊欄
@@ -23363,7 +23363,7 @@ defineI18nPage(I18N["zh-TW"], "repos", () => ({
         "My contributions": "我的貢獻",
         "My repositories": "我的儲存庫",
         "My forks": "我的Fork",
-        "Admin access": "擁有管理許可權",
+        "Admin access": "擁有管理權限",
 
         "Views": "檢視",
         "No saved views": "沒有儲存的檢視",
@@ -23380,12 +23380,12 @@ defineI18nPage(I18N["zh-TW"], "repos", () => ({
                 "Exclude visibility": "排除可見性",
                 "Internal": "內部",
             "Exclude fork": "排除Fork",
-            "Mirror": "映象",
-                "Exclude mirror": "排除映象",
+            "Mirror": "鏡像",
+                "Exclude mirror": "排除鏡像",
             "Language": "程式碼語言",
                 "Exclude language": "排除程式碼語言",
-            "License": "許可證",
-                "Exclude license": "排除許可證",
+            "License": "授權",
+                "Exclude license": "排除授權",
             "Exclude": "排除",
             "True": "是",
             "False": "否",
@@ -23423,7 +23423,7 @@ defineI18nPage(I18N["zh-TW"], "search", () => ({ // 搜尋頁面
         "in": "在",
         "View topic": "檢視主題", //搜尋結果中的主題
         // 搜尋 https://github.com/search >>>>>>>>>>>>>>>>>>>>>>>>
-            "Search GitHub": "在 GitHub 上搜索",
+            "Search GitHub": "在 GitHub 上搜尋",
 
             // ProTip
             "ProTip!": "專業提示！",
@@ -23437,7 +23437,7 @@ defineI18nPage(I18N["zh-TW"], "search", () => ({ // 搜尋頁面
             // 搜尋技巧 對話方塊 (忽略 不翻譯)
             "Search cheat sheet": "搜尋小技巧",
             "GitHub’s search supports a variety of different operations. Here’s a quick cheat sheet for some of the common searches.": "GitHub 的搜尋支援各種不同的操作。下面是一些常見搜尋的快速小抄。",
-            "For more information, visit our": "更多有關資訊，請訪問我們的",
+            "For more information, visit our": "更多有關資訊，請存取我們的",
             "search help section": "搜尋幫助章節",
             "Basic search": "基本搜尋",
             "This search": "關鍵規則",
@@ -23479,18 +23479,18 @@ defineI18nPage(I18N["zh-TW"], "search", () => ({ // 搜尋頁面
             "Advanced": "高階搜尋",
                 "Owner": "所有者",
                 "Size": "尺寸",
-                "Number of followers": "關注數",
+                "Number of followers": "追蹤數",
                 "Number of forks": "Fork數",
                 "Number of stars": "星號數",
                 "Date created": "建立日期",
                 "Date pushed": "推送日期",
                 "Topic": "話題",
-                "License": "許可證",
-                "Archived": "歸檔",
+                "License": "授權",
+                "Archived": "封存",
 
                 // &type=code
                 "Symbol": "符號",
-                "Exclude archived": "排除歸檔",
+                "Exclude archived": "排除封存",
 
                 // &type=issues
                 "Close reason": "關閉原因",
@@ -23573,8 +23573,8 @@ defineI18nPage(I18N["zh-TW"], "search", () => ({ // 搜尋頁面
                 "Most downloads": "最多下載",
                 "Fewest downloads": "最少下載",
                 // 使用者
-                "Most followers": "最多關注者",
-                "Fewest followers": "最少關注者",
+                "Most followers": "最多追蹤者",
+                "Fewest followers": "最少追蹤者",
                 "Most recently joined": "最近加入",
                 "Fewest recently joined": "最早加入",
                 "Least recently joined": "最早加入",
@@ -23621,7 +23621,7 @@ defineI18nPage(I18N["zh-TW"], "search", () => ({ // 搜尋頁面
                         // 對話方塊
                         "Provide feedback": "提供意見回饋",
                             "We read every piece of feedback, and take your input very seriously.": "我們認真閱讀每一份意見提供意見，並非常重視您的建議。",
-                            "Include my email address so I can be contacted": "附上我的電子電子郵件地址以便於聯絡",
+                            "Include my email address so I can be contacted": "附上我的電子郵件地址以便於聯絡",
                             "Submit feedback": "提交",
 
             // &type=code
@@ -23635,7 +23635,7 @@ defineI18nPage(I18N["zh-TW"], "search", () => ({ // 搜尋頁面
                 "matche in the full file": "處匹配",
                 "matches in the full file": "處匹配",
                 // 未登入
-                "Sign in to search code on GitHub": "登入以在 GitHub 上搜索程式碼",
+                "Sign in to search code on GitHub": "登入以在 GitHub 上搜尋程式碼",
                 "Before you can access our code search functionality please sign in or create a free account.": "在使用程式碼搜尋功能之前，請先登入或建立一個免費帳戶。",
 
             // &type=issues
@@ -23696,10 +23696,10 @@ defineI18nPage(I18N["zh-TW"], "search", () => ({ // 搜尋頁面
                 "The path qualifier can search the entire file path, not just the extension, and supports regular expressions. For more information, see our": "路徑限定符可以搜尋整個檔案路徑，而不僅僅是副檔名，並且支援正規表示式。更多資訊，請參閱我們的",
 
             "Why wasn't my code found?": "為什麼找不到我的程式碼？",
-                "When you search within a repository for the first time, please note that the repository undergoes indexing.": "首次在儲存庫中搜索時，請注意儲存庫會進行索引。",
+                "When you search within a repository for the first time, please note that the repository undergoes indexing.": "首次在儲存庫中搜尋時，請注意儲存庫會進行索引。",
                 "This process may take a few minutes.": "這一過程可能需要幾分鐘。",
 
-                "The index currently includes more than 70 million popular public repositories, plus all private repositories that users search for.": "該索引目前包括超過 7000 萬個熱門公共儲存庫，以及使用者搜尋的所有私有儲存庫。",
+                "The index currently includes more than 70 million popular public repositories, plus all private repositories that users search for.": "該索引目前包括超過 7000 萬個熱門公開儲存庫，以及使用者搜尋的所有私人儲存庫。",
                 "Beyond that, we also don't include all files in the search index:": "除此之外，我們也不會將所有檔案都納入搜尋索引：",
                     "Vendored and generated code is excluded": "排除供應和生成的程式碼",
                     "Empty files and files over 350 kiB are excluded": "排除空檔案和超過 350 kiB 的檔案",
@@ -23711,13 +23711,13 @@ defineI18nPage(I18N["zh-TW"], "search", () => ({ // 搜尋頁面
 
             "Regular expressions": "正規表示式",
                 "Sparse followed by index:": "稀疏跟隨索引：",
-                "Lines that end with return:": "以回車結束的行：",
+                "Lines that end with return:": "以換行字元結尾的行：",
                 "File paths matching:": "檔案路徑匹配：",
 
                 "Note that you'll have to escape any slashes in the regex. For more information, see our": "注意，您必須在 正規表示式中轉義任何斜線。更多資訊，請參閱我們的",
 
             "Saved searches": "儲存搜尋",
-                "Always searching within the same organization or set of repositories? Try constructing a query and click the save button in the top right corner.": "總是在同一個組織或一組儲存庫中搜索？請嘗試建立一個查詢，然後點選右上角的儲存按鈕。",
+                "Always searching within the same organization or set of repositories? Try constructing a query and click the save button in the top right corner.": "總是在同一個組織或一組儲存庫中搜尋？請嘗試建立一個查詢，然後點選右上角的儲存按鈕。",
 
             "You could try an": "您可以嘗試",
 
@@ -23739,10 +23739,10 @@ defineI18nPage(I18N["zh-TW"], "search", () => ({ // 搜尋頁面
             "With this many forks": "指定Fork數",
             "Of this size": "儲存庫大小",
             "Pushed to": "推送於",
-            "With this license": "用何種許可證",
-                "Any license": "任意許可證",
-                "Licenses": "許可證",
-                "License families": "許可證系列",
+            "With this license": "用何種授權",
+                "Any license": "任意授權",
+                "Licenses": "授權",
+                "License families": "授權系列",
             "Return repositories": "搜尋結果",
             "not": "不",
             // "and": "要",
@@ -23777,8 +23777,8 @@ defineI18nPage(I18N["zh-TW"], "search", () => ({ // 搜尋頁面
             "Users options": "使用者選項",
             "With this full name": "使用者全稱",
             "From this location": "來自哪裡",
-            "With this many followers": "有多少關注者",
-            "With this many public repositories": "有多少公共儲存庫",
+            "With this many followers": "有多少追蹤者",
+            "With this many public repositories": "有多少公開儲存庫",
             "Working in this language": "擅長什麼語言",
             "Wiki options": "Wiki 選項",
 
@@ -23833,7 +23833,7 @@ defineI18nPage(I18N["zh-TW"], "discussions", () => ({
     "regexp": [ // 正規表示式翻譯
         [/^(.+ · #\d+) was created by ([^\s]+) (.+)$/, function (all, discussion, author, date) {
             const translatedDate = I18N["zh-TW"]["public"]["time-regexp"].reduce((text, [pattern, replacement]) => text.replace(pattern, replacement), date);
-            return `${discussion} 由 ${author} 創建於 ${translatedDate}`;
+            return `${discussion} 由 ${author} 建立於 ${translatedDate}`;
         }],
     ],
     "title": {
@@ -23848,8 +23848,8 @@ defineI18nPage(I18N["zh-TW"], "gist", () => ({ // 程式碼片段頁面
         // 快捷鍵
         "Site wide shortcuts": "全域快捷鍵",
         "Gists": "程式碼片段",
-        "Go to Code": "跳轉到程式碼",
-        "Go to Revisions": "跳轉到修訂",
+        "Go to Code": "前往程式碼",
+        "Go to Revisions": "前往修訂",
 
         "Instantly share code, notes, and snippets.": "即時分享您的程式碼，筆記，片段，以及靈感。",
         "Search…": "搜尋…", // 未登入
@@ -23868,15 +23868,15 @@ defineI18nPage(I18N["zh-TW"], "gist", () => ({ // 程式碼片段頁面
 
         // 左側使用者資訊欄
         "Change your avatar": "修改頭像",
-        "follower": "關注者",
-        "followers": "關注者",
-        "following": "關注",
+        "follower": "追蹤者",
+        "followers": "追蹤者",
+        "following": "追蹤",
         "Joined": "加入於",
         "View GitHub Profile": "檢視 GitHub 個人資料",
 
         "Create new gist": "建立片段",
         // 右上角個人圖示下拉選單
-            "Signed in as": "登入身份為",
+            "Signed in as": "登入身分為",
             "Your gists": "我的程式碼片段",
             "Starred gists": "我的星號程式碼片段",
             "Help": "幫助",
@@ -23901,7 +23901,7 @@ defineI18nPage(I18N["zh-TW"], "gist", () => ({ // 程式碼片段頁面
         "Gist description…": "片段描述…",
         "Filename including extension…": "檔名 (包括副檔名)…",
         "Create secret gist": "建立私密片段",
-        "Secret gists are hidden by search engines but visible to anyone you give the URL to.": "私密片段對搜尋引擎不可見，對直接訪問您分享的連結可見。",
+        "Secret gists are hidden by search engines but visible to anyone you give the URL to.": "私密片段對搜尋引擎不可見，對直接存取您分享的連結可見。",
         "Create public gist": "建立公開片段",
         "Public gists are visible to everyone.": "公開片段對所有人可見。",
 
@@ -23931,7 +23931,7 @@ defineI18nPage(I18N["zh-TW"], "gist", () => ({ // 程式碼片段頁面
         "Public": "公開",
         "Secret": "私密",
 
-        "Created": "創建於",
+        "Created": "建立於",
         "Last active": "最後活動於",
         "Forked from": "Fork 自",
         "— forked from": "— Fork 自",
@@ -24138,20 +24138,20 @@ defineI18nPage(I18N["zh-TW"], "login/oauth", () => ({ // 應用授權
             "Email addresses": "電子郵件信箱地址",
             "(read)": "(唯讀)",
             "View your email addresses": "檢視您的電子郵件信箱地址",
-            "Authorizing will redirect to": "授權將重定向到",
+            "Authorizing will redirect to": "授權將重新導向到",
             "Not": "不由",
             "owned or operated by GitHub": "GitHub 擁有或運營",
-            "Created": "創建於",
+            "Created": "建立於",
             "GitHub users": "GitHub 使用者",
 
         // OAuth 應用安裝授權 /login/oauth/authorize?client_id=<client-id>&redirect_uri=<redirect-uri>&scope=<scope>&state=<>
         // 示例 /login/oauth/authorize?client_id=78a2ba87f071c28e65bb&redirect_uri=https%3A%2F%2Fcircleci.com%2Fauth%2Fgithub%3Freturn-to%3D%252Fdashboard%253Futm_medium%253Dpartner%2526utm_campaign%253Dghmarketplace%2526utm_source%253Dgithub&scope=repo%2Cuser%3Aemail&state=uZ9BTIkhQ3_98icRI09o1L1HJmfvIO8gK3FDGwytNAzbBRzXwTge440cKS7NaGtvS0tqCR_HzGMH2z3p
-            "wants to access your": "想訪問您的",
+            "wants to access your": "想存取您的",
             "account": "帳戶",
             "Public and": "公共庫和",
             "private": "私有庫",
             "This application will be able to": "該應用將能夠",
-            "read and write all public and private repository data": "讀寫所有公共和私有儲存庫資料",
+            "read and write all public and private repository data": "讀寫所有公共和私人儲存庫資料",
             ". This includes the following:": "。這包括以下內容：",
             "Wikis": "Wiki",
             "Webhooks and services": "Web 鉤子和服務",
@@ -24162,46 +24162,46 @@ defineI18nPage(I18N["zh-TW"], "login/oauth", () => ({ // 應用授權
             "Email addresses (read-only)": "電子郵件信箱地址(唯讀)",
             "This application will be able to read your private email addresses.": "此應用將能夠讀取您的私人電子郵件信箱地址。",
 
-            "Organization access": "組織訪問",
+            "Organization access": "組織存取",
                 "Request": "請求",
-                "This organization allows the application to access organization data as described in the permissions above.": "該組織允許應用訪問上述許可權中所述的組織資料。",
-                "Until access is granted by an owner, the application cannot access the organization’s private data or modify its public data.": "在所有者授予訪問許可權之前，應用無法訪問組織的私有資料或修改其公共資料。",
-                "The application cannot access this organization’s private data or modify its public data.": "應用無法訪問該組織的私有資料或修改其公共資料。",
+                "This organization allows the application to access organization data as described in the permissions above.": "該組織允許應用存取上述權限中所述的組織資料。",
+                "Until access is granted by an owner, the application cannot access the organization’s private data or modify its public data.": "在所有者授予存取權限之前，應用無法存取組織的私有資料或修改其公共資料。",
+                "The application cannot access this organization’s private data or modify its public data.": "應用無法存取該組織的私有資料或修改其公共資料。",
 
-            // >>>>>具體的許可權不打算漢化<<<<<<<
+            // >>>>>具體的權限不打算漢化<<<<<<<
 
             "Owned & operated by GitHub": "由 GitHub 擁有和運營",
 
-        // 第五頁 即將跳轉到 重定向頁面
-            "You are being redirected to the authorized application.": "您將被重定向到授權的應用。",
-            "If your browser does not redirect you back, please visit": "如果您的瀏覽器沒有將您重定向回來，請",
-            "If your browser does not redirect you back, please": "如果您的瀏覽器沒有將您重定向回來，請",
+        // 第五頁 即將前往 重新導向頁面
+            "You are being redirected to the authorized application.": "您將被重新導向到授權的應用。",
+            "If your browser does not redirect you back, please visit": "如果您的瀏覽器沒有將您重新導向回來，請",
+            "If your browser does not redirect you back, please": "如果您的瀏覽器沒有將您重新導向回來，請",
             "click here": "點選這裡",
             "this setup page": "點選這裡",
             "to continue.": "繼續。",
             "would like permission to:": "希望獲得以下許可：",
-            "Know which resources you can access": "瞭解您可以訪問哪些資源",
+            "Know which resources you can access": "瞭解您可以存取哪些資源",
 
         // 選擇帳戶授權 https://github.com/login/oauth/select_account?*
             //"Select user to authorize": "選擇使用者進行授權",
-            //"Signed in as": "登入身份為",
+            //"Signed in as": "登入身分為",
             "From the options below, choose which account you would like to use to authorize this app.": "從下面的選項中，選擇您要使用哪個帳戶來授權此應用程式。",
             "Use a different account": "使用其他帳戶",
 
     },
     "regexp": [ // 正規表示式翻譯
         // /login/oauth/authorize?client_id=Iv1.1a4d20f84a40d790&state=login
-        [/Verify your GitHub identity/, "驗證您的 GitHub 身份"],
+        [/Verify your GitHub identity/, "驗證您的 GitHub 身分"],
         [/Select user to authorize ([^ ]+)/, "選擇使用者進行授權 $1"],
-        [/Signed in as/, "登入身份為 "],
-        [/has not been installed on any accounts you have access to./, "尚未安裝在您有權訪問的任何帳戶上。"],
+        [/Signed in as/, "登入身分為 "],
+        [/has not been installed on any accounts you have access to./, "尚未安裝在您有權存取的任何帳戶上。"],
         [/Learn more about/, "瞭解更多關於"],
         [/More than ([^ ]+)/, "超過 $1"],
         // /apps/codacy-production/installations/new/permissions?target_id=7850715
         // [/Install & Authorize on your personal account/, "安裝和授權到您的個人帳戶"],
         // [/Install & Authorize/, "安裝和授權"],
         [/Authorize ([^ ]+)/, "授權 $1"], // /login/oauth/authorize?client_id=Iv1.1a4d20f84a40d790&state=login 調整位置避免覆蓋
-        // [/Installing and authorizing (.*) immediately grants these permissions on your account:/, "安裝和授權 $1 則會立即授予您帳戶的以下許可權："],
+        // [/Installing and authorizing (.*) immediately grants these permissions on your account:/, "安裝和授權 $1 則會立即授予您帳戶的以下權限："],
         [/Selected (\d+) repositor(y|ies)./, "選擇了 $1 個儲存庫。"],
     ],
 }));
@@ -24233,9 +24233,9 @@ defineI18nPage(I18N["zh-TW"], "explore", () => ({ // 探索頁面
                 "This recommendation was generated by GitHub computers": "此推薦由 GitHub 計算機生成",
                 "Based on repositories you’ve starred": "基於您加上星號的儲存庫",
                 "Based on topics you've starred": "基於您加上星號的主題",
-                "Based on people you follow": "基於您關注的人",
+                "Based on people you follow": "基於您追蹤的人",
                 "Based on repositories you’ve viewed": "基於您檢視過的儲存庫",
-                "Based on your public repository contributions": "基於您對公共儲存庫的貢獻",
+                "Based on your public repository contributions": "基於您對公開儲存庫的貢獻",
                 "App recommended by GitHub": "GitHub 推薦的應用",
                 "Staff pick": "員工精選",
                 "This recommendation was created by GitHub staff": "此推薦由 GitHub 工作人員建立",
@@ -24279,7 +24279,7 @@ defineI18nPage(I18N["zh-TW"], "explore", () => ({ // 探索頁面
         [/([\d,]+) more/, "其他 $1 項"],
         [/([\d,]+) starred topics?/, "$1 個星號主題"],
         [/([\d,]+) starred repositories?/, "$1 個星號儲存庫"],
-        [/There are ([\d,]+) public repositories? matching this topic/, "有 $1 個公共儲存庫與此主題相匹配"],
+        [/There are ([\d,]+) public repositories? matching this topic/, "有 $1 個公開儲存庫與此主題相匹配"],
         [/See the ([\d,]+) items? in this collection/, "檢視該系列中的 $1 個專案"],
         [/Topic: ([^ ]+)/, "主題：$1"],
     ],
@@ -24335,18 +24335,18 @@ defineI18nPage(I18N["zh-TW"], "topics", () => ({ // 探索-->主題頁面
                 "Curate this topic": "整理此主題",
             "Add this topic to your repo": "將此主題新增到您的儲存庫",
                 "To associate your repository with the": "將您的儲存庫與",
-                "topic, visit your repo's landing page and select \"manage topics.\"": "主題關聯，請訪問儲存庫的登入頁面，然後選擇 “管理主題”。",
+                "topic, visit your repo's landing page and select \"manage topics.\"": "主題關聯，請存取儲存庫的登入頁面，然後選擇 “管理主題”。",
 
             // 沒有任何儲存庫
                 // 原句：The <主題名> topic hasn't been used on any public repositories, yet.
                 "The": " ",
-                    "topic hasn't been used on any public repositories, yet.": "尚未被任何公共儲存庫使用。",
+                    "topic hasn't been used on any public repositories, yet.": "尚未被任何公開儲存庫使用。",
                 "Explore topics": "探索主題",
 
     },
     "regexp": [ // 正規表示式翻譯
-        [/followers?/, "個關注者"],
-        [/Here are ([\d,]+) public repositories? matching this topic.../, "有 $1 個公共儲存庫與此主題相匹配"],
+        [/followers?/, "個追蹤者"],
+        [/Here are ([\d,]+) public repositories? matching this topic.../, "有 $1 個公開儲存庫與此主題相匹配"],
         [/Topic: ([^ ]+)/, "主題：$1"],
     ],
     "title": {
@@ -24370,9 +24370,9 @@ defineI18nPage(I18N["zh-TW"], "trending", () => ({ // 熱門頁面
         "Get email updates": "獲取電子郵件更新",
         "Change email updates": "更改電子郵件更新", // 已設定郵件更新通知
 
-        "See what the GitHub community is most excited about today.": "看看 GitHub 社群今天最受關注的專案。",
-        "See what the GitHub community is most excited about this week.": "看看 GitHub 社群本週最受關注的專案。",
-        "See what the GitHub community is most excited about this month.": "看看 GitHub 社群本月最受關注的專案。",
+        "See what the GitHub community is most excited about today.": "看看 GitHub 社群今天最受追蹤的專案。",
+        "See what the GitHub community is most excited about this week.": "看看 GitHub 社群本週最受追蹤的專案。",
+        "See what the GitHub community is most excited about this month.": "看看 GitHub 社群本月最受追蹤的專案。",
 
         "These are the developers building the hot tools today.": "這些是今天建立熱門專案的開發人員。",
         "These are the developers building the hot tools this week.": "這些是本週建立熱門專案的開發人員。",
@@ -24443,7 +24443,7 @@ defineI18nPage(I18N["zh-TW"], "collections", () => ({ // 集合頁面
         "GitHub Sponsors": "GitHub 贊助者",
         "Get email updates": "獲取電子郵件更新",
         "Change email updates": "更改電子郵件更新", // 已設定郵件更新通知
-        "Curated lists and insight into burgeoning industries, topics, and communities.": "精心策劃的列表和對新興行業、主題和社群的見解。",
+        "Curated lists and insight into burgeoning industries, topics, and communities.": "精心策劃的列表和對新興產業、主題和社群的見解。",
         "Create a collection": "建立一個集合",
         "Suggest edits": "建議修改",
     },
@@ -24523,7 +24523,7 @@ defineI18nPage(I18N["zh-TW"], "sponsors", () => ({ // 贊助介面
             // 右側欄
             "towards": "達成",
             "goal": "目標",
-            "Sponsor as": "贊助身份為",
+            "Sponsor as": "贊助身分為",
 
             "Hover over your avatar to review the badge you'll get that shows": "當滑鼠懸停在您的頭像時，將顯示",
             "you're a sponsor.": "的贊助者徽章。",
@@ -24546,13 +24546,13 @@ defineI18nPage(I18N["zh-TW"], "sponsors", () => ({ // 贊助介面
                 "and start receiving funding.": "並開始獲得資金。",
                 "Your profile isn't live yet. We need more information to continue.": "您的個人資料尚未上線。我們需要更多資訊才能繼續。",
                 "Confirm your": "確認您帳戶的",
-                "GitHub two-factor authentication": "GitHub 雙因素身份驗證",
+                "GitHub two-factor authentication": "GitHub 雙重身分驗證",
                 "for your account.": "。",
                 "Publish your GitHub Sponsors profile": "釋出您的 GitHub 贊助者個人資料",
                 "Completed steps": "已完成步驟",
                 "Fill out your": "填寫您的",
                 "profile details": "個人資料詳情",
-                "Confirm Your Identity": "確認您的身份",
+                "Confirm Your Identity": "確認您的身分",
                 "First name": "名字",
                 "Last name": "姓氏",
                 "(Street, P.O. box)": "（街道，郵政信箱）",
@@ -24566,7 +24566,7 @@ defineI18nPage(I18N["zh-TW"], "sponsors", () => ({ // 贊助介面
                 "VAT/GST ID": "增值稅/消費稅編號",
                 "Save billing information": "儲存帳單資訊",
             // 聯絡電子郵件信箱
-                "Select a verified email address for us to contact you about your GitHub Sponsors profile. This will not be shared publicly. You can manage verified email addresses in your": "選擇一個經過驗證的電子電子郵件地址，以便我們就您的 GitHub 贊助者資料與您聯絡。該地址不會公開共享。您可以在您的",
+                "Select a verified email address for us to contact you about your GitHub Sponsors profile. This will not be shared publicly. You can manage verified email addresses in your": "選擇一個經過驗證的電子郵件地址，以便我們就您的 GitHub 贊助者資料與您聯絡。該地址不會公開共享。您可以在您的",
             // 收款方式
                 "Bank account": "銀行帳戶",
                     "Use a bank account to receive your sponsorships. Note: If you use a personal bank account, your country may tax your GitHub Sponsors payouts as personal income.": "使用銀行帳戶接收您的贊助。注意：如果您使用個人銀行帳戶，您所在的國家/地區可能會將您的 GitHub 贊助者 付款作為個人收入徵稅。",
@@ -24589,8 +24589,8 @@ defineI18nPage(I18N["zh-TW"], "sponsors", () => ({ // 贊助介面
             "GitHub Sponsors documentation": "GitHub 贊助者文件",
             "Your profile is pending approval, and isn't live yet.": "您的個人資料正在等待稽核，尚未上線。",
             "You've submitted your profile for approval! Your profile will go live as soon as it's approved by a staff member.": "您已提交個人資料等待稽核！工作人員稽核通過後，您的個人資料將立即上線。",
-            "identity": "身份",
-            "Fill out bank, identity, and tax information.": "填寫銀行、身份和稅務資訊。",
+            "identity": "身分",
+            "Fill out bank, identity, and tax information.": "填寫銀行、身分和稅務資訊。",
             "Create a": "建立",
             "Stripe Connect account": "Stripe Connect 帳戶",
             "Complete the required documentation": "完成所需文件",
@@ -24674,15 +24674,15 @@ defineI18nPage(I18N["zh-TW"], "sponsors", () => ({ // 贊助介面
             "Get a shoutout on Twitter": "在 Twitter 上獲得公開致謝",
             "$50 one time": "$50/次",
             "Earn a mention in our Release notes": "在釋出說明中獲得致謝",
-            "Access To Code": "訪問程式碼",
-            "Access to private repositories": "訪問私有儲存庫",
-            "Access to pre-release builds of my project": "訪問專案的預釋出版本",
-            "Get a company license for my project": "獲得我的專案的公司許可證",
-            "Get access to my sponsorware repository": "訪問我的贊助軟體儲存庫",
+            "Access To Code": "存取程式碼",
+            "Access to private repositories": "存取私人儲存庫",
+            "Access to pre-release builds of my project": "存取專案的預釋出版本",
+            "Get a company license for my project": "獲得我的專案的公司授權",
+            "Get access to my sponsorware repository": "存取我的贊助軟體儲存庫",
             "Community And Education": "社群與教育",
             "You'll receive my weekly newsletter updates": "您將收到我的每週新聞通訊更新",
             "Join my community chat space": "加入我的社群聊天空間",
-            "Access to my videos, screencasts, and tutorials": "訪問我的影片、錄屏和教程",
+            "Access to my videos, screencasts, and tutorials": "存取我的影片、錄屏和教程",
             "Facetime And Consulting": "FaceTime 與諮詢",
             "I'll join your company chat app for help and support": "我將加入您公司的聊天應用提供幫助和支援",
             "$200 one time": "$200/次",
@@ -24747,7 +24747,7 @@ defineI18nPage(I18N["zh-TW"], "sponsors", () => ({ // 贊助介面
             "Read our payments FAQ": "閱讀付款常見問題",
 
         // 贊助者儀表板 - 設定 https://github.com/sponsors/<user-name>/dashboard/settings
-            "Select an email address for us to contact you about your GitHub Sponsors profile. This will not be shared publicly.": "請選擇一個電子郵件信箱地址，以便我們就您的 GitHub 贊助者個人資料與您聯絡。該郵箱不會公開。",
+            "Select an email address for us to contact you about your GitHub Sponsors profile. This will not be shared publicly.": "請選擇一個電子郵件信箱地址，以便我們就您的 GitHub 贊助者個人資料與您聯絡。該電子郵件信箱不會公開。",
             "Choose which events you'll receive emails for.": "選擇您將接收郵件通知的事件。",
             "New sponsorships": "新贊助",
             "Sponsorship upgraded": "贊助升級",
@@ -24782,7 +24782,7 @@ defineI18nPage(I18N["zh-TW"], "sponsors", () => ({ // 贊助介面
                 ", you will get an email from us when your application has been reviewed.": "，您的申請經審查後您將收到我們的電子郵件。", // 審查結果不一定是“通過”。也可能是未通過
                 "If you don't have an eligible bank account, don't worry! We're working hard to get more countries out of beta soon. Join the waitlist to be the first to know.": "如果您沒有符合條件的銀行帳戶，也不用擔心！我們正在努力讓更多的國家或地區通過測試。加入等候名單，第一時間獲知訊息。",
             "Contact email": "聯絡電子郵件信箱",
-                "Select a verified email address for us to contact you about your GitHub Sponsors profile. This will not be shared publicly.": "請選擇一個經過驗證的電子郵件信箱地址，以便我們就您的 GitHub 贊助者個人資料與您聯絡。該郵箱地址不會公開。",
+                "Select a verified email address for us to contact you about your GitHub Sponsors profile. This will not be shared publicly.": "請選擇一個經過驗證的電子郵件信箱地址，以便我們就您的 GitHub 贊助者個人資料與您聯絡。該電子郵件地址不會公開。",
                 "You can manage verified email addresses in your": "您可以管理已驗證的電子郵件信箱地址在您的",
                 "email settings": "電子郵件信箱設定",
             "Country or region of residence": "居住的國家或地區",
@@ -24825,7 +24825,7 @@ defineI18nPage(I18N["zh-TW"], "sponsors", () => ({ // 贊助介面
                 "Fund the work of developers and projects you depend on.": "為您所依賴的開發者和專案提供資金。",
 
             // 左側欄
-                "Explore as": "使用以下身份進行探索",
+                "Explore as": "使用以下身分進行探索",
                 "Ecosystems": "生態系統",
                     "All ecosystems": "所有生態系統",
                 "Filters": "篩選",
@@ -24901,7 +24901,7 @@ defineI18nPage(I18N["zh-TW"], "sponsors", () => ({ // 贊助介面
                 "Or export a list of your dependencies on": "或者匯出您的依賴項列表",
                     "Explore Sponsors": "探索贊助者",
 
-                "A CSV is a type of file that contains the names of the people you want to sponsor and the sponsorship amount. We'll look for columns labeled Maintainer Username and Amount in USD. We'll safely ignore the rest of your columns. You can modify the file using a tool like Microsoft Excel, Google Sheets, or a text editor.": "CSV 是一種檔案型別，其中包含您想要贊助的人員的姓名和贊助金額。我們將查詢標有維護者使用者名稱和美元金額的列。我們將安全地忽略您的其餘專欄。您可以使用 Microsoft Excel、Google Sheets 或文本編輯器等工具修改該檔案。",
+                "A CSV is a type of file that contains the names of the people you want to sponsor and the sponsorship amount. We'll look for columns labeled Maintainer Username and Amount in USD. We'll safely ignore the rest of your columns. You can modify the file using a tool like Microsoft Excel, Google Sheets, or a text editor.": "CSV 是一種檔案型別，其中包含您想要贊助的人員的姓名和贊助金額。我們將查詢標有維護者使用者名稱和美元金額的列。我們將安全地忽略您的其餘專欄。您可以使用 Microsoft Excel、Google Sheets 或文字編輯器等工具修改該檔案。",
     },
     "regexp": [ // 正規表示式匹配
         [/You are previewing ([^ ]+)’s GitHub Sponsors profile./, "您正在預覽 $1 組織的 GitHub 贊助者個人資料。"], // sponsors/<org-name>?preview=true
@@ -25014,8 +25014,8 @@ defineI18nPage(I18N["zh-TW"], "account/organizations/new", () => ({ // 建立組
         // [/Welcome to/, "歡迎來到"],
         "Add organization members": "新增組織成員",
         "Organization members will be able to view repositories, organize into teams, review code, and tag other members using @mentions.": "組織成員將能夠使用 @提及來檢視儲存庫、組織成團隊、審查程式碼以及標記其他成員。",
-        "Learn more about permissions for organizations →": "瞭解更多關於組織許可權的資訊 →",
-        "Search by username, full name or email address": "搜尋使用者名稱、全名或郵箱地址",
+        "Learn more about permissions for organizations →": "瞭解更多關於組織權限的資訊 →",
+        "Search by username, full name or email address": "搜尋使用者名稱、全名或電子郵件地址",
         "Complete setup": "完成設定",
         "Skip this step": "跳過此步驟",
 
@@ -25035,7 +25035,7 @@ defineI18nPage(I18N["zh-TW"], "account/organizations/new", () => ({ // 建立組
     },
 }));
 
-defineI18nPage(I18N["zh-TW"], "account/enterprises/new", () => ({ // 選擇企業套餐
+defineI18nPage(I18N["zh-TW"], "account/enterprises/new", () => ({ // 選擇企業方案
     "static": {
         "30-day free trial": "免費試用 30 天",
         "Unlock GitHub's premium features": "解鎖 GitHub 高階功能",
@@ -25051,17 +25051,17 @@ defineI18nPage(I18N["zh-TW"], "account/enterprises/new", () => ({ // 選擇企�
         "Learn more about enterprise types": "深入瞭解企業型別",
         "Recommended for public and private work": "推薦用於公開和私有專案",
         "Enterprise with personal accounts": "使用個人帳戶的企業",
-        "For public, open source and private work, that allows members to access your repositories with their personal GitHub accounts.": "適用於公開、開源和私有專案。成員可以使用個人 GitHub 帳戶訪問您企業的儲存庫。",
+        "For public, open source and private work, that allows members to access your repositories with their personal GitHub accounts.": "適用於公開、開源和私有專案。成員可以使用個人 GitHub 帳戶存取您企業的儲存庫。",
         "Get started with personal accounts": "開始使用個人帳戶",
         "Recommended for internal work": "推薦用於內部專案",
         "Enterprise with managed users": "使用託管使用者的企業",
-        "For private and internal work only, with member accounts provisioned from your identity provider.": "僅適用於私有和內部專案。成員帳戶由您的身份提供商建立。",
+        "For private and internal work only, with member accounts provisioned from your identity provider.": "僅適用於私有和內部專案。成員帳戶由您的身分提供商建立。",
         "Choose which geographical location to store your data": "可選擇儲存資料的地區",
         "Get started with managed users": "開始使用託管使用者",
     },
     "title": {
         "static": {
-            "Choose an Enterprise plan": "選擇企業套餐",
+            "Choose an Enterprise plan": "選擇企業方案",
         },
     },
 }));
@@ -25090,12 +25090,12 @@ defineI18nPage(I18N["zh-TW"], "account/upgrade", () => ({ // 帳戶
                 "Includes everything in": "包含所有",
                 "GitHub Free": "GitHub 免費版",
                 "plus:": "以及：",
-                "Required reviewers in private repos": "私有儲存庫的必需審查者",
-                "Protected branches in private repos": "私有儲存庫的受保護分支",
-                "Repository insights in private repos": "私有儲存庫的儲存庫洞察",
-                "Wikis in private repos": "私有儲存庫的 Wiki",
-                "Pages in private repos": "私有儲存庫的 GitHub Pages",
-                "Code owners in private repos": "私有儲存庫的程式碼擁有者",
+                "Required reviewers in private repos": "私人儲存庫的必需審查者",
+                "Protected branches in private repos": "私人儲存庫的受保護分支",
+                "Repository insights in private repos": "私人儲存庫的儲存庫洞察",
+                "Wikis in private repos": "私人儲存庫的 Wiki",
+                "Pages in private repos": "私人儲存庫的 GitHub Pages",
+                "Code owners in private repos": "私人儲存庫的程式碼擁有者",
                 "3,000 minutes for GitHub Actions": "3,000 分鐘的 GitHub Actions 使用時長",
                 "2GB of GitHub Packages storage": "2GB 的 GitHub Packages 儲存空間",
                 "180 core-hours of Codespaces compute": "180 核心小時的程式碼空間計算時長",
@@ -25148,7 +25148,7 @@ defineI18nPage(I18N["zh-TW"], "marketplace", () => ({ // GitHub 市場
                         "Has input modality": "包含輸入模態",
                         "audio": "音訊",
                         "image": "圖片",
-                        "text": "文本",
+                        "text": "文字",
                     "Supported language": "支援的語言",
                         "No supported language": "無支援的語言",
                         "Has supported language": "包含支援的語言",
@@ -25176,7 +25176,7 @@ defineI18nPage(I18N["zh-TW"], "marketplace", () => ({ // GitHub 市場
                         "multipurpose": "多用途",
                         "rag": "RAG",
                         "reasoning": "推理",
-                        "summarization": "文本摘要",
+                        "summarization": "文字摘要",
                         "understanding": "理解",
                         "vision": "視覺",
 				    "Exclude": "排除",
@@ -25276,15 +25276,15 @@ defineI18nPage(I18N["zh-TW"], "marketplace", () => ({ // GitHub 市場
                 "Chat actions": "聊天操作",
                 "Bring GitHub into your conversations.": "將 GitHub 納入您的對話中。",
 
-            "Code quality": "程式碼質量",
-                "Code quality apps": "程式碼質量應用",
-                "Code quality actions": "程式碼質量操作",
-                "Automate your code review with style, quality, security, and test‑coverage checks when you need them.": "需要時，在樣式、質量、安全性和測試覆蓋率檢查方面，為您自動化程式碼審查。",
+            "Code quality": "程式碼品質",
+                "Code quality apps": "程式碼品質應用",
+                "Code quality actions": "程式碼品質操作",
+                "Automate your code review with style, quality, security, and test‑coverage checks when you need them.": "需要時，在樣式、品質、安全性和測試覆蓋率檢查方面，為您自動化程式碼審查。",
 
             "Code review": "程式碼審查",
                 "Code review apps": "程式碼審查應用",
                 "Code review actions": "程式碼審查操作",
-                "Ensure your code meets quality standards and ship with confidence.": "確保您的程式碼符合質量標準，並能放心交付。",
+                "Ensure your code meets quality standards and ship with confidence.": "確保您的程式碼符合品質標準，並能放心交付。",
 
             "Code Scanning Ready": "程式碼掃描",
                 "Code Scanning Ready apps": "程式碼掃描應用",
@@ -25294,7 +25294,7 @@ defineI18nPage(I18N["zh-TW"], "marketplace", () => ({ // GitHub 市場
             "Code search": "程式碼搜尋",
                 "Code search apps": "程式碼搜尋應用",
                 "Code search actions": "程式碼搜尋操作",
-                "Query, index, or hash the semantics of your source code.": "查詢、索引或雜湊您的原始碼語義。",
+                "Query, index, or hash the semantics of your source code.": "查詢、索引或雜湊您的原始碼語意。",
 
             "Container CI": "容器持續整合",
                 "Container CI apps": "容器 CI 應用",
@@ -25434,7 +25434,7 @@ defineI18nPage(I18N["zh-TW"], "marketplace", () => ({ // GitHub 市場
 
             "Pending orders": "未決訂單",
             "Review and complete your orders": "檢視並完成您的訂單",
-                "We noticed you started setting up some new plans but didn’t finish. You can complete your pending orders below or review any active subscriptions on the": "我們注意到您開始制定一些新計劃，但尚未完成。您可以完成下面的未決訂單或檢視任何有效的訂閱，途徑是訪問",
+                "We noticed you started setting up some new plans but didn’t finish. You can complete your pending orders below or review any active subscriptions on the": "我們注意到您開始制定一些新計劃，但尚未完成。您可以完成下面的未決訂單或檢視任何有效的訂閱，途徑是存取",
                 "billing overview page": "帳單概覽頁面",
             "Next: Confirm your installation location.": "下一步：確認您的安裝位置。",
 
@@ -25453,7 +25453,7 @@ defineI18nPage(I18N["zh-TW"], "marketplace", () => ({ // GitHub 市場
             "We noticed you’ve purchased some apps but didn't finish installing them. You can review and install them below.": "我們注意到您購買了一些應用，但尚未完成安裝。您可以在下面檢視並安裝它們。",
             "View or cancel any active subscriptions on the": "檢視或取消任何有效的訂閱",
             "Install": "安裝",
-            "Grant this app access to your GitHub account to complete installation.": "授予此應用訪問 GitHub 帳戶的許可權，以完成安裝。",
+            "Grant this app access to your GitHub account to complete installation.": "授予此應用存取 GitHub 帳戶的權限，以完成安裝。",
 
         // 應用介紹頁面 https://github.com/marketplace/<app-name>
         // 示例: https://github.com/marketplace/codacy 第一頁
@@ -25463,7 +25463,7 @@ defineI18nPage(I18N["zh-TW"], "marketplace", () => ({ // GitHub 市場
 
             // 新增
                 "Edit current plan": "編輯當前計劃",
-                "Configure account access": "設定帳戶訪問許可權",
+                "Configure account access": "設定帳戶存取權限",
 
             // 左側資訊欄
                 // 關於
@@ -25528,8 +25528,8 @@ defineI18nPage(I18N["zh-TW"], "marketplace", () => ({ // GitHub 市場
                 "/ month": "/ 月",
 
             "To complete this installation, you must": "要完成此安裝，您必須",
-            "grant this app access": "授予此應用的許可權",
-            "to your GitHub account.": "訪問您的 GitHub 帳戶。",
+            "grant this app access": "授予此應用的權限",
+            "to your GitHub account.": "存取您的 GitHub 帳戶。",
 
             "Cancel this plan": "取消計劃",
 
@@ -25573,7 +25573,7 @@ defineI18nPage(I18N["zh-TW"], "marketplace", () => ({ // GitHub 市場
                     "Installation": "安裝",
                     "Copy and paste the following snippet into your": "將以下程式碼段複製並貼上到您的",
                         "file.": "檔案。",
-                    "Learn more about this action in": "瞭解更多關於該操作的資訊，請訪問",
+                    "Learn more about this action in": "瞭解更多關於該操作的資訊，請存取",
 
                 // 關於
                     "Latest": "最新",
@@ -25594,22 +25594,22 @@ defineI18nPage(I18N["zh-TW"], "marketplace", () => ({ // GitHub 市場
         // GitHub 模型集合頁 https://github.com/marketplace/models
             "Select a Model": "選擇模型",
 
-            "Welcome to GitHub Models": "歡迎訪問 GiHub 模型",
+            "Welcome to GitHub Models": "歡迎存取 GiHub 模型",
                 "A catalog and playground of AI models to help you build AI features and products.": "一個AI模型目錄和執行場，幫助您構建AI特性和產品。",
 
             "Model switching:": "模型切換：",
                 "A single API key for all models & billing.": "一個 API 金鑰適用於所有模型和計費。",
             "Quick personal setup:": "快速個人設定：",
-                "GitHub PAT to install models in your projects.": "使用 GitHub 個人訪問權杖（PAT）在您的專案中安裝模型。",
+                "GitHub PAT to install models in your projects.": "使用 GitHub 個人存取權杖（PAT）在您的專案中安裝模型。",
             "Free to start:": "免費開始：",
                 "No charges until you hit our rate limits.": "在達到速率制限之前不收費。",
 
             "Select a model to get started, or": "選擇一個模型開始，或",
                 "explore the full model catalog": "瀏覽完整模型目錄",
-            "You're already on the waitlist! We'll send you an email once your access is granted.": "GitHub 模型限量公開測試將有名額限制。如果您獲准訪問，您將收到一封電子郵件。",
+            "You're already on the waitlist! We'll send you an email once your access is granted.": "GitHub 模型限量公開測試將有名額限制。如果您獲准存取，您將收到一封電子郵件。",
 
         // GitHub 模型頁面 https://github.com/marketplace/models/<user-name>/<model-name>
-            "You're already on the waitlist! We'll send you an email once your access is granted": "GitHub 模型限量公開測試將有名額限制。如果您獲准訪問，您將收到一封電子郵件",
+            "You're already on the waitlist! We'll send you an email once your access is granted": "GitHub 模型限量公開測試將有名額限制。如果您獲准存取，您將收到一封電子郵件",
 
             // 頂部
             "Playground": "執行",
@@ -25626,10 +25626,10 @@ defineI18nPage(I18N["zh-TW"], "marketplace", () => ({ // GitHub 市場
             "README": "自述檔案",
             "Evaluation": "評估",
             "Transparency": "透明度",
-            "License": "許可證",
+            "License": "授權",
 
             // 右側
-            "Context": "文本",
+            "Context": "文字",
                 "input": "輸入",
                 "output": "輸出",
             "Training date": "訓練日期",
@@ -25645,7 +25645,7 @@ defineI18nPage(I18N["zh-TW"], "marketplace", () => ({ // GitHub 市場
 
             // 獲取 API 金鑰視窗（從“使用此模型”進入
 
-                "1. Create a personal access token": "1. 建立個人訪問權杖（PAT）",
+                "1. Create a personal access token": "1. 建立個人存取權杖（PAT）",
                 "2. Install dependencies": "2. 安裝依賴",
                 "3. Run a basic code sample": "3. 執行基本程式碼示例",
                 "4. Explore more samples": "執行更多示例",
@@ -25697,7 +25697,7 @@ defineI18nPage(I18N["zh-TW"], "marketplace", () => ({ // GitHub 市場
                         "Select model": "選擇模型",
                     "Reset chat history": "刪除聊天",
                 // 中間
-                "Responding...": "響應中…",
+                "Responding...": "回應中…",
                 "An error occurred. Please try again.": "發生錯誤，請重試。",
 
                     "Positive": "點贊",
@@ -25712,36 +25712,36 @@ defineI18nPage(I18N["zh-TW"], "marketplace", () => ({ // GitHub 市場
 
             // 參數設定
                 "Parameters": "參數",
-                "Reset to default inputs": "重置",
+                "Reset to default inputs": "重設",
                 "Hide parameters setting": "隱藏參數設定",
                 "Show parameters setting": "顯示參數設定",
                 "System prompt": "系統提示詞",
-                    //"Set the context for the model response.": "設定模型響應的環境。",
+                    //"Set the context for the model response.": "設定模型回應的環境。",
                     "You are a helpful assistant...": "您是一個得力的助手…", // 預設提示詞
                 "Improve prompt": "增強提示詞",
                     "Adjust your prompt with specific suggestions or simply click to enhance your prompt.": "根據具體建議調整，或者簡單地點選以增強您的提示詞。",
                     "Current prompt": "原提示詞",
                     "What would you like to improve? (optional)": "您想增強什麼內容？（可選）",
                         "Eg: explain X for a beginner and write responses in nested bullets.": "例如：為初學者解釋 X ，並用巢狀專案符號編寫回應。",
-                "Response format": "響應格式",
-                    "Text": "文本",
-                    "Set the format for the model response.": "設定模型響應的格式。",
+                "Response format": "回應格式",
+                    "Text": "文字",
+                    "Set the format for the model response.": "設定模型回應的格式。",
                 "Max Tokens": "最大 Token 數",
                 "Max Completion Tokens": "最大輸出 Token 數",
-                    "Limit the maximum output tokens for the model response.": "限制模型響應的最大輸出 Token 數。",
+                    "Limit the maximum output tokens for the model response.": "限制模型回應的最大輸出 Token 數。",
                 "Reasoning Effort": "推理強度調節",
                     "Adjust the model's cognitive load with options for low, medium, and high reasoning levels.": "通過低、中、高三級可選項調整模型的計算資源分配，控制輸出結果的邏輯複雜度和思考深度。",
                     "high": "高",
                     "medium": "中",
                     "low": "低",
                 "Temperature": "隨機度",
-                    "Controls randomness in the response, use lower to be more deterministic.": "控制響應的隨機性，使用較低值則更具確定性。",
+                    "Controls randomness in the response, use lower to be more deterministic.": "控制回應的隨機性，使用較低值則更具確定性。",
                 "Top P": "最大機率",
-                    "Controls text diversity by selecting the most probable words until a set probability is reached.": "通過選擇最有可能出現的詞語來控制文本多樣性，直到達到設定的機率。",
+                    "Controls text diversity by selecting the most probable words until a set probability is reached.": "通過選擇最有可能出現的詞語來控制文字多樣性，直到達到設定的機率。",
                 "Presence Penalty": "重複懲罰",
-                    "Discourages the model from repeating the same words or phrases too frequently by applying a penalty (between -2.0 and 2.0) based on their presence in the text.": "通過根據文本中已存在的詞語或短語施加懲罰（範圍在-2.0到2.0之間），抑制模型過於頻繁地重複使用相同詞語或短語的傾向。",
+                    "Discourages the model from repeating the same words or phrases too frequently by applying a penalty (between -2.0 and 2.0) based on their presence in the text.": "通過根據文字中已存在的詞語或短語施加懲罰（範圍在-2.0到2.0之間），抑制模型過於頻繁地重複使用相同詞語或短語的傾向。",
                 "Frequency Penalty": "頻率懲罰",
-                    "Discourages the model from generating the same words or phrases too frequently by applying a penalty (between -2.0 and 2.0) based on their existing frequency in the text.": "通過根據文本中已存在詞語或短語的出現頻率施加懲罰（範圍在-2.0到2.0之間），抑制模型過於頻繁地生成相同詞語或短語的傾向。",
+                    "Discourages the model from generating the same words or phrases too frequently by applying a penalty (between -2.0 and 2.0) based on their existing frequency in the text.": "通過根據文字中已存在詞語或短語的出現頻率施加懲罰（範圍在-2.0到2.0之間），抑制模型過於頻繁地生成相同詞語或短語的傾向。",
                 "Stop": "停止",
                     "Force cutting the output when this string occurs.": " 當出現該字串時，強制切斷輸出。",
             // 模型比較
@@ -25780,7 +25780,7 @@ defineI18nPage(I18N["zh-TW"], "marketplace", () => ({ // GitHub 市場
 
                 "Iterate on your prompt": "持續最佳化提示詞",
                     "Use the prompt editor to run a single prompt repeatedly, refining it and adjusting": "通過提示詞編輯器反覆執行單個提示詞，持續最佳化內容並動態調整",
-                    "to achieve the perfect response.": "，最終生成理想響應結果",
+                    "to achieve the perfect response.": "，最終生成理想回應結果",
 
         // 加入模型內測頁 https://github.com/marketplace/models/waitlist/join
             "GitHub Models waitlist": "GitHub 模型等待名單",
@@ -25788,7 +25788,7 @@ defineI18nPage(I18N["zh-TW"], "marketplace", () => ({ // GitHub 市場
             // 左側
                 "Limited Public Beta": "有限公開測試",
                 "Join the GitHub Models waitlist": "加入 GitHub 模型等待名單",
-                    "Join the limited public beta for early access to GitHub Models.": "加入有限公開測試，提前訪問 GitHub 模型。",
+                    "Join the limited public beta for early access to GitHub Models.": "加入有限公開測試，提前存取 GitHub 模型。",
 
             // 問卷
                 "What level of experience do you have in building GenAI solutions that use large language models (LLMs)?": "您在構建使用大型語言模型 (LLM) 的 GenAI 解決方案方面有哪些經驗？",
@@ -25802,7 +25802,7 @@ defineI18nPage(I18N["zh-TW"], "marketplace", () => ({ // GitHub 市場
                     "Summarization": "歸納總結",
                     "Content generation": "內容生成",
                     "Entity extraction": "實體提取",
-                    "Text classification": "文本分類",
+                    "Text classification": "文字分類",
                     "Image classification": "圖片分類",
                     "Translation": "翻譯",
                     "Other (please specify):": "其他（請說明）：",
@@ -25811,10 +25811,10 @@ defineI18nPage(I18N["zh-TW"], "marketplace", () => ({ // GitHub 市場
 
                 "By signing up for the waitlist you agree to": "註冊等待名單即代表您同意",
                 "GitHub's preview terms": "GitHub 預覽條款",
-                ". Signing up does not guarantee access.": "。註冊並不保證可以訪問。",
+                ". Signing up does not guarantee access.": "。註冊並不保證可以存取。",
 
                 // 成功，標題走正規表示式
-                "Admission to the limited public beta for GitHub Models will be limited. You will receive an email if you are granted access.": "GitHub 模型的限量公開測試有名額限制。如果您獲准訪問，您將收到一封電子郵件。",
+                "Admission to the limited public beta for GitHub Models will be limited. You will receive an email if you are granted access.": "GitHub 模型的限量公開測試有名額限制。如果您獲准存取，您將收到一封電子郵件。",
                 "Return to continue exploring": "繼續探索",
                 "GitHub Models": "GitHub 模型",
 		// 新上架市場頁 https://github.com/marketplace/new
@@ -25907,7 +25907,7 @@ defineI18nPage(I18N["zh-TW"], "apps", () => ({ // GitHub 應用
                     "This applies to all current": "這適用於資源所有者擁有的所有當前",
                     "and": "和",
                     "future repositories owned by the resource owner.": "未來的儲存庫。",
-                    "Also includes public repositories (read-only).": "還包括公共儲存庫（唯讀）。",
+                    "Also includes public repositories (read-only).": "還包括公開儲存庫（唯讀）。",
                 "Only select repositories": "僅選定的儲存庫",
                     "Select at least one repository.": "至少選擇一個儲存庫。",
                     "Select repositories": "選擇儲存庫",
@@ -25915,21 +25915,21 @@ defineI18nPage(I18N["zh-TW"], "apps", () => ({ // GitHub 應用
                         // [/Selected (\d+) repositor(y|ies)./, "已選擇 $1 儲存庫。"],
                         "request": "請求",
 
-            "with these permissions:": "授權以下許可權：",
+            "with these permissions:": "授權以下權限：",
 
-            // >>>>>具體的許可權不打算漢化<<<<<<<
-            // >>>>>具體的許可權不打算漢化<<<<<<<
+            // >>>>>具體的權限不打算漢化<<<<<<<
+            // >>>>>具體的權限不打算漢化<<<<<<<
 
-            "User permissions": "使用者許可權",
-            // [/Installing and authorizing (.*) immediately grants these permissions on your account:/, "安裝 & 授權 $1 會立即在您的帳戶上授予以下許可權："],
-            // [/can also request users' permission to the following resources. These permissions will be requested and authorized on an individual-user basis./, "還可以請求使用者對以下資源的許可。這些許可權將在個人使用者的基礎上請求和授權。"],
-            "These permissions will also be requested and authorized as needed on an individual-user basis.": "這些許可權也將根據個人使用者的需要進行申請和授權。", // 組織
+            "User permissions": "使用者權限",
+            // [/Installing and authorizing (.*) immediately grants these permissions on your account:/, "安裝 & 授權 $1 會立即在您的帳戶上授予以下權限："],
+            // [/can also request users' permission to the following resources. These permissions will be requested and authorized on an individual-user basis./, "還可以請求使用者對以下資源的許可。這些權限將在個人使用者的基礎上請求和授權。"],
+            "These permissions will also be requested and authorized as needed on an individual-user basis.": "這些權限也將根據個人使用者的需要進行申請和授權。", // 組織
 
             "Installing & Authorizing": "安裝與授權中",
             "Installing": "安裝中",
             "Requesting": "請求中",
 
-            "Next: you'll be redirected to": "下一步：您將被重定向到",
+            "Next: you'll be redirected to": "下一步：您將被重新導向到",
             "Next: you’ll be directed to the GitHub App’s site to complete setup.": "下一步：您將被引導到GitHub 應用網站完成設定。", // 組織
 
         // 應用設定 - 選擇目標 https://github.com/apps/<app-name>/installations/select_target
@@ -25944,8 +25944,8 @@ defineI18nPage(I18N["zh-TW"], "apps", () => ({ // GitHub 應用
         [/Install on your personal account (.*)/, "在您的個人帳戶 $1 上安裝"],
         [/Install on your organization (.*)/, "在您的組織帳戶 $1 上安裝"],
         [/Selected (\d+) repositor(y|ies)./, "已選擇 $1 儲存庫。"],
-        [/Installing and authorizing (.*) immediately grants these permissions on your account:/, "安裝與授權 $1 會立即在您的帳戶上授予以下許可權："],
-        [/can also request users' permission to the following resources. These permissions will be requested and authorized on an individual-user basis./, "還可以請求使用者對以下資源的許可。這些許可權將在個人使用者的基礎上請求和授權。"],
+        [/Installing and authorizing (.*) immediately grants these permissions on your account:/, "安裝與授權 $1 會立即在您的帳戶上授予以下權限："],
+        [/can also request users' permission to the following resources. These permissions will be requested and authorized on an individual-user basis./, "還可以請求使用者對以下資源的許可。這些權限將在個人使用者的基礎上請求和授權。"],
         [/Authorize & Request on your organization (.*)/, "對於您的組織 $1 的授權與請求"], // 組織
         [/Request on your organization (.*)/, "對於您的組織 $1 的請求"], // 組織
         [/Install (.*)/, "安裝 $1"],
@@ -25958,12 +25958,12 @@ defineI18nPage(I18N["zh-TW"], "orgs", () => ({ // 組織頁面
     "static": { // 靜態翻譯
         ...I18N["zh-TW"]["orgs-public"]["static"],
         //>>>>>>>>>>>>>>>>>> 組織主頁/概況頁 <<<<<<<<<<<<<<<<<<<<<
-            // [/doesn't have any pinned public repositories yet./, "還沒有任何置頂的公共儲存庫。"],
+            // [/doesn't have any pinned public repositories yet./, "還沒有任何置頂的公開儲存庫。"],
         "GitHub Copilot billing for": "GitHub Copilot 計費：",
         "is now usage-based. Set a per-user budget to manage costs.": "現已改為按用量計費。設定每位使用者的預算以管理成本。",
             "Set your budget": "設定您的預算",
 
-            "followers": "關注者",
+            "followers": "追蹤者",
             "Sponsor": "贊助",
 
             "Send feedback": "傳送意見回饋",
@@ -25982,9 +25982,9 @@ defineI18nPage(I18N["zh-TW"], "orgs", () => ({ // 組織頁面
                     "Private": "私有",
                     "Sources": "原始碼",
                     "Forks": "Fork",
-                    "Archived": "歸檔",
+                    "Archived": "封存",
                     "Can be sponsored": "可贊助",
-                    "Mirrors": "映象",
+                    "Mirrors": "鏡像",
                     "Templates": "範本",
                 "Language": "語言",
                     // 下拉選單
@@ -26008,9 +26008,9 @@ defineI18nPage(I18N["zh-TW"], "orgs", () => ({ // 組織頁面
                     "private": "私有",
                     "source": "原始碼",
                     "forked": "Fork",
-                    "archived": "歸檔",
+                    "archived": "封存",
                     "sponsorable": "可贊助",
-                    "mirror": "映象",
+                    "mirror": "鏡像",
                     "template": "範本",
                 "repositories matching": "儲存庫中匹配了",
                 // "result for repositories matching": "個結果在儲存庫中匹配了",
@@ -26048,10 +26048,10 @@ defineI18nPage(I18N["zh-TW"], "orgs", () => ({ // 組織頁面
                         "- same time": "- 時間相同", // 成員 - 浮動資訊卡
 
                 // 公共視角
-                    "You are viewing the README and pinned repositories as a public user.": "您正在以公共使用者的身份檢視自述檔案和置頂儲存庫。",
+                    "You are viewing the README and pinned repositories as a public user.": "您正在以公共使用者的身分檢視自述檔案和置頂儲存庫。",
 
                 // 組織成員視角
-                    // [/You are viewing the README and pinned repositories as a member of the ([^ ]+) organization./, "您正在以 $1 組織成員的身份檢視自述檔案和置頂儲存庫。"],
+                    // [/You are viewing the README and pinned repositories as a member of the ([^ ]+) organization./, "您正在以 $1 組織成員的身分檢視自述檔案和置頂儲存庫。"],
 
                 "You can": "您可以",
                 "create a README file": "建立一個自述檔案",
@@ -26077,10 +26077,10 @@ defineI18nPage(I18N["zh-TW"], "orgs", () => ({ // 組織頁面
                     "Invite someone": "邀請他人",
                         // 邀請對話方塊
                         // [/Invite a member to/, "邀請成員加入"],
-                        "Search by username, full name or email address": "搜尋使用者名稱、全名或郵箱地址",
+                        "Search by username, full name or email address": "搜尋使用者名稱、全名或電子郵件地址",
                         "Invite": "邀請",
                         "Invite a billing manager": "邀請一位帳單管理員",
-                        "Authenticate your members with SAML single sign-on": "使用 SAML 單一登入對您的成員進行身份驗證",
+                        "Authenticate your members with SAML single sign-on": "使用 SAML 單一登入對您的成員進行身分驗證",
                         "Try risk-free for 30 days": "無風險試用 30 天",
                         "learn more about SAML": "瞭解更多關於 SAML 的資訊",
                         ", or": "，或",
@@ -26101,8 +26101,8 @@ defineI18nPage(I18N["zh-TW"], "orgs", () => ({ // 組織頁面
 
             // 設定置頂
             "Edit pinned repositories": "設定置頂專案",
-            "Select up to six public repositories you'd like to show to anyone.": "最多選擇 6 個您想向任何人展示的公共儲存庫。",
-            "Select up to six public, internal, or private repositories you'd like to show only to members of the organization.": "最多選擇 6 個您想僅向組織成員展示的公共、內部或私有儲存庫。",
+            "Select up to six public repositories you'd like to show to anyone.": "最多選擇 6 個您想向任何人展示的公開儲存庫。",
+            "Select up to six public, internal, or private repositories you'd like to show only to members of the organization.": "最多選擇 6 個您想僅向組織成員展示的公共、內部或私人儲存庫。",
             "No repositories or gists found.": "沒有發現儲存庫或 Gists。",
             // 頂部提醒
             "You’re not a member of any teams in this organization.": "您不是該組織中任何團隊的成員。",
@@ -26116,9 +26116,9 @@ defineI18nPage(I18N["zh-TW"], "orgs", () => ({ // 組織頁面
             "We’ve suggested some tasks here in your organization's overview to help you get started.": "我們在這裡就您的組織概況提出了一些任務，以幫助您開始工作。",
             "Invite your people": "邀請同伴",
                 "Invite your first member": "邀請首位成員",
-                    "Find people by their GitHub username or email address.": "通過 GitHub 使用者名稱或電子電子郵件地址找到他們。",
-                "Customize members' permissions": "自訂成員許可權",
-                    "Set everyone’s base permissions for your code.": "為您的程式碼設定每個人的基本許可權。",
+                    "Find people by their GitHub username or email address.": "通過 GitHub 使用者名稱或電子郵件地址找到他們。",
+                "Customize members' permissions": "自訂成員權限",
+                    "Set everyone’s base permissions for your code.": "為您的程式碼設定每個人的基本權限。",
             "Collaborative coding": "協助編碼",
                 "See more about collaborative coding": "檢視更多關於協作式編碼的資訊",
                 "Create a pull request": "建立提取要求",
@@ -26138,18 +26138,18 @@ defineI18nPage(I18N["zh-TW"], "orgs", () => ({ // 組織頁面
                 "Team administration": "團隊管理",
                 "Community": "社群",
 
-            // 組織關注 指引框
-                "You can now follow organizations": "您現在可以關注組織",
+            // 組織追蹤 指引框
+                "You can now follow organizations": "您現在可以追蹤組織",
                 "Organization activity like new discussions, sponsorships, and repositories will appear in": "組織活動，如新的討論、贊助和儲存庫將出現在",
                 "your dashboard feed": "您的儀表板的資訊上",
                 "OK, got it!": "好的，知道了！",
 
-            "This organization has no public repositories.": "該組織沒有公共儲存庫。",
+            "This organization has no public repositories.": "該組織沒有公開儲存庫。",
 
     },
     "regexp": [ // 正規表示式翻譯
-        [/doesn't have any pinned public repositories yet./, "還沒有任何置頂的公共儲存庫。"],
-        [/You are viewing the README and pinned repositories as a member of the ([^ ]+) organization./, "您正在以 $1 組織成員的身份檢視自述檔案和置頂儲存庫。"],
+        [/doesn't have any pinned public repositories yet./, "還沒有任何置頂的公開儲存庫。"],
+        [/You are viewing the README and pinned repositories as a member of the ([^ ]+) organization./, "您正在以 $1 組織成員的身分檢視自述檔案和置頂儲存庫。"],
         [/Invite a member to/, "邀請成員加入"],
         [/\((\d+) issues? needs? help\)/, "($1 個議題需要幫助)"],
         [/([^ ]+)’s past year of commit activity/, "近幾年 $1 的提交活動"],
@@ -26163,7 +26163,7 @@ defineI18nPage(I18N["zh-TW"], "orgs", () => ({ // 組織頁面
         ...I18N["zh-TW"]["orgs-public"]["regexp"],
     ],
     "selector": [ // 元素篩選器規則
-        ["#type-options > summary > span:nth-child(1)", "型別"], // 組織主頁 --> 儲存庫標籤頁-->型別篩選器 Type
+        ["#type-options > summary > span:nth-child(1)", "型別"], // 組織主頁 --> 儲存庫分頁-->型別篩選器 Type
     ],
     "title": {
         "static": {
@@ -26182,9 +26182,9 @@ defineI18nPage(I18N["zh-TW"], "orgs/people", () => ({ // 組織 - 成員標籤�
     "static": { // 靜態翻譯
         ...I18N["zh-TW"]["orgs-public"]["static"],
 
-        // 成員標籤頁 https://github.com/orgs/<orgs-name>/people
+        // 成員分頁 https://github.com/orgs/<orgs-name>/people
             // 左側欄
-            "Organization permissions": "組織許可權",
+            "Organization permissions": "組織權限",
             "Members": "成員",
             "Outside collaborators": "外部協作者",
             "Pending collaborators": "未決協作者",
@@ -26200,7 +26200,7 @@ defineI18nPage(I18N["zh-TW"], "orgs/people", () => ({ // 組織 - 成員標籤�
             "You are the only owner of this organization! We recommend a minimum of two people within each organization have the owner role.": "您是該組織的唯一所有者！我們建議每個組織內至少有兩人擔任所有者角色。",
             "Dismiss": "關閉",
 
-            "Two-factor authentication": "雙因素身份驗證",
+            "Two-factor authentication": "雙重身分驗證",
             "Everyone": "任何人",
             "Secure": "安全",
             "Insecure": "不安全",
@@ -26220,7 +26220,7 @@ defineI18nPage(I18N["zh-TW"], "orgs/people", () => ({ // 組織 - 成員標籤�
             "Your membership is only visible to other members of this organization.": "您的成員資格只對本組織的其他成員可見。",
 
             "Owner": "所有者",
-            "Owners have full access to teams, settings, and repositories.": "所有者擁有對團隊、設定和儲存庫的完全訪問許可權。",
+            "Owners have full access to teams, settings, and repositories.": "所有者擁有對團隊、設定和儲存庫的完全存取權限。",
             // [/(\d+) teams?/, "$1 團隊"],
             // [/(\d+) roles?/, "$1 角色"],
 
@@ -26234,18 +26234,18 @@ defineI18nPage(I18N["zh-TW"], "orgs/people", () => ({ // 組織 - 成員標籤�
 
             // 邀請對話方塊
                 // [/Invite a member to/, "邀請成員加入"],
-                "Search by username, full name or email address": "搜尋使用者名稱、全名或郵箱地址",
+                "Search by username, full name or email address": "搜尋使用者名稱、全名或電子郵件地址",
                 "Invite": "邀請",
                 "Invite a billing manager": "邀請一位帳單管理員",
-                "Authenticate members with": "對成員進行身份驗證，使用",
+                "Authenticate members with": "對成員進行身分驗證，使用",
                 "SAML single sign-on": "SAML 單點登入",
                 "Try it in a 30-day trial of GitHub Enterprise.": "嘗試試用 30 天 GitHub 企業版",
                 "Start free for 30 days": "開始免費試用 30 天",
 
             // 轉換為外部協作者 對話方塊
                 // [/Convert ([^ ]+) to outside collaborator?/, "將 $1 轉換為外部協作者？"],
-                "Converting members to outside collaborators will remove them from this organization and from all teams, and if they do not currently have access to any private repositories in the organization their seat will be reclaimed.": "將成員轉換為外部協作者會將把他們從本組織和所有團隊中移除，如果他們目前無法訪問組織中的任何私有儲存庫，他們的席位將被收回。",
-                "Their repository access will be preserved by making them collaborators on all repositories that their teams gave them access to. They will retain access to repositories that they were previously collaborators on, but all other access to this organization’s repositories will be lost.": "通過使他們成為其團隊授予他們訪問許可權的所有儲存庫的協作者，他們的儲存庫訪問許可權將得到保留。他們將保留對之前作為協作者的儲存庫的訪問許可權，但對該組織儲存庫的所有其他訪問許可權都將丟失。",
+                "Converting members to outside collaborators will remove them from this organization and from all teams, and if they do not currently have access to any private repositories in the organization their seat will be reclaimed.": "將成員轉換為外部協作者會將把他們從本組織和所有團隊中移除，如果他們目前無法存取組織中的任何私人儲存庫，他們的席位將被收回。",
+                "Their repository access will be preserved by making them collaborators on all repositories that their teams gave them access to. They will retain access to repositories that they were previously collaborators on, but all other access to this organization’s repositories will be lost.": "通過使他們成為其團隊授予他們存取權限的所有儲存庫的協作者，他們的儲存庫存取權限將得到保留。他們將保留對之前作為協作者的儲存庫的存取權限，但對該組織儲存庫的所有其他存取權限都將丟失。",
                 "Convert to outside collaborator": "轉換為外部協作者",
 
                 //頂部提示
@@ -26263,14 +26263,14 @@ defineI18nPage(I18N["zh-TW"], "orgs/people", () => ({ // 組織 - 成員標籤�
 
         // 成員管理 https://github.com/orgs/<orgs-name>/people/<user-name>
 
-        // 成員許可權詳情 /orgs/<orgs-name>/people/<user-name>/repositories/<orgs-name>/<repo-name>
+        // 成員權限詳情 /orgs/<orgs-name>/people/<user-name>/repositories/<orgs-name>/<repo-name>
 
         // 外部協作者 https://github.com/orgs/<orgs-name>/outside-collaborators
             "Find a collaborator…": "尋找協作者…",
             "Select all": "全選",
             "Visibility": "可見性",
                 "All": "全部",
-            "No one outside of the organization has access to its repositories.": "組織外部的任何人都無法訪問其儲存庫。",
+            "No one outside of the organization has access to its repositories.": "組織外部的任何人都無法存取其儲存庫。",
 
         // 未決協作者 https://github.com/orgs/<orgs-name>/pending_collaborators
             "Find a pending collaborator…": "搜尋未決協作者…",
@@ -26278,7 +26278,7 @@ defineI18nPage(I18N["zh-TW"], "orgs/people", () => ({ // 組織 - 成員標籤�
 
         // 未決邀請 https://github.com/orgs/<orgs-name>/people/pending_invitations
             // 頂部提醒
-                // [/You've invited ([^ ]+) to ([^ ]+)! They'll be receiving an email shortly. They can also visit ([^ ]+) to accept the invitation./, "您已邀請 $1 加入到 $2 ！他們很快就會收到一封電子郵件。他們還可以訪問 $3 接受邀請。"],
+                // [/You've invited ([^ ]+) to ([^ ]+)! They'll be receiving an email shortly. They can also visit ([^ ]+) to accept the invitation./, "您已邀請 $1 加入到 $2 ！他們很快就會收到一封電子郵件。他們還可以存取 $3 接受邀請。"],
                 // [/You've successfully updated ([^ ]+)'s invitation./, "您已成功更新 $1 的邀請。"],
                 // [/You've canceled (\d+) invitations? from ([^ ]+). It may take a few minutes to process./, "您已經取消了來自 $2 的 $1 個邀請。可能需要幾分鐘處理。"],
 
@@ -26322,7 +26322,7 @@ defineI18nPage(I18N["zh-TW"], "orgs/people", () => ({ // 組織 - 成員標籤�
         [/Removing (\d+) members? from/, "移除 $1 名成員，從"],
         [/(\d+) pe(?:ople|rson) in the ([^ ]+) organization/, "$2 組織中的 $1 位成員"],
         [/(\d+) security managers? in the ([^ ]+) organization/, "$2 組織中的 $1 位安全管理員"],
-        [/You've invited ([^ ]+) to ([^ ]+)! They'll be receiving an email shortly. They can also visit ([^ ]+) to accept the invitation./, "您已邀請 $1 加入到 $2 ！他們很快就會收到一封電子郵件。他們還可以訪問 $3 接受邀請。"],
+        [/You've invited ([^ ]+) to ([^ ]+)! They'll be receiving an email shortly. They can also visit ([^ ]+) to accept the invitation./, "您已邀請 $1 加入到 $2 ！他們很快就會收到一封電子郵件。他們還可以存取 $3 接受邀請。"],
         [/You've successfully updated ([^ ]+)'s invitation./, "您已成功更新 $1 的邀請。"],
         [/Cancel invitation from ([^ ]+)/, "取消來自 $1 的邀請"],
         [/You've canceled (\d+) invitations? from ([^ ]+). It may take a few minutes to process./, "您已經取消了來自 $2 的 $1 個邀請。可能需要幾分鐘處理。"],
@@ -26358,8 +26358,8 @@ defineI18nPage(I18N["zh-TW"], "orgs/teams", () => ({ // 組織 - 團隊標籤卡
         // 團隊標籤卡 https://github.com/orgs/<orgs-name>/teams
             "Seamless communication with teams": "與團隊的無縫溝通",
             "Teams are a great way for groups of people to communicate and work on code together. Take a look at why they’re great.": "團隊是一群人在一起交流和編寫程式碼的好方法。看看為什麼他們很棒。",
-            "Flexible repository access": "靈活的儲存庫訪問",
-                "You can add repositories to your teams with more flexible levels of access (Admin, Write, Read).": "您可以將儲存庫新增到您的團隊中，並有更靈活的訪問級別（管理員、寫入、讀取）。",
+            "Flexible repository access": "靈活的儲存庫存取",
+                "You can add repositories to your teams with more flexible levels of access (Admin, Write, Read).": "您可以將儲存庫新增到您的團隊中，並有更靈活的存取級別（管理員、寫入、讀取）。",
             "Request to join teams": "申請加入團隊",
                 "Members can quickly request to join any team. An owner or team maintainer can approve the request.": "成員可以快速申請加入任何團隊。一個所有者或團隊維護者可以批准該請求。",
             "Team mentions": "團隊提及",
@@ -26500,12 +26500,12 @@ defineI18nPage(I18N["zh-TW"], "orgs/invitations", () => ({ // 組織 - 邀請頁
 
         // 邀請 https://github.com/orgs/<orgs-name>/invitations/<user-name>/edit
             // [/Invite ([^ ]+) to ([^ ]+)/, "邀請 $1 加入 $2 組織"],
-            "Give them an appropriate role in the organization and add them to some teams to give access to repositories.": "在組織中賦予他們適當的角色，並將他們新增到一些團隊中，以便讓他們訪問儲存庫。",
+            "Give them an appropriate role in the organization and add them to some teams to give access to repositories.": "在組織中賦予他們適當的角色，並將他們新增到一些團隊中，以便讓他們存取儲存庫。",
             "Role in the organization": "在組織中的角色",
                 "Member": "成員",
-                    "Members can see all other members, and can be granted access to repositories. They can also create new teams and repositories.": "成員可以看到所有其他成員，並可被授予訪問儲存庫的許可權。他們還可以建立新團隊和儲存庫。",
+                    "Members can see all other members, and can be granted access to repositories. They can also create new teams and repositories.": "成員可以看到所有其他成員，並可被授予存取儲存庫的權限。他們還可以建立新團隊和儲存庫。",
                 "Owner": "所有者",
-                    "Owners have full administrative rights to the organization and have complete access to all repositories and teams.": "所有者擁有組織的全部管理許可權，可以完全訪問所有儲存庫和團隊。",
+                    "Owners have full administrative rights to the organization and have complete access to all repositories and teams.": "所有者擁有組織的全部管理權限，可以完全存取所有儲存庫和團隊。",
             "Send invitation": "傳送邀請",
 
         // 編輯模式
@@ -26543,15 +26543,15 @@ defineI18nPage(I18N["zh-TW"], "orgs/invitation", () => ({ // 組織 - 接受邀�
             "Decline": "拒絕",
 
             // [/of ([^ ]+) may be able to see:/, "$1 將可以檢視："],
-            // 組織許可權
+            // 組織權限
                 "If you have": "您的",
-                    "two-factor authentication": "雙重身份驗證（2FA）",
+                    "two-factor authentication": "雙重身分驗證（2FA）",
                     "enabled or not": "是否啟用",
                 "Your public profile information": "您的公開資訊",
                 "Certain activity": "某些活動",
                     "within this organization": "在該組織內",
                 "Country of request origin": "請求來源國家/地區",
-                "Your access level to repositories within the organization": "您對組織內儲存庫的訪問級別",
+                "Your access level to repositories within the organization": "您對組織內儲存庫的存取級別",
                 "Your IP address": "您的 IP 地址",
 
             "Opt out": "拒絕",
@@ -26587,7 +26587,7 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/profile", () => ({ // 組織設定 
             "Thanks for updating your Developer Program contact information!": "感謝您更新開發者聯絡資訊！",
 
         // 組織資料 /organizations/<org-login>/settings/profile
-            "Most organization settings are hidden for an archived organization. This organization must be unarchived to change them.": "對於已歸檔的組織，組織大多數設定都是隱藏的。必須取消對該組織的歸檔才能更改它們。",
+            "Most organization settings are hidden for an archived organization. This organization must be unarchived to change them.": "對於已封存的組織，組織大多數設定都是隱藏的。必須取消對該組織的封存才能更改它們。",
 
             "Organization profile": "基本資料",
                 "Profile picture": "我的頭像",
@@ -26617,7 +26617,7 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/profile", () => ({ // 組織設定 
                 "Promotions": "促銷推廣",
                     "Notify account admins about exclusive GitHub products, services, offers, and events.": "向帳戶管理員通知 GitHub 專屬產品、服務、優惠和活動。",
                 "Member requests": "成員請求",
-                    "Allow members in your organization to request access to products, budget, or features.": "允許組織中的成員請求訪問產品、預算或功能。",
+                    "Allow members in your organization to request access to products, budget, or features.": "允許組織中的成員請求存取產品、預算或功能。",
                 "Tips": "提示",
                     "Show your organization members tips about enabled products and features.": "向組織成員顯示已啟用產品和功能的提示。",
                 "Customer Research": "客戶研究",
@@ -26633,12 +26633,12 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/profile", () => ({ // 組織設定 
                 "Join the GitHub Developer Program": "加入 GitHub 開發者計劃",
                 ", or read more about it at our": "，或瞭解更多資訊在我們的",
                 "GitHub developer program": "GitHub 開發者計劃",
-                "Check out the Developer site": "檢視開發者站點，",
+                "Check out the Developer site": "檢視開發者網站，",
                 "for guides, our API reference, and other resources for building applications that integrate with GitHub. Make sure your contact information is up-to-date below. Thanks for being a member!": "以獲取指南、我們的 API 參考和其他用於構建與 GitHub 整合的應用的資源。請確保您的聯絡資訊是最新的。感謝您成為我們的成員！",
 
             "Terms of Service": "服務條款",
                 "Standard": "標準",
-                    "Best for individuals wanting the freedom to move data and remain independent of a corporation.": "最適合希望自由行動數據並保持獨立於公司的個人。",
+                    "Best for individuals wanting the freedom to move data and remain independent of a corporation.": "最適合希望自由移轉資料並保持獨立於公司的個人。",
                     "Read the Standard Terms of Service": "閱讀 “標準服務條款”",
                 "Corporate": "企業",
                     "Best for businesses that need to protect their intellectual property and secure visibility into their data.": "最適合需要保護智慧財產權並確保資料可見性的企業。",
@@ -26649,13 +26649,13 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/profile", () => ({ // 組織設定 
                 "Rename organization": "重新命名組織",
                     "Renaming your organization can have": "重新命名您的組織可能會有",
                     "unintended side effects": "意想不到的副作用",
-                    "This organization cannot be renamed because it is archived.": "該組織無法重新命名，因為它已歸檔。",
+                    "This organization cannot be renamed because it is archived.": "該組織無法重新命名，因為它已封存。",
                 "Really rename your organization?": "確定要重新命名您的組織？",
                 "Unexpected bad things will happen if you don’t read this!": "請仔細閱讀以下提示資訊！！！",
                 "We": "我們",
                 "will not": "不會",
                 "will": "會",
-                "create redirects for your repositories (web and git access).": "為您的儲存庫設定重定向（ web 和 git 訪問）。",
+                "create redirects for your repositories (web and git access).": "為您的儲存庫設定重新導向（ web 和 git 存取）。",
                 "You will need to update your local repositories to point to the new location.": "您將需要更新您的本地儲存庫，以指向新的位置。",
                 "Renaming may take a few minutes to complete.": "重新命名可能需要幾分鐘的時間來完成。",
                 "I understand, let’s rename my organization": "我明白了，依然重新命名我的組織",
@@ -26666,43 +26666,43 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/profile", () => ({ // 組織設定 
                     "Organization name may only contain alphanumeric characters or single hyphens, and cannot begin or end with a hyphen": "組織名稱只能包含字母數字字元或單連字元，不能以連字元開始或結束。",
                     "Organization name is not available": "組織名稱不可用",
 
-                "Archive this organization": "歸檔組織",
-                    "Mark this organization and all its repositories as archived and read-only.": "將此組織及其所有儲存庫標記為已歸檔和唯讀。",
+                "Archive this organization": "封存組織",
+                    "Mark this organization and all its repositories as archived and read-only.": "將此組織及其所有儲存庫標記為已封存和唯讀。",
                     "Please provide": "請提供",
                     "feedback": "意見回饋",
                     "on this feature.": "關於此功能。",
 
-                    "Archive organization": "歸檔組織",
-                        "This organization will be archived.": "該組織將被歸檔。",
+                    "Archive organization": "封存組織",
+                        "This organization will be archived.": "該組織將被封存。",
                         "Modifying settings will be limited and creating new repositories will be blocked.": "修改設定將受到限制，並且建立新儲存庫將被阻止。",
 
                         "All repositories will be": "所有儲存庫都將被",
-                        "archived": "歸檔",
+                        "archived": "封存",
                         "and be read-only.": "並設為唯讀。",
-                        "Before you archive, please consider:": "在歸檔之前，請考慮：",
+                        "Before you archive, please consider:": "在封存之前，請考慮：",
                             "Updating any organization settings": "更新任何組織設定",
                             "Making a note in your": "請標記在您的",
                             "organization README": "組織 README",
                         "Please type": "請輸入",
                         "to confirm.": "進行確定。",
-                        "I understand the consequences, archive this organization": "我明白後果，依然歸檔該組織",
+                        "I understand the consequences, archive this organization": "我明白後果，依然封存該組織",
 
                         // 頂部提醒
-                        // [/Your organization ([^ ]+) is being archived./, "您的組織 $1 已歸檔。"],
+                        // [/Your organization ([^ ]+) is being archived./, "您的組織 $1 已封存。"],
 
-                "Unarchive this organization": "解除組織歸檔",
-                    "Mark this organization as unarchived and read-write.": "將此組織標記為未歸檔且可讀寫。",
+                "Unarchive this organization": "解除組織封存",
+                    "Mark this organization as unarchived and read-write.": "將此組織標記為未封存且可讀寫。",
 
-                    "Unarchive organization": "解除組織歸檔",
-                    "This organization will be unarchived.": "該組織將解除歸檔。",
+                    "Unarchive organization": "解除組織封存",
+                    "This organization will be unarchived.": "該組織將解除封存。",
                     "Modifying settings will be possible and creating new repositories will be unblocked.": "可以修改設定，建立新儲存庫也將不再受限。",
 
                     "Repositories will be remain": "儲存庫將保持",
-                    "and need to be unarchived separately.": "，並需要單獨解除歸檔。",
-                    "I understand the consequences, unarchive this organization": "我明白後果，依然解除該組織歸檔",
+                    "and need to be unarchived separately.": "，並需要單獨解除封存。",
+                    "I understand the consequences, unarchive this organization": "我明白後果，依然解除該組織封存",
 
                         // 頂部提醒
-                        // [/Your organization ([^ ]+) has been unarchived./, "您的組織 $1 已解除歸檔。"],
+                        // [/Your organization ([^ ]+) has been unarchived./, "您的組織 $1 已解除封存。"],
 
                 "Delete this organization": "刪除組織",
                     "Once deleted, it will be gone forever. Please be certain.": "您一旦刪除，將再也無法恢復。請確認！",
@@ -26718,8 +26718,8 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/profile", () => ({ // 組織設定 
 
     },
     "regexp": [ // 正規表示式翻譯
-        [/Your organization ([^ ]+) is being archived./, "您的組織 $1 已歸檔。"],
-        [/Your organization ([^ ]+) has been unarchived./, "您的組織 $1 已解除歸檔。"],
+        [/Your organization ([^ ]+) is being archived./, "您的組織 $1 已封存。"],
+        [/Your organization ([^ ]+) has been unarchived./, "您的組織 $1 已解除封存。"],
         [/(Link to social profile )(\d+)/, "社交帳戶連結 $2"],
         ...I18N["zh-TW"]["orgs-public"]["regexp"],
     ],
@@ -26745,9 +26745,9 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/roles", () => ({ // 組織設定 - 
         ...I18N["zh-TW"]["orgs-settings-menu"]["static"],
 
         // 儲存庫角色 /organizations/<org-login>/settings/roles
-            // "Roles are used to grant access and permissions for teams and members. In addition to the available pre-defined roles, you can create up to 0 custom roles to fit your needs.": "角色是用來為團隊和成員授予訪問和許可權的。除了可用的預定義角色外，您可以建立多達 0 個自訂角色以滿足您的需求。",
+            // "Roles are used to grant access and permissions for teams and members. In addition to the available pre-defined roles, you can create up to 0 custom roles to fit your needs.": "角色是用來為團隊和成員授予存取和權限的。除了可用的預定義角色外，您可以建立多達 0 個自訂角色以滿足您的需求。",
             //     "Learn more about custom repository roles": "瞭解更多關於自訂儲存庫角色的資訊",
-            "Roles are used to grant access and permissions for teams and members.": "角色是用來為團隊和成員授予訪問和許可權的。",
+            "Roles are used to grant access and permissions for teams and members.": "角色是用來為團隊和成員授予存取和權限的。",
             "Pre-defined roles": "預定義角色",
                 "You can": "您可以",
                 "set the base role": "設定基礎角色",
@@ -26755,19 +26755,19 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/roles", () => ({ // 組織設定 - 
                     "Read": "唯讀",
                         "Read and clone repositories. Open and comment on issues and pull requests.": "讀取和複製儲存庫。開啟並留言問題和提取要求。",
                     "Triage": "分級",
-                        "Read permissions plus manage issues and pull requests.": "讀取許可權外加管理議題和提取要求的許可權。",
+                        "Read permissions plus manage issues and pull requests.": "讀取權限外加管理議題和提取要求的權限。",
                     "Write": "可寫",
-                        "Triage permissions plus read, clone and push to repositories.": "分級許可權外加讀取、複製和推送到儲存庫。",
+                        "Triage permissions plus read, clone and push to repositories.": "分級權限外加讀取、複製和推送到儲存庫。",
                     "Maintain": "維護",
-                        "Write permissions plus manage issues, pull requests and some repository settings.": "可寫許可權外加管理議題、提取要求和一些儲存庫設定。",
+                        "Write permissions plus manage issues, pull requests and some repository settings.": "可寫權限外加管理議題、提取要求和一些儲存庫設定。",
                     "Admin": "管理員",
-                        "Full access to repositories including sensitive and destructive actions.": "對儲存庫的完全訪問許可權，包括敏感和破壞性操作。",
+                        "Full access to repositories including sensitive and destructive actions.": "對儲存庫的完全存取權限，包括敏感和破壞性操作。",
                         "Modify Admin Role": "修改管理角色",
 
             "Custom roles": "自訂角色",
                 "Create a role": "建立角色",
                 "Create custom roles with GitHub Enterprise": "使用 GitHub 企業版建立自訂角色",
-                    "Enterprise accounts offer organizations more granular control over permissions by allowing you to configure up to 20 custom repository roles. This enables greater control over who and how your users access code and data in your organization.": "企業帳戶通過允許您設定最多20個自訂儲存庫角色，為組織提供了更細粒度的許可權控制。這使您能夠更好地控制使用者在您的組織中訪問程式碼和資料的方式。",
+                    "Enterprise accounts offer organizations more granular control over permissions by allowing you to configure up to 20 custom repository roles. This enables greater control over who and how your users access code and data in your organization.": "企業帳戶通過允許您設定最多20個自訂儲存庫角色，為組織提供了更細粒度的權限控制。這使您能夠更好地控制使用者在您的組織中存取程式碼和資料的方式。",
                 "Start free for 30 days": "開始免費試用 30 天",
 
     },
@@ -26776,136 +26776,136 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/roles", () => ({ // 組織設定 - 
     ],
 }));
 
-defineI18nPage(I18N["zh-TW"], "orgs/settings/member_privileges", () => ({ // 組織設定 - 成員許可權
+defineI18nPage(I18N["zh-TW"], "orgs/settings/member_privileges", () => ({ // 組織設定 - 成員權限
     "static": { // 靜態翻譯
         ...I18N["zh-TW"]["orgs-settings-menu"]["static"],
 
-        // 成員許可權 /organizations/<org-login>/settings/member_privileges
-            "Member repository permissions": "成員儲存庫許可權",
-                "Base permissions": "基本許可權",
-                    "Base permissions to the organization’s repositories apply to all members and excludes outside collaborators. Since organization members can have permissions from multiple sources, members and collaborators who have been granted a higher level of access than the base permissions will retain their higher permission privileges.": "組織儲存庫的基本許可權適用於所有成員，不包括外部協作者。由於組織成員可以擁有多個來源的許可權，已經被授予比基本許可權更高的訪問級別的成員和協作者將保留他們更高的許可權。",
+        // 成員權限 /organizations/<org-login>/settings/member_privileges
+            "Member repository permissions": "成員儲存庫權限",
+                "Base permissions": "基本權限",
+                    "Base permissions to the organization’s repositories apply to all members and excludes outside collaborators. Since organization members can have permissions from multiple sources, members and collaborators who have been granted a higher level of access than the base permissions will retain their higher permission privileges.": "組織儲存庫的基本權限適用於所有成員，不包括外部協作者。由於組織成員可以擁有多個來源的權限，已經被授予比基本權限更高的存取級別的成員和協作者將保留他們更高的權限。",
 
-                    "Organization member permissions": "組織成員的許可權",
-                        "No permission": "無許可權",
-                            "Members will only be able to clone and pull public repositories. To give a member additional access, you’ll need to add them to teams or make them collaborators on individual repositories.": "成員只能複製和拉取公共儲存庫。要為成員提供額外的訪問許可權，您需要將他們新增到團隊中，或者讓他們成為單個儲存庫的協作者。",
+                    "Organization member permissions": "組織成員的權限",
+                        "No permission": "無權限",
+                            "Members will only be able to clone and pull public repositories. To give a member additional access, you’ll need to add them to teams or make them collaborators on individual repositories.": "成員只能複製和拉取公開儲存庫。要為成員提供額外的存取權限，您需要將他們新增到團隊中，或者讓他們成為單個儲存庫的協作者。",
                             // 對話方塊
-                                "Change base permission to \"No permission\"": "將基本許可權更改為 “無許可權”",
-                                "You are about to change the base repository permission for this organization.": "您即將更改此組織儲存庫的基本許可權。",
-                                // [/This may change the permission that the organization’s (\d+) members? has on its (\d+) repositories?./, "這可能會更改組織的 $1 個成員對其 $2 個儲存庫的許可權。"],
+                                "Change base permission to \"No permission\"": "將基本權限更改為 “無權限”",
+                                "You are about to change the base repository permission for this organization.": "您即將更改此組織儲存庫的基本權限。",
+                                // [/This may change the permission that the organization’s (\d+) members? has on its (\d+) repositories?./, "這可能會更改組織的 $1 個成員對其 $2 個儲存庫的權限。"],
                         "Read": "唯讀",
                             "Members will be able to clone and pull all repositories.": "成員將能夠複製和拉取所有儲存庫。",
                             // 對話方塊
-                                "Change base permission to \"Read\"": "將基本許可權更改為 “唯讀”",
+                                "Change base permission to \"Read\"": "將基本權限更改為 “唯讀”",
                         "Write": "可寫",
                             "Members will be able to clone, pull, and push all repositories.": "成員將能夠複製、拉取和推送所有儲存庫。",
                             // 對話方塊
-                                "Change base permission to \"Write\"": "將基本許可權更改為 “可寫”",
+                                "Change base permission to \"Write\"": "將基本權限更改為 “可寫”",
                         "Admin": "管理員",
                             "Members will be able to clone, pull, push, and add new collaborators to all repositories.": "成員將能夠複製、拉取、推送和向所有儲存庫新增新的協作者。",
                             // 對話方塊
-                                "Change base permission to \"Admin\"": "將基本許可權更改為 “管理員”",
+                                "Change base permission to \"Admin\"": "將基本權限更改為 “管理員”",
                         // 頂部提醒
-                            "Base repository permission removed.": "基本儲存庫許可權已被刪除。",
-                            "Base repository permission updated to \"Read\".": "基本儲存庫許可權已更新為 “唯讀” 。",
-                            "Base repository permission updated to \"Write\".": "基本儲存庫許可權已更新為 “可寫” 。",
-                            "Base repository permission updated to \"Admin\".": "基本儲存庫許可權已更新為 “管理員” 。",
+                            "Base repository permission removed.": "基本儲存庫權限已被刪除。",
+                            "Base repository permission updated to \"Read\".": "基本儲存庫權限已更新為 “唯讀” 。",
+                            "Base repository permission updated to \"Write\".": "基本儲存庫權限已更新為 “可寫” 。",
+                            "Base repository permission updated to \"Admin\".": "基本儲存庫權限已更新為 “管理員” 。",
                         "Update in progress": "正在更新中",
                         ". Refresh to see if it’s done.": "。重新整理看看是否完成。",
 
                 "Repository creation": "儲存庫建立",
                     "Members will be able to create only selected repository types. Outside collaborators can never create repositories.": "成員將只能建立選定型別的儲存庫。外部協作者永遠不能建立儲存庫。",
                     "Public": "公開",
-                        "Members will be able to create public repositories, visible to anyone.": "成員將能夠建立任何人都可見的公共儲存庫。",
+                        "Members will be able to create public repositories, visible to anyone.": "成員將能夠建立任何人都可見的公開儲存庫。",
                         "Why is this option disabled?": "為什麼該選項被停用？",
                     "Private": "私有",
-                        "Members will be able to create private repositories, visible to organization members with permission.": "成員將能夠建立私有儲存庫，對有許可權的組織成員可見。",
+                        "Members will be able to create private repositories, visible to organization members with permission.": "成員將能夠建立私人儲存庫，對有權限的組織成員可見。",
                     // 頂部提醒
-                        "Members can no longer create public or private repositories.": "成員不能再建立公共或私有儲存庫。",
-                        "Members can now create public repositories.": "成員現在可以建立公共儲存庫。",
-                        "Members can now create public and private repositories.": "成員現在可以建立公共和私有儲存庫。",
+                        "Members can no longer create public or private repositories.": "成員不能再建立公共或私人儲存庫。",
+                        "Members can now create public repositories.": "成員現在可以建立公開儲存庫。",
+                        "Members can now create public and private repositories.": "成員現在可以建立公共和私人儲存庫。",
 
                 "Repository forking": "儲存庫Fork",
-                    "Allow forking of private repositories": "允許Fork私有儲存庫",
-                        "If enabled, forking is allowed on private and public repositories. If disabled, forking is only allowed on public repositories. This setting is also configurable per-repository.": "如果啟用，則私有和公共儲存庫都允許Fork。如果停用，則只允許Fork公共儲存庫。此設定也可以在每個儲存庫中進行設定。",
+                    "Allow forking of private repositories": "允許Fork私人儲存庫",
+                        "If enabled, forking is allowed on private and public repositories. If disabled, forking is only allowed on public repositories. This setting is also configurable per-repository.": "如果啟用，則私有和公開儲存庫都允許Fork。如果停用，則只允許Fork公開儲存庫。此設定也可以在每個儲存庫中進行設定。",
                     // 頂部提醒
                         "Repository forking setting updated!": "儲存庫Fork設定已經更新！",
                         "Repository forking setting not updated. Please try again.": "儲存庫Fork設定不能更新。請重試。",
 
                 "Repository discussions": "儲存庫討論",
-                    "Allow users with read access to create discussions": "允許具有讀取許可權的使用者建立討論",
-                        // [/If enabled, all users with read access can create and comment on discussions in ([^ ]+)’s repositories./, "如果啟用，所有具有讀取許可權的使用者都可以在 $1 的儲存庫中建立和留言討論。"],
-                        "If disabled, discussion creation is limited to users with at least triage permission. Users with read access can still comment on discussions.": "如果停用，討論的建立僅限於至少具有分級許可權的使用者。具有讀取許可權的使用者仍然可以對討論留言。",
+                    "Allow users with read access to create discussions": "允許具有讀取權限的使用者建立討論",
+                        // [/If enabled, all users with read access can create and comment on discussions in ([^ ]+)’s repositories./, "如果啟用，所有具有讀取權限的使用者都可以在 $1 的儲存庫中建立和留言討論。"],
+                        "If disabled, discussion creation is limited to users with at least triage permission. Users with read access can still comment on discussions.": "如果停用，討論的建立僅限於至少具有分級權限的使用者。具有讀取權限的使用者仍然可以對討論留言。",
                     // 頂部提醒
-                        "Users with read access to repositories can create new discussions.": "對儲存庫具有讀取許可權的使用者可以建立新的討論。",
-                        "Only users with at least triage access to repositories can create new discussions.": "只有至少對儲存庫有分級許可權的使用者才能建立新的討論。",
+                        "Users with read access to repositories can create new discussions.": "對儲存庫具有讀取權限的使用者可以建立新的討論。",
+                        "Only users with at least triage access to repositories can create new discussions.": "只有至少對儲存庫有分級權限的使用者才能建立新的討論。",
 
-                "Projects base permissions": "專案基本許可權",
+                "Projects base permissions": "專案基本權限",
                     "Projects created by members will default to the selected role below.": "成員建立的專案將預設採用下方選擇的角色。",
 
-                    "No access": "無法訪問",
-                        "Members will only be able to see projects that are made public. To give an organization member additional access, they can be added as part of a team or as a collaborator.": "成員只能看到公開專案。要賦予組織成員更多訪問許可權，可以將其新增為團隊成員或協作者。",
+                    "No access": "無法存取",
+                        "Members will only be able to see projects that are made public. To give an organization member additional access, they can be added as part of a team or as a collaborator.": "成員只能看到公開專案。要賦予組織成員更多存取權限，可以將其新增為團隊成員或協作者。",
                         // 對話方塊
-                            "Change base permissions to \"No access\"": "將基本許可權改為 “無法訪問”",
-                                "You are about to change the base projects permission for this organization.": "您將更改該組織的基本專案許可權",
+                            "Change base permissions to \"No access\"": "將基本權限改為 “無法存取”",
+                                "You are about to change the base projects permission for this organization.": "您將更改該組織的基本專案權限",
                                 "This won't affect any existing projects.": "這不會影響任何現有專案",
                     // 唯讀
                         "Members can see projects.": "成員可以檢視專案",
                         // 對話方塊
-                            "Change base permissions to \"Read\"": "將基本許可權改為 “唯讀”",
+                            "Change base permissions to \"Read\"": "將基本權限改為 “唯讀”",
                     // 可寫
                         "Members can see and make changes to projects.": "成員可以檢視和修改專案",
                         // 對話方塊
-                            "Change base permissions to \"Write\"": "將基本許可權改為 “可寫”",
+                            "Change base permissions to \"Write\"": "將基本權限改為 “可寫”",
                     // 管理員
                         "Members can see, make changes to, and add new collaborators to projects.": "成員可以檢視和修改專案，並可為專案新增新的協助者。",
                         // 對話方塊
-                            "You are about to change the base projects permission for this organization.": "您將更改該組織的基本專案許可權",
+                            "You are about to change the base projects permission for this organization.": "您將更改該組織的基本專案權限",
                     // 頂部提醒
-                        "Base permission updated to \"None\" for projects.": "專案的基本許可權已更新為 “無”。",
-                        "Base permission updated to \"Read\" for projects.": "專案的基本許可權已更新為 “唯讀”。",
-                        "Base permission updated to \"Write\" for projects.": "專案的基本許可權已更新為 “可寫”。",
-                        "Base permission updated to \"Admin\" for projects.": "專案的基本許可權已更新為 “管理員”。",
+                        "Base permission updated to \"None\" for projects.": "專案的基本權限已更新為 “無”。",
+                        "Base permission updated to \"Read\" for projects.": "專案的基本權限已更新為 “唯讀”。",
+                        "Base permission updated to \"Write\" for projects.": "專案的基本權限已更新為 “可寫”。",
+                        "Base permission updated to \"Admin\" for projects.": "專案的基本權限已更新為 “管理員”。",
 
                 "Pages creation": "頁面建立",
-                    "Members will be able to publish sites with only the selected access controls.": "成員將能夠釋出僅只有選定的訪問控制的站點。",
+                    "Members will be able to publish sites with only the selected access controls.": "成員將能夠釋出僅只有選定的存取控制的網站。",
                     // "Public": "公開",
-                        "Members will be able to create public sites, visible to anyone.": "成員將能夠建立任何人都可見的公共站點。",
+                        "Members will be able to create public sites, visible to anyone.": "成員將能夠建立任何人都可見的公共網站。",
                     // "Private": "私有",
-                        "Members will be able to create private sites, visible to anyone with permission.": "成員將能夠建立私有站點，對任何有許可權的人可見。",
+                        "Members will be able to create private sites, visible to anyone with permission.": "成員將能夠建立私有網站，對任何有權限的人可見。",
                     // 頂部提醒
                         "Projects settings updated for this organization.": "該組織的專案設定已經更新。",
 
-                "App access requests": "應用訪問請求",
-                    "Choose who can request GitHub or OAuth apps to use with resources in this organization": "選擇誰可以請求 GitHub 或 OAuth 應用訪問此組織中的資源",
+                "App access requests": "應用存取請求",
+                    "Choose who can request GitHub or OAuth apps to use with resources in this organization": "選擇誰可以請求 GitHub 或 OAuth 應用存取此組織中的資源",
                         "Members and outside collaborators": "成員和外部協作者",
                         "Both members and outside collaborators can request apps for this organization.": "成員和外部協作者均可為此組織請求應用。",
                         "Members only": "僅成員",
                         "Members can request apps, while outside collaborators cannot.": "成員可以請求應用，外部協作者不可以。",
-                        "Disable app access requests": "停用應用訪問請求",
+                        "Disable app access requests": "停用應用存取請求",
                         "Neither members nor outside collaborators can request apps.": "成員和外部協作者均不可請求應用。",
 
-                "Integration access requests": "整合訪問請求",
+                "Integration access requests": "整合存取請求",
                     "Allow integration requests from outside collaborators": "允許來自外部協作者的整合請求",
-                        "Outside collaborators will be able to request access for GitHub or OAuth apps to access this organization and its resources.": "外部協作者將能夠為 GitHub 或 OAuth 應用申請訪問該組織及其資源的許可權。",
+                        "Outside collaborators will be able to request access for GitHub or OAuth apps to access this organization and its resources.": "外部協作者將能夠為 GitHub 或 OAuth 應用申請存取該組織及其資源的權限。",
                         // 頂部提醒
-                            "Outside collaborators can no longer request third party access.": "外部協作者無法再請求第三方訪問。",
-                            "Outside collaborators can now request third party access.": "外部協作者現在可以請求第三方訪問。",
+                            "Outside collaborators can no longer request third party access.": "外部協作者無法再請求第三方存取。",
+                            "Outside collaborators can now request third party access.": "外部協作者現在可以請求第三方存取。",
 
                 "GitHub Apps": "GitHub 應用",
                     "Allow repository admins to install GitHub Apps for their repositories.": "允許儲存庫管理員為其儲存庫安裝 GitHub 應用。",
-                    "Repository admins will be able to install and configure GitHub Apps on their repositories without requesting first, if the app doesn't require organization or repository administration permissions.": "如果應用不需要組織或儲存庫管理許可權，儲存庫管理員將可以直接在其儲存庫中安裝和設定 GitHub 應用，無需事先申請。",
+                    "Repository admins will be able to install and configure GitHub Apps on their repositories without requesting first, if the app doesn't require organization or repository administration permissions.": "如果應用不需要組織或儲存庫管理權限，儲存庫管理員將可以直接在其儲存庫中安裝和設定 GitHub 應用，無需事先申請。",
 
-                "Admin repository permissions": "管理員儲存庫許可權",
+                "Admin repository permissions": "管理員儲存庫權限",
                     "Repository visibility change": "儲存庫可見性更改",
                         "Allow members to change repository visibilities for this organization": "允許成員更改此組織的儲存庫可見性",
-                            "If enabled, members with admin permissions for the repository will be able to change its visibility. If disabled, only organization owners can change repository visibilities.": "如果啟用，對儲存庫有管理許可權的成員將能夠更改其可見性。如果停用，只有組織所有者可以更改儲存庫的可見性。",
+                            "If enabled, members with admin permissions for the repository will be able to change its visibility. If disabled, only organization owners can change repository visibilities.": "如果啟用，對儲存庫有管理權限的成員將能夠更改其可見性。如果停用，只有組織所有者可以更改儲存庫的可見性。",
                         // 頂部提醒
                             "Members can now change repository visibility.": "成員現在可以更改儲存庫可見性。",
                             "Members can no longer change repository visibility.": "成員不能再更改儲存庫可見性。",
 
                     "Repository deletion and transfer": "儲存庫的刪除和轉讓",
                         "Allow members to delete or transfer repositories for this organization": "允許成員刪除或轉讓此組織的儲存庫",
-                            "If enabled, members with admin permissions for the repository will be able to delete or transfer": "如果啟用，對儲存庫有管理許可權的成員將能夠刪除或轉讓",
+                            "If enabled, members with admin permissions for the repository will be able to delete or transfer": "如果啟用，對儲存庫有管理權限的成員將能夠刪除或轉讓",
                             "public": "公共",
                             "private": "私有",
                             "repositories. If disabled, only organization owners can delete or transfer repositories.": "儲存庫。如果停用，只有組織所有者可以刪除或轉讓儲存庫。",
@@ -26915,18 +26915,18 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/member_privileges", () => ({ // 組
 
                     "Issue deletion": "議題刪除",
                         "Allow repository administrators to delete issues for this organization": "允許儲存庫管理員刪除此組織的議題",
-                            "If enabled, members with admin permissions for the repository will be able to delete issues. If disabled, only organization owners can delete issues.": "如果啟用，對儲存庫有管理許可權的成員將能夠刪除議題。如果停用，只有組織所有者可以刪除議題。",
+                            "If enabled, members with admin permissions for the repository will be able to delete issues. If disabled, only organization owners can delete issues.": "如果啟用，對儲存庫有管理權限的成員將能夠刪除議題。如果停用，只有組織所有者可以刪除議題。",
                             "Learn more about allowing people to delete issues in your organization": "瞭解更多關於允許成員刪除組織內議題的資訊",
 
                     "Branch renames": "分支重新命名",
                         "Allow repository administrators to rename branches protected by organization rules": "允許儲存庫管理員重新命名受組織規則保護的分支",
-                            "If enabled, members with admin permissions for the repository will be able to rename branches targeted by organization-level rulesets, provided the new name is still covered by those same rulesets or the repository admin has bypass permission. If disabled, only organization owners can rename such branches.": "啟用後，具有儲存庫管理員許可權的成員將能夠重新命名受組織級規則集保護的分支，前提是新名稱仍被這些規則集覆蓋，或者儲存庫管理員擁有繞過許可權。停用後，僅組織所有者可以重新命名此類分支。",
+                            "If enabled, members with admin permissions for the repository will be able to rename branches targeted by organization-level rulesets, provided the new name is still covered by those same rulesets or the repository admin has bypass permission. If disabled, only organization owners can rename such branches.": "啟用後，具有儲存庫管理員權限的成員將能夠重新命名受組織級規則集保護的分支，前提是新名稱仍被這些規則集覆蓋，或者儲存庫管理員擁有繞過權限。停用後，僅組織所有者可以重新命名此類分支。",
 
                         // 頂部提醒
                             "Members can now delete issues.": "成員現在可以刪除議題。",
                             "Members can no longer delete issues.": "成員不能再刪除議題。",
 
-                "Member team permissions": "成員團隊許可權",
+                "Member team permissions": "成員團隊權限",
                     "Team creation rules": "團隊建立規則",
                         "Allow members to create teams": "允許成員建立團隊",
                             "If enabled, any member of the organization will be able to create new teams. If disabled, only organization owners can create new teams.": "如果啟用，組織的任何成員將能夠建立新的團隊。如果停用，只有組織所有者可以建立新的團隊。",
@@ -26935,8 +26935,8 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/member_privileges", () => ({ // 組
                         "Members can no longer create teams.": "成員不能再建立團隊。",
     },
     "regexp": [ // 正規表示式翻譯
-        [/This may change the permission that the organization’s (\d+) members? has on its (\d+) repositories?./, "這可能會更改組織的 $1 個成員對其 $2 個儲存庫的許可權。"], // 組織 基本許可權更改
-        [/If enabled, all users with read access can create and comment on discussions in ([^ ]+)’s repositories./, "如果啟用，所有具有讀取許可權的使用者都可以在 $1 的儲存庫中建立和留言討論。"],
+        [/This may change the permission that the organization’s (\d+) members? has on its (\d+) repositories?./, "這可能會更改組織的 $1 個成員對其 $2 個儲存庫的權限。"], // 組織 基本權限更改
+        [/If enabled, all users with read access can create and comment on discussions in ([^ ]+)’s repositories./, "如果啟用，所有具有讀取權限的使用者都可以在 $1 的儲存庫中建立和留言討論。"],
         ...I18N["zh-TW"]["orgs-public"]["regexp"],
     ],
 }));
@@ -26972,7 +26972,7 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/import-export", () => ({ // 組織�
 
         // Import/Export 匯入/匯出 - 佔位帳戶 /organizations/<org-login>/settings/import-export
             "Mannequins": "佔位帳戶",
-            "Search mannequins by login or email...": "通過登入名或電子郵件信箱地址搜尋佔位帳戶…",
+            "Search mannequins by login or email...": "通過登入名稱或電子郵件信箱地址搜尋佔位帳戶…",
             "There are no mannequins in this organization": "該組織尚無佔位帳戶",
             "Mannequins represent authors of imported contributions. They do not have profile pages and cannot sign in. Their contributions can be reattributed to other members of your organization.": "佔位帳戶代表匯入貢獻的作者。他們沒有個人資料頁，也不能登入。他們的貢獻可以重新歸屬於您組織的其他成員。",
 
@@ -26995,10 +26995,10 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/blocked_users", () => ({ // 組織�
             "Block a user": "拉黑使用者",
             "Blocking a user prevents the following on all your repositories:": "拉黑使用者可以防止所有儲存庫中的以下操作：",
             "opening or commenting on issues or pull requests": "開啟或留言議題或提取要求",
-            "starring, forking, or watching": "加上星號、Fork、關注",
+            "starring, forking, or watching": "加上星號、Fork、追蹤",
             "adding or editing wiki pages": "新增或編輯 Wiki 頁面",
 
-            "Search by username, full name or email address": "搜尋使用者名稱、全名或郵箱地址",
+            "Search by username, full name or email address": "搜尋使用者名稱、全名或電子郵件地址",
                 "Learn more about blocking a user": "瞭解更多關於拉黑使用者的資訊",
             "Block options": "拉黑選項",
                 "For 1 day": "1 天",
@@ -27012,12 +27012,12 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/blocked_users", () => ({ // 組織�
 
             "Additionally, blocked users are not able to:": "此外，被拉黑使用者無法：",
             "invite you as a collaborator to their repositories": "邀請您作為其儲存庫的協作者",
-            "follow your account’s public activity": "關注您的帳戶的公共活動",
-            "send you notifications by @mentioning your username in public repositories": "在公共儲存庫中通過 @您 向您傳送通知",
+            "follow your account’s public activity": "追蹤您的帳戶的公共活動",
+            "send you notifications by @mentioning your username in public repositories": "在公開儲存庫中通過 @您 向您傳送通知",
             "Warn me when a blocked user is a prior contributor to a repository": "請警告我，當被拉黑的使用者是儲存庫的先前貢獻者時",
             "On repositories you haven’t contributed to yet, we’ll warn you when a user you’ve blocked has previously made contributions.": "在您還沒有貢獻的儲存庫裡，當您拉黑的使用者之前有貢獻時，我們會警告您。",
             "On repositories you haven't contributed to yet, we'll warn you when a user you've blocked has previously made contributions.": "在您還沒有貢獻的儲存庫裡，當您拉黑的使用者之前有貢獻時，我們會警告您。",
-            "You can block a user to deny them access to repositories and more.": "您可以拉黑使用者，以拒絕他們訪問儲存庫和其他功能。",
+            "You can block a user to deny them access to repositories and more.": "您可以拉黑使用者，以拒絕他們存取儲存庫和其他功能。",
             "All blocked users": "所有被拉黑的使用者",
 
     },
@@ -27070,9 +27070,9 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/code_review_limits", () => ({ // �
         ...I18N["zh-TW"]["orgs-settings-menu"]["static"],
 
         // 程式碼審查限制 /organizations/<org-login>/settings/code_review_limits
-            "Restrict users who are permitted to approve or request changes on pull requests in public repositories within this organization.": "限制該組織內允許批准或請求更改公共儲存庫中提取要求的使用者。",
+            "Restrict users who are permitted to approve or request changes on pull requests in public repositories within this organization.": "限制該組織內允許批准或請求更改公開儲存庫中提取要求的使用者。",
             "Code review limits may already be specified by individual repositories. Any changes here will override those limits until unset.": "程式碼審查限制可能已經由各個儲存庫指定。此處的任何更改都將覆蓋這些限制，直至取消設定。",
-            "Code review limits are currently managed individually for all repositories. Enable limits to permit only users who have explicitly been granted access to each repository to submit reviews that \"approve\" or \"request changes\". Remove limits to allow all users to submit pull request reviews. All users able to submit comment pull request reviews will continue to be able to do so.": "目前，所有儲存庫程式碼審查限制都是單獨管理的。啟用限制則僅允許每個儲存庫的具有明確授予的訪問權的使用者發表 “批准” 或 “請求更改” 的審查意見。移除限制則允許所有使用者對提取要求發表審查意見。所有能夠對提取要求留言性審查意見的使用者將繼續能夠這樣做。",
+            "Code review limits are currently managed individually for all repositories. Enable limits to permit only users who have explicitly been granted access to each repository to submit reviews that \"approve\" or \"request changes\". Remove limits to allow all users to submit pull request reviews. All users able to submit comment pull request reviews will continue to be able to do so.": "目前，所有儲存庫程式碼審查限制都是單獨管理的。啟用限制則僅允許每個儲存庫的具有明確授予的存取權的使用者發表 “批准” 或 “請求更改” 的審查意見。移除限制則允許所有使用者對提取要求發表審查意見。所有能夠對提取要求留言性審查意見的使用者將繼續能夠這樣做。",
             "Limit reviews on all repositories": "對所有儲存庫進行審查限制",
             "Remove review limits from all repositories": "取消對所有儲存庫的審查限制",
 
@@ -27096,14 +27096,14 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/moderators", () => ({ // 組織設�
             "You don't have any moderators for this organization.": "該組織尚無任何版主",
 
             // [/Successfully added (@[^\n]+) as a moderator/, "已成功將 $1 新增為版主"],
-            // [/Successfully removed (@[^\n]+) as a moderator/, "已成功將 $1 的版主身份移除"],
+            // [/Successfully removed (@[^\n]+) as a moderator/, "已成功將 $1 的版主身分移除"],
             "Remove moderator": "移除版主",
 
 
     },
     "regexp": [ // 正規表示式翻譯
         [/Successfully added (@[^\n]+) as a moderator/, "已成功將 $1 新增為版主"],
-        [/Successfully removed (@[^\n]+) as a moderator/, "已成功將 $1 的版主身份移除"],
+        [/Successfully removed (@[^\n]+) as a moderator/, "已成功將 $1 的版主身分移除"],
         ...I18N["zh-TW"]["orgs-public"]["regexp"],
     ],
 }));
@@ -27162,7 +27162,7 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/repository-defaults", () => ({ // �
             "good first issue": "好的首發議題",
                 "Good for newcomers": "適合新人",
             "help wanted": "需要幫助",
-                "Extra attention is needed": "需要特別關注",
+                "Extra attention is needed": "需要特別追蹤",
             "invalid": "無效",
                 "This doesn't seem right": "這似乎不對",
             "question": "問題",
@@ -27201,8 +27201,8 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/codespaces", () => ({ // 組織設�
         "upgrade your plan": "升級您的計劃",
         "to enable your organization.": "以啟用您的組織。",
 
-        "Codespaces access": "程式碼空間訪問",
-            "Manage access to GitHub Codespaces for your organization's members on private and internal repositories. Codespaces are always available on public repositories.": "管理組織成員對私有和內部儲存庫中 GitHub 程式碼空間的訪問許可權。程式碼空間始終在公共儲存庫中可用。",
+        "Codespaces access": "程式碼空間存取",
+            "Manage access to GitHub Codespaces for your organization's members on private and internal repositories. Codespaces are always available on public repositories.": "管理組織成員對私有和內部儲存庫中 GitHub 程式碼空間的存取權限。程式碼空間始終在公開儲存庫中可用。",
 
             "By enabling Codespaces, you agree to GitHub’s": "啟用程式碼空間即表示您同意 GitHub 的",
             "additional products and features terms": "附加產品和功能條款",
@@ -27239,8 +27239,8 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/sandboxes", () => ({
         ...I18N["zh-TW"]["orgs-settings-menu"]["static"],
 
         "Sandboxes": "沙盒",
-        "Cloud sandbox access": "雲沙盒訪問",
-        "Manage cloud sandbox access for your organization's members.": "管理組織成員的雲沙盒訪問許可權。",
+        "Cloud sandbox access": "雲沙盒存取",
+        "Manage cloud sandbox access for your organization's members.": "管理組織成員的雲沙盒存取權限。",
         "If preview features are enabled, you agree to the": "啟用預覽功能即表示您同意",
         "Pre-Release Terms": "預釋出條款",
         "Disabled": "停用",
@@ -27295,7 +27295,7 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/copilot", () => ({  // 組織設定
         ...I18N["zh-TW"]["orgs-settings-menu"]["static"],
 
         // 組織設定 - GitHub Copilot /orgs/<org-login>/settings/copilot
-            "The AI powered pair programmer for your organization. Once you complete onboarding, you’ll have the ability to manage policies and control which users or teams will have access to": "為您的組織提供人工智慧助理程式設計師。完成入職後，您將能夠管理策略並控制哪些使用者或團隊有權訪問組織內的",
+            "The AI powered pair programmer for your organization. Once you complete onboarding, you’ll have the ability to manage policies and control which users or teams will have access to": "為您的組織提供人工智慧助理程式設計師。完成入職後，您將能夠管理策略並控制哪些使用者或團隊有權存取組織內的",
             "inside your organization.": "。",
 
             "Enable GitHub Copilot": "啟用 GitHub Copilot",
@@ -27324,26 +27324,26 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/copilot", () => ({  // 組織設定
             "Copilot coding agent": "Copilot 程式設計AI 代理",
             "Copilot cloud agent": "Copilot 雲端AI 代理",
             "Cloud agent": "雲端AI 代理",
-            "You can configure Copilot cloud agent for other users with access to this repository, but you won't be able to assign tasks to Copilot because you don't have a Copilot Pro, Copilot Pro+, Copilot Business or Copilot Enterprise license.": "您可以為其他具有此儲存庫訪問許可權的使用者設定 Copilot 雲端AI 代理，但由於您沒有 Copilot Pro、Copilot Pro+、Copilot Business 或 Copilot Enterprise 許可證，因此無法向 Copilot 分配任務。",
-            "You can configure Copilot coding agent for other users with access to this repository, but you won't be able to assign tasks to Copilot because you don't have a Copilot Pro+ or Copilot Enterprise license.": "您可以為其他具有此儲存庫訪問許可權的使用者設定 Copilot 程式設計AI 代理，但由於您沒有 Copilot Pro+ 或 Copilot 企業版許可證，因此無法向 Copilot 分配任務。",
+            "You can configure Copilot cloud agent for other users with access to this repository, but you won't be able to assign tasks to Copilot because you don't have a Copilot Pro, Copilot Pro+, Copilot Business or Copilot Enterprise license.": "您可以為其他具有此儲存庫存取權限的使用者設定 Copilot 雲端AI 代理，但由於您沒有 Copilot Pro、Copilot Pro+、Copilot Business 或 Copilot Enterprise 授權，因此無法向 Copilot 分配任務。",
+            "You can configure Copilot coding agent for other users with access to this repository, but you won't be able to assign tasks to Copilot because you don't have a Copilot Pro+ or Copilot Enterprise license.": "您可以為其他具有此儲存庫存取權限的使用者設定 Copilot 程式設計AI 代理，但由於您沒有 Copilot Pro+ 或 Copilot 企業版授權，因此無法向 Copilot 分配任務。",
             "With Copilot cloud agent, developers can delegate tasks to Copilot, freeing them to focus on the creative, complex, and high-impact work that matters most. Assign a task to Copilot, wait for the agent to request review, then leave feedback on the pull request to iterate.": "藉助 Copilot 雲端AI 代理，開發者可以將任務委託給 Copilot，從而專注於最重要的創造性、複雜和高影響力工作。將任務分配給 Copilot，等待AI 代理請求審查，然後在提取要求中留下意見回饋以繼續迭代。",
             "Learn more about Copilot cloud agent": "瞭解更多關於 Copilot 雲端AI 代理的資訊",
             "With Copilot coding agent, developers can delegate tasks to Copilot, freeing them to focus on the creative, complex, and high-impact work that matters most. Simply assign an issue to Copilot, wait for the agent to request review, then leave feedback on the pull request to iterate. To learn more, see the": "使用 Copilot 程式設計AI 代理，開發者可以將任務委派給 Copilot，從而專注於創造性的、複雜的和高衝擊力的最重要工作。只需將議題分配給 Copilot，等待AI 代理來請求審查，然後就提取要求留言意見回饋以供迭代。更多資訊請參閱",
             "With Copilot coding agent, developers can delegate tasks to Copilot, freeing them to focus on the creative, complex, and high-impact work that matters most. Assign an issue to Copilot, wait for the agent to request review, then leave feedback on the pull request to iterate.": "使用 Copilot 程式設計AI 代理，開發者可以將任務委派給 Copilot，從而專注於創造性的、複雜的和高衝擊力的最重要工作。只需將議題分配給 Copilot，等待AI 代理來請求審查，然後就提取要求留言意見回饋以供迭代。",
             "Learn more about Copilot coding agent": "瞭解更多關於 Copilot 程式設計AI 代理的資訊",
-            "Internet access": "訪問網際網路",
-            "Ensure that the agent only accesses approved network resources during code generation and execution.": "確保AI 代理在程式碼生成和執行過程中只訪問已批准其訪問的網路資源。",
-            "Learn more about customizing network access": "瞭解更多關於自訂網路訪問",
+            "Internet access": "存取網際網路",
+            "Ensure that the agent only accesses approved network resources during code generation and execution.": "確保AI 代理在程式碼生成和執行過程中只存取已批准其存取的網路資源。",
+            "Learn more about customizing network access": "瞭解更多關於自訂網路存取",
             "Enable firewall": "啟用防火牆",
             "Recommended": "推薦",
-            "Limit Copilot cloud agent’s Internet access to only allow access to allowlisted locations": "將 Copilot 雲端AI 代理的網際網路訪問許可權限制為僅允許訪問白名單中的位置",
-            "Limit Copilot coding agent’s Internet access to only allow access to allowlisted locations": "將 Copilot 程式設計AI 代理的網際網路訪問許可權限制為僅允許訪問白名單中的位置。",
+            "Limit Copilot cloud agent’s Internet access to only allow access to allowlisted locations": "將 Copilot 雲端AI 代理的網際網路存取權限限制為僅允許存取白名單中的位置",
+            "Limit Copilot coding agent’s Internet access to only allow access to allowlisted locations": "將 Copilot 程式設計AI 代理的網際網路存取權限限制為僅允許存取白名單中的位置。",
             "Recommended allowlist": "推薦白名單",
-            "Allow access to locations frequently used to install tools, packages, and dependencies": "允許訪問常用於安裝工具、套件和依賴項的位置",
-            "Allow access to locations frequently used to install tools, packages, and dependencies.": "允許訪問常用於安裝工具、套件和依賴項的位置。",
+            "Allow access to locations frequently used to install tools, packages, and dependencies": "允許存取常用於安裝工具、套件和依賴項的位置",
+            "Allow access to locations frequently used to install tools, packages, and dependencies.": "允許存取常用於安裝工具、套件和依賴項的位置。",
             "Custom allowlist": "自訂白名單",
-            "Allow access to specific domains, IP addresses, or URLs.": "允許訪問特定網域、IP 地址或 URL。",
-            "Add items to the allowlist to enable Copilot coding agent to access specific domains, IP addresses, or URLs.": "將專案新增到允許列表，以便 Copilot 程式設計AI 代理能夠訪問特定的網域、IP 地址或 URL。",
+            "Allow access to specific domains, IP addresses, or URLs.": "允許存取特定網域、IP 地址或 URL。",
+            "Add items to the allowlist to enable Copilot coding agent to access specific domains, IP addresses, or URLs.": "將專案新增到允許列表，以便 Copilot 程式設計AI 代理能夠存取特定的網域、IP 地址或 URL。",
             "See the GitHub Docs for syntax and examples.": "請參閱 GitHub 文件以獲取語法和示例。",
             "e.g. https://example.com/a/path or example.com": "例：https://example.com/a/path 或 example.com",
             "Add rule": "新增規則",
@@ -27354,14 +27354,14 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/copilot", () => ({  // 組織設定
             "Allowlist settings saved successfully!": "白名單設定儲存成功！",
             "Policy": "策略",
             "Require approval for workflow runs": "要求審批工作流程執行",
-            "When Copilot pushes changes, require approval from a maintainer with write access before Actions workflows are run.": "當 Copilot 推送更改時，要求具有寫入許可權的維護者批准後再執行 Actions 工作流程。",
-            "Allowing GitHub Actions workflows to run without approval may allow unreviewed code written by Copilot to gain write access to your repository or access your GitHub Actions secrets.": "允許 GitHub Actions 工作流程未經審批即執行，可能會讓 Copilot 編寫的未經審查程式碼獲得儲存庫寫入許可權，或訪問您的 GitHub Actions 機密。",
+            "When Copilot pushes changes, require approval from a maintainer with write access before Actions workflows are run.": "當 Copilot 推送更改時，要求具有寫入權限的維護者批准後再執行 Actions 工作流程。",
+            "Allowing GitHub Actions workflows to run without approval may allow unreviewed code written by Copilot to gain write access to your repository or access your GitHub Actions secrets.": "允許 GitHub Actions 工作流程未經審批即執行，可能會讓 Copilot 編寫的未經審查程式碼獲得儲存庫寫入權限，或存取您的 GitHub Actions 機密。",
             "Validation tools": "驗證工具",
             "Configure which tools Copilot cloud agent uses to validate its work and iterate before requesting human review.": "設定 Copilot 雲端AI 代理在請求人工審查前用於驗證工作並迭代的工具。",
             "CodeQL code scanning": "CodeQL 程式碼掃描",
             "Use CodeQL to scan for security vulnerabilities.": "使用 CodeQL 掃描安全漏洞。",
             "Copilot code review": "Copilot 程式碼審查",
-            "Use Copilot code review to identify code quality issues.": "使用 Copilot 程式碼審查識別程式碼質量問題。",
+            "Use Copilot code review to identify code quality issues.": "使用 Copilot 程式碼審查識別程式碼品質問題。",
             "Secret scanning": "機密掃描",
             "Scan for accidentally committed secrets and credentials.": "掃描意外提交的機密和憑證。",
             "Dependency vulnerability checks": "依賴漏洞檢查",
@@ -27373,10 +27373,10 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/copilot", () => ({  // 組織設定
             "With MCP, you can extend the capabilities of": "藉助 MCP，您可以擴充套件",
             "by connecting it to other tools and services. The": "的能力，將其連線到其他工具和服務。",
             "MCP servers are enabled by default.": "MCP 伺服器預設啟用。",
-            "You can configure your own MCP servers by adding JSON configuration below. MCP servers can optionally access secrets defined in the repository's .copilot environment.": "您可以在下方新增 JSON 設定來設定自己的 MCP 伺服器。MCP 伺服器可選擇訪問儲存庫 .copilot 環境中定義的機密。",
-            "You can configure your own MCP servers by adding JSON configuration below. MCP servers can optionally access secrets defined in the repository's .copilot environment. Learn more about configuring MCP servers.": "您可以在下方新增 JSON 設定來設定自己的 MCP 伺服器。MCP 伺服器可選擇訪問儲存庫 .copilot 環境中定義的機密。瞭解更多關於設定 MCP 伺服器的資訊。",
-            "You can configure your own MCP servers by adding JSON configuration below. MCP servers can optionally access secrets defined in the repository's copilot environment.": "您可以在下方新增 JSON 設定來設定自己的 MCP 伺服器。MCP 伺服器可選擇訪問儲存庫 copilot 環境中定義的機密。",
-            "You can configure your own MCP servers by adding JSON configuration below. MCP servers can optionally access secrets defined in the repository's copilot environment. Learn more about configuring MCP servers.": "您可以在下方新增 JSON 設定來設定自己的 MCP 伺服器。MCP 伺服器可選擇訪問儲存庫 copilot 環境中定義的機密。瞭解更多關於設定 MCP 伺服器的資訊。",
+            "You can configure your own MCP servers by adding JSON configuration below. MCP servers can optionally access secrets defined in the repository's .copilot environment.": "您可以在下方新增 JSON 設定來設定自己的 MCP 伺服器。MCP 伺服器可選擇存取儲存庫 .copilot 環境中定義的機密。",
+            "You can configure your own MCP servers by adding JSON configuration below. MCP servers can optionally access secrets defined in the repository's .copilot environment. Learn more about configuring MCP servers.": "您可以在下方新增 JSON 設定來設定自己的 MCP 伺服器。MCP 伺服器可選擇存取儲存庫 .copilot 環境中定義的機密。瞭解更多關於設定 MCP 伺服器的資訊。",
+            "You can configure your own MCP servers by adding JSON configuration below. MCP servers can optionally access secrets defined in the repository's copilot environment.": "您可以在下方新增 JSON 設定來設定自己的 MCP 伺服器。MCP 伺服器可選擇存取儲存庫 copilot 環境中定義的機密。",
+            "You can configure your own MCP servers by adding JSON configuration below. MCP servers can optionally access secrets defined in the repository's copilot environment. Learn more about configuring MCP servers.": "您可以在下方新增 JSON 設定來設定自己的 MCP 伺服器。MCP 伺服器可選擇存取儲存庫 copilot 環境中定義的機密。瞭解更多關於設定 MCP 伺服器的資訊。",
             "Learn more about configuring MCP servers.": "瞭解更多關於設定 MCP 伺服器的資訊。",
             "You can use MCP to extend the capabilities of Copilot cloud agent by connecting it to other tools and services.": "您可以使用 MCP 將 Copilot 雲端AI 代理連線到其他工具和服務，從而擴充套件其能力。",
             "You can use MCP to extend the capabilities of Copilot coding agent by connecting it to other tools and services. For information on how to write your JSON MCP configuration, see the": "您可以使用 MCP 通過將其連線到其他工具和服務，來擴充套件 Copilot 程式設計AI 代理的功能。有關如何編寫您的 JSON MCP 設定的詳細資訊，請參見",
@@ -27394,12 +27394,12 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/copilot", () => ({  // 組織設定
             "Start free trial": "開始免費試用",
             "After that $10/month": "結束試用後 $10 / 月",
             "Get Copilot from an organization": "從組織中獲取 GitHub Copilot",
-            "Organizations can provide their members (including you) and their teams access to GitHub Copilot.": "組織可以為其成員（包括您）及其團隊提供使用 GitHub Copilot 的許可權。",
+            "Organizations can provide their members (including you) and their teams access to GitHub Copilot.": "組織可以為其成員（包括您）及其團隊提供使用 GitHub Copilot 的權限。",
             "Organizations owned by enterprise accounts": "企業帳戶擁有的組織",
             "are not currently listed.": "目前未包含在此計劃中。",
             "You do not belong to any organizations.": "您不屬於任何組織。",
             "Create an organization": "建立一個組織",
-            "Ask admin for access": "向管理員請求訪問許可權",
+            "Ask admin for access": "向管理員請求存取權限",
             "Requesting...": "請求中…",
             "Remove request": "撤銷請求",
             "Cancelling...": "撤銷中…",
@@ -27420,8 +27420,8 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/copilot", () => ({  // 組織設定
             "Responses are limited to 2,000 code completions and 50 chat messages per month.": "回覆上限為每月 2,000 次程式碼完成和 50 條聊天資訊。",
             "Get unlimited usage with Copilot Pro": "通過 Copilot Pro 無限制使用",
             "Unlimited messages and interactions": "資訊和互動無限制",
-            "Access to the latest models": "訪問最新模型",
-            "Customize conversations to your private codebase and extensions": "為您的私人程式碼庫和擴充套件定製會話",
+            "Access to the latest models": "存取最新模型",
+            "Customize conversations to your private codebase and extensions": "為您的私人程式碼庫和擴充套件自訂會話",
             "Start a free trial": "免費試用",
             "Code completions": "程式碼補全",
             "Chat messages": "聊天資訊",
@@ -27450,8 +27450,8 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/copilot", () => ({  // 組織設定
             "GitHub Copilot will answer questions about new trends and give improved answers": "GitHub Copilot 將回答有關新趨勢的問題並給出改進的答案",
             "GitHub Copilot won't answer questions about new trends and give improved answers": "GitHub Copilot 將不會回答有關新趨勢的問題並給出改進的答案",
             "Select an option": "選擇",
-            "You will have access to the feature": "您將能夠訪問此功能",
-            "You won’t have access to the feature": "您將不能訪問此功能",
+            "You will have access to the feature": "您將能夠存取此功能",
+            "You won’t have access to the feature": "您將不能存取此功能",
             "Learn more about how GitHub Copilot serves OpenAI GPT-5-Codex and confirm compatibility with your IDE in our documentation.": "瞭解更多關於 GitHub Copilot 如何為 OpenAI GPT-5-Codex 提供服務，並確認與您的 IDE 的相容性。",
             "Dashboard Entry Point": "儀表板入口",
             "Allows instant chatting when landing on GitHub.com": "允許登入 GitHub.com 時即時聊天",
@@ -27479,16 +27479,16 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/copilot", () => ({  // 組織設定
             "Chat in GitHub Mobile": "在 GitHub Mobile 中使用",
             "More features": "更多功能",
             "Included usage": "套內用量",
-            "AI credits included with your plan, reset monthly. Enable additional usage to continue with pay-as-you-go credits once you run out of your included usage.": "AI 額度包含在您的計劃中，每月重置。一旦用套內用量，可以啟用超套用量以繼續使用按需付費的額度。",
+            "AI credits included with your plan, reset monthly. Enable additional usage to continue with pay-as-you-go credits once you run out of your included usage.": "AI 額度包含在您的計劃中，每月重設。一旦用套內用量，可以啟用超套用量以繼續使用按需付費的額度。",
             "No usage yet": "尚未使用",
             "Additional usage": "超套用量",
             "Not enabled": "未啟用",
             "Plan upgrades are temporarily unavailable.": "計劃升級暫時不可用。",
-            "Free responses reset": "免費響應額度將在",
+            "Free responses reset": "免費回應額度將在",
             "Read more.": "瞭解更多。",
             "Read more": "瞭解更多",
             "You can use Copilot Chat in GitHub.com, Copilot for pull requests, and all of the preview features.": "您可以在 GitHub.com 中使用 Copilot Chat，Copilot 提取要求和所有預覽功能。",
-            "You can use Copilot Chat in GitHub.com and Copilot for pull requests. Copilot code review and preview features are only available for paid licenses.": "您可以在 GitHub.com 上使用 Copilot Chat，也可以在提取要求中使用 Copilot。Copilot 的程式碼審查和預覽功能僅對付費許可證使用者開放。",
+            "You can use Copilot Chat in GitHub.com and Copilot for pull requests. Copilot code review and preview features are only available for paid licenses.": "您可以在 GitHub.com 上使用 Copilot Chat，也可以在提取要求中使用 Copilot。Copilot 的程式碼審查和預覽功能僅對付費授權使用者開放。",
             "GitHub Copilot for assistance in terminal": "使用 GitHub Copilot 終端輔助工具",
             "Copilot Chat in the IDE": "在 IDE 中使用 Copilot Chat",
             "GitHub Copilot Chat in the IDE": "在 IDE 中使用 Copilot Chat",
@@ -27512,38 +27512,38 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/copilot", () => ({  // 組織設定
             "MCP servers in Copilot": "Copilot 中的 MCP 伺服器",
             "Connect MCP servers to Copilot in all Copilot editors and Coding Agent.": "在所有 Copilot 編輯器和程式設計AI 代理中連線 MCP 伺服器。",
             "Connect MCP servers to Copilot in all Copilot editors and Copilot cloud agent.": "在所有 Copilot 編輯器和 Copilot 雲端AI 代理中連線 MCP 伺服器。",
-            "If enabled, you can access and send data to xAI Grok Code Fast 1.": "若啟用，您可以訪問 xAI Grok Code Fast 1 併發送資料。",
+            "If enabled, you can access and send data to xAI Grok Code Fast 1.": "若啟用，您可以存取 xAI Grok Code Fast 1 併發送資料。",
             "Copilot-generated commit messages": "Copilot 生成的提交訊息",
             "Allow Copilot to suggest commit messages when you make changes on GitHub.com.": "允許 Copilot 在您於 GitHub.com 上進行更改時提供提交訊息建議。",
             "Learn more about Copilot-generated commit messages.": "瞭解更多關於 Copilot 生成的提交訊息。",
             "If enabled, you can view and create": "若啟用，您可以檢視和建立",
             ". When disabled, you cannot view or create any Copilot Spaces.": "。當停用時，您無法檢視或建立任何 Copilot 空間。",
-            "Choose which repositories Copilot coding agent should be enabled in. Copilot coding agent will only be available where it is enabled for the repository and in the Copilot license policies.": "選擇要在其中啟用 Copilot 程式設計AI 代理的儲存庫。Copilot 程式設計AI 代理僅在為該儲存庫啟用並符合 Copilot 許可證政策的情況下可用。",
-            "Copilot Spaces Individual Access": "Copilot Spaces 個人訪問許可權",
+            "Choose which repositories Copilot coding agent should be enabled in. Copilot coding agent will only be available where it is enabled for the repository and in the Copilot license policies.": "選擇要在其中啟用 Copilot 程式設計AI 代理的儲存庫。Copilot 程式設計AI 代理僅在為該儲存庫啟用並符合 Copilot 授權政策的情況下可用。",
+            "Copilot Spaces Individual Access": "Copilot Spaces 個人存取權限",
             "If enabled, you can create individually owned": "若啟用，您可以建立個人擁有的",
             ". When disabled, you cannot create individual spaces.": "。當停用時，您無法建立個人空間。",
             "Copilot Spaces Individual Sharing": "Copilot Spaces 個人分享",
             "If enabled, you can share individually owned": "若啟用，您可以分享個人擁有的",
             "Copilot Spaces": "Copilot 空間",
             ". When disabled, you cannot share individual spaces.": "。當停用時，您無法分享個人空間。",
-            "You can enable Copilot cloud agent for other users, but you won't be able to assign tasks to Copilot because you don't have a Copilot Pro, Copilot Pro+, Copilot Business or Copilot Enterprise license.": "您可以為其他使用者啟用 Copilot 雲端AI 代理，但由於您沒有 Copilot Pro、Copilot Pro+、Copilot Business 或 Copilot Enterprise 許可證，因此無法向 Copilot 分配任務。",
-            "You can enable Copilot coding agent for other users, but you won't be able to assign tasks to Copilot because you don't have a Copilot Pro+ or Copilot Enterprise license.": "您可以為其他使用者啟用 Copilot 程式設計AI 代理，但由於您沒有 Copilot Pro+ 或 Copilot 企業版許可證，因此無法向 Copilot 分配任務。",
+            "You can enable Copilot cloud agent for other users, but you won't be able to assign tasks to Copilot because you don't have a Copilot Pro, Copilot Pro+, Copilot Business or Copilot Enterprise license.": "您可以為其他使用者啟用 Copilot 雲端AI 代理，但由於您沒有 Copilot Pro、Copilot Pro+、Copilot Business 或 Copilot Enterprise 授權，因此無法向 Copilot 分配任務。",
+            "You can enable Copilot coding agent for other users, but you won't be able to assign tasks to Copilot because you don't have a Copilot Pro+ or Copilot Enterprise license.": "您可以為其他使用者啟用 Copilot 程式設計AI 代理，但由於您沒有 Copilot Pro+ 或 Copilot 企業版授權，因此無法向 Copilot 分配任務。",
             "You can enable Copilot coding agent for other users, but you won't be able to assign tasks to Copilot because the Copilot coding agent policy has been disabled by an administrator.": "您可以為其他使用者啟用 Copilot 程式設計AI 代理，但由於管理員已停用 Copilot 程式設計AI 代理策略，您將無法向 Copilot 分配任務。",
-            "You can enable Copilot coding agent for other users, but you won't be able to assign tasks to Copilot because you don't have a Copilot Pro, Copilot Pro+, Copilot Business or Copilot Enterprise license.": "雖然您可以為其他使用者啟用 Copilot 程式設計AI 代理，但由於您未持有 Copilot Pro、Copilot Pro+、Copilot Business、Copilot Enterprise 許可證，因此無法向 Copilot 分配任務。",
+            "You can enable Copilot coding agent for other users, but you won't be able to assign tasks to Copilot because you don't have a Copilot Pro, Copilot Pro+, Copilot Business or Copilot Enterprise license.": "雖然您可以為其他使用者啟用 Copilot 程式設計AI 代理，但由於您未持有 Copilot Pro、Copilot Pro+、Copilot Business、Copilot Enterprise 授權，因此無法向 Copilot 分配任務。",
             "With Coding agent, you can delegate tasks to Copilot, freeing you to focus on the creative, complex, and high-impact work that matters most. Simply assign an issue to Copilot, wait for the agent to request your review, then leave feedback on the pull request to iterate.": "使用程式設計AI 代理，您可以將任務委派給 Copilot，從而讓您專注於最具創造性的、複雜且影響深遠的工作。只需將問題分配給 Copilot，等待AI 代理請求您審查，然後在提取要求中留言意見回饋以供迭代。",
             "With Copilot cloud agent, you can delegate tasks to Copilot, freeing you to focus on the creative, complex, and high-impact work that matters most. Simply assign an issue to Copilot, wait for the agent to request your review, then leave feedback on the pull request to iterate.": "使用 Copilot 雲端AI 代理，您可以將任務委託給 Copilot，從而專注於最具創造性、複雜性和高影響力的重要工作。只需將議題分配給 Copilot，等待AI 代理請求您審查，然後在提取要求中留下意見回饋以繼續迭代。",
             "Learn more in the docs.": "詳情",
-            "Repository access": "儲存庫訪問",
-            "Choose which repositories Coding agent should be enabled in. Coding agent will only be available where it is enabled for the repository and in the Copilot license policies.": "選擇要啟用程式設計AI 代理的儲存庫。程式設計AI 代理僅在為該儲存庫啟用並符合 Copilot 許可證政策的情況下可用。",
-            "Choose which repositories Copilot cloud agent should be enabled in. Copilot cloud agent will only be available where it is enabled for the repository and in the Copilot license policies.": "選擇要啟用 Copilot 雲端AI 代理的儲存庫。Copilot 雲端AI 代理僅在為該儲存庫啟用並符合 Copilot 許可證政策的情況下可用。",
+            "Repository access": "儲存庫存取",
+            "Choose which repositories Coding agent should be enabled in. Coding agent will only be available where it is enabled for the repository and in the Copilot license policies.": "選擇要啟用程式設計AI 代理的儲存庫。程式設計AI 代理僅在為該儲存庫啟用並符合 Copilot 授權政策的情況下可用。",
+            "Choose which repositories Copilot cloud agent should be enabled in. Copilot cloud agent will only be available where it is enabled for the repository and in the Copilot license policies.": "選擇要啟用 Copilot 雲端AI 代理的儲存庫。Copilot 雲端AI 代理僅在為該儲存庫啟用並符合 Copilot 授權政策的情況下可用。",
             "No repositories": "無儲存庫",
             "Include all current and future repositories": "包括所有當前和未來的儲存庫",
             "Only selected repositories": "手動選擇",
             "Applies only to specifically selected repositories": "僅適用於您選擇的儲存庫",
             "Search or filter": "搜尋或篩選",
-            "Mirror": "映象",
+            "Mirror": "鏡像",
             "Language": "語言",
-            "License": "許可證",
+            "License": "授權",
             "Exclude": "排除",
             "Select all": "全選",
             "items shown.": "儲存庫顯示。",
@@ -27571,7 +27571,7 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/actions", () => ({ // 組織設定 
         ...I18N["zh-TW"]["orgs-settings-menu"]["static"],
 
         // 操作頁面 /organizations/<org-login>/settings/actions
-            "General actions permissions": "常規 Actions 許可權",
+            "General actions permissions": "常規 Actions 權限",
 
             "Policies": "策略",
                 "Choose which repositories are permitted to use GitHub Actions.": "選擇允許哪些儲存庫使用 GitHub Actions。",
@@ -27603,8 +27603,8 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/actions", () => ({ // 組織設定 
                     "Allow specified actions and reusable workflows": "允許指定的操作和可複用的工作流程",
                     "Applies to": "適用於",
                     "repositories only": "儲存庫，僅僅",
-                        // "Workflows using these actions in private repositories will fail.": "在私有儲存庫中使用這些操作的工作流程將失敗。",
-                        // "Using a list of specific actions is only supported for public repositories on your current GitHub plan. To have this list apply to private repositories,": "只有當前 GitHub 計劃中的公共儲存庫才支援使用特定操作列表。要將此列表應用於私有儲存庫，",
+                        // "Workflows using these actions in private repositories will fail.": "在私人儲存庫中使用這些操作的工作流程將失敗。",
+                        // "Using a list of specific actions is only supported for public repositories on your current GitHub plan. To have this list apply to private repositories,": "只有當前 GitHub 計劃中的公開儲存庫才支援使用特定操作列表。要將此列表應用於私人儲存庫，",
                         // "upgrade your plan": "升級您的計劃",
                 "Enter a comma-separated list of actions and reusable workflows": "輸入以逗號分隔的操作和可複用的工作流程列表",
                 "Wildcards, tags, and SHAs are allowed.": "允許使用萬用字元、標籤和 SHA。",
@@ -27617,7 +27617,7 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/actions", () => ({ // 組織設定 
 
             // 執行器
                 "Choose which repositories are allowed to create repository-level self-hosted runners.": "選擇哪些儲存庫允許建立儲存庫級自託管執行器。",
-                // 私有儲存庫
+                // 私人儲存庫
                     "Repo-level self-hosted runners can be used by any repository in the organization": "組織內的任何儲存庫都可以使用儲存庫級自託管執行器",
                 // 選定的儲存庫
                     "Repo-level self-hosted runners can be used by specifically selected repositories": "選定的儲存庫允許使用儲存庫級自託管執行器",
@@ -27649,36 +27649,36 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/actions", () => ({ // 組織設定 
                 // 頂部提醒
                     "Fork pull request outside collaborators settings saved.": "外部協作者Fork提取要求設定已儲存。",
 
-            "Fork pull request workflows in private repositories": "私有儲存庫的Fork提取要求工作流程",
-                "These settings apply to private repositories. Repository administrators will only be able to change the settings that are enabled here.": "這些設定適用於私有儲存庫。儲存庫管理員只能改變這裡啟用的設定。",
+            "Fork pull request workflows in private repositories": "私人儲存庫的Fork提取要求工作流程",
+                "These settings apply to private repositories. Repository administrators will only be able to change the settings that are enabled here.": "這些設定適用於私人儲存庫。儲存庫管理員只能改變這裡啟用的設定。",
                 "Run workflows from fork pull requests": "從Fork提取要求執行工作流程",
-                    "This tells Actions to run workflows from pull requests originating from repository forks. Note that doing so will give maintainers of those forks the ability to use tokens with read permissions on the source repository.": "這告訴 Actions 執行工作流程，來自儲存庫Fork的提取要求。請注意，這樣做將使這些Fork的維護者有能力在原始碼庫上使用具有讀取許可權的權杖。",
+                    "This tells Actions to run workflows from pull requests originating from repository forks. Note that doing so will give maintainers of those forks the ability to use tokens with read permissions on the source repository.": "這告訴 Actions 執行工作流程，來自儲存庫Fork的提取要求。請注意，這樣做將使這些Fork的維護者有能力在原始碼庫上使用具有讀取權限的權杖。",
                     "Send write tokens to workflows from fork pull requests.": "從Fork提取要求，傳送可寫權杖到工作流程",
                         "This tells Actions to send tokens with": "這告訴 Actions 傳送權杖",
                         "write": "寫入",
-                        "permissions to workflows from pull requests originating from repository forks. Note that doing so will give maintainers of those forks": "許可權到工作流程，來自儲存庫Fork的提取要求。請注意，這樣做將授予這些Fork的維護者",
-                        "permissions against the source repository.": "許可權，針對源儲存庫。",
+                        "permissions to workflows from pull requests originating from repository forks. Note that doing so will give maintainers of those forks": "權限到工作流程，來自儲存庫Fork的提取要求。請注意，這樣做將授予這些Fork的維護者",
+                        "permissions against the source repository.": "權限，針對源儲存庫。",
                     "Send secrets and variables to workflows from fork pull requests.": "從Fork提取要求，傳送機密和變數到工作流程",
                         "This tells Actions to send repository secrets and variables to workflows from pull requests originating from repository forks.": "這告訴 Actions 傳送儲存庫機密和變數到工作流程，來自儲存庫Fork的提取要求。",
                     "Require approval for fork pull request workflows.": "要求批准Fork 提取要求工作流程。",
-                        "Fork pull requests from users without write access will require approval to run workflows.": "來自沒有寫入許可權的使用者的Fork提取要求需要獲得批准才能執行工作流程。",
+                        "Fork pull requests from users without write access will require approval to run workflows.": "來自沒有寫入權限的使用者的Fork提取要求需要獲得批准才能執行工作流程。",
                 // 頂部提醒
                     "Fork pull request workflow settings saved.": "Fork提取要求工作流程設定已儲存。",
 
-            "Workflow permissions": "工作流程許可權",
-                "Choose the default permissions granted to the GITHUB_TOKEN when running workflows in this organization. You can specify more granular permissions in the workflow using YAML.": "在組織中執行工作流程時，選擇授予 GITHUB_TOKEN 的預設許可權。您可以使用 YAML 在工作流程中指定更細化的許可權。",
-                "Learn more about managing permissions.": "瞭解更多關於管理許可權的資訊。",
+            "Workflow permissions": "工作流程權限",
+                "Choose the default permissions granted to the GITHUB_TOKEN when running workflows in this organization. You can specify more granular permissions in the workflow using YAML.": "在組織中執行工作流程時，選擇授予 GITHUB_TOKEN 的預設權限。您可以使用 YAML 在工作流程中指定更細化的權限。",
+                "Learn more about managing permissions.": "瞭解更多關於管理權限的資訊。",
 
-                "Repository administrators will only be able to change the default permissions to a more restrictive setting.": "儲存庫管理員只能將預設許可權改為更嚴格的設定。",
-                    "Read and write permissions": "讀取和寫入許可權",
-                        "Workflows have read and write permissions in the repository for all scopes.": "工作流程在儲存庫中對所有作用域具有讀和寫的許可權。",
-                    "Read repository contents and packages permissions": "讀取儲存庫的內容和套件的許可權",
-                        "Workflows have read permissions in the repository for the contents and packages scopes only.": "工作流程在儲存庫中僅對內容和套件作用域具有唯讀的許可權。",
+                "Repository administrators will only be able to change the default permissions to a more restrictive setting.": "儲存庫管理員只能將預設權限改為更嚴格的設定。",
+                    "Read and write permissions": "讀取和寫入權限",
+                        "Workflows have read and write permissions in the repository for all scopes.": "工作流程在儲存庫中對所有作用域具有讀和寫的權限。",
+                    "Read repository contents and packages permissions": "讀取儲存庫的內容和套件的權限",
+                        "Workflows have read permissions in the repository for the contents and packages scopes only.": "工作流程在儲存庫中僅對內容和套件作用域具有唯讀的權限。",
                     "Choose whether GitHub Actions can create pull requests or submit approving pull request reviews.": "選擇 GitHub Actions 能否建立提取要求，或發表審查意見批准提取要求。",
                     "Allow GitHub Actions to create and approve pull requests": "允許 GitHub Actions 建立和批准提取要求",
                         "This controls whether GitHub Actions can create pull requests or submit approving pull request reviews.": "這控制 GitHub Actions 能否建立提取要求或提交對提取要求的審查批准。",
                     // 頂部提醒
-                        "Default workflow permissions settings saved.": "預設工作流程許可權設定已儲存。",
+                        "Default workflow permissions settings saved.": "預設工作流程權限設定已儲存。",
 
             "Required workflows": "所需的工作流程",
                 "Add workflow": "新增工作流程",
@@ -27689,7 +27689,7 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/actions", () => ({ // 組織設定 
         // 執行器頁面 /organizations/<org-login>/settings/actions/runners
             "Includes all runners across self-hosted and GitHub-hosted runners.": "包括所有自託管和 GitHub 託管的執行器。",
 
-            "Host your own runners and customize the environment used to run jobs in your GitHub Actions workflows. Runners added to this organization can be used to process jobs in multiple repositories in your organization.": "託管您自己的執行器，並定製用於在您的 GitHub Actions 工作流程中執行作業的環境。新增到該組織的執行器可以用來處理您的組織中的多個儲存庫的工作。",
+            "Host your own runners and customize the environment used to run jobs in your GitHub Actions workflows. Runners added to this organization can be used to process jobs in multiple repositories in your organization.": "託管您自己的執行器，並自訂用於在您的 GitHub Actions 工作流程中執行作業的環境。新增到該組織的執行器可以用來處理您的組織中的多個儲存庫的工作。",
             "Learn more about self-hosted runners": "瞭解更多關於自託管執行器的資訊",
 
             "Search runners": "搜尋執行器",
@@ -27697,7 +27697,7 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/actions", () => ({ // 組織設定 
                 "New self-hosted runner": "建立自託管執行器",
                     "Bring your own infrastructure": "自備基礎設施",
                 "New GitHub-hosted runner": "建立 GitHub 託管執行器",
-                    "Pay-as-you-go, customizable, secure, scaled &": "即用即付、可定製、安全、可擴充套件並",
+                    "Pay-as-you-go, customizable, secure, scaled &": "即用即付、可自訂、安全、可擴充套件並",
                     "managed by GitHub": "由 GitHub 管理",
                 "Only available on paid Team or Enterprise plans": "僅適用於付費團隊或企業計劃",
 
@@ -27731,11 +27731,11 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/actions", () => ({ // 組織設定 
                 "GitHub Terms of Service": "GitHub 服務條款",
                 "GitHub Corporate Terms of Service": "GitHub 企業服務條款",
                 ", as applicable.": "，如適用。",
-            "Runner image": "執行器映象",
+            "Runner image": "執行器映像",
             "Architecture": "架構",
             "Download": "下載",
             // win 64
-            "We recommend configuring the runner under \"\\actions-runner\". This will help avoid issues related to service identity folder permissions and long path restrictions on Windows.": "我們建議在 “\\actions-runner” 下設定執行器。這將有助於避免與 Windows 上的服務標識資料夾許可權和長路徑限制相關的議題。",
+            "We recommend configuring the runner under \"\\actions-runner\". This will help avoid issues related to service identity folder permissions and long path restrictions on Windows.": "我們建議在 “\\actions-runner” 下設定執行器。這將有助於避免與 Windows 上的服務標識資料夾權限和長路徑限制相關的議題。",
             // macOS-arm64
             "macOS-arm64 runners are currently in pre-release status and subject to change.": "macOS-arm64 的執行器目前處於預釋出狀態，可能會有變化。",
             "Configure": "設定",
@@ -27744,7 +27744,7 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/actions", () => ({ // 組織設定 
             "product docs": "產品文件",
 
         // 執行器組 /organizations/<org-login>/settings/actions/runner-groups
-            "Control access to your runners by specifying the repositories that are able to use your shared organization runners. New runners will be automatically assigned to the default group if no other group is specified. Upgrade to an Enterprise plan to create groups.": "通過指定能夠使用您的共享組織執行器的儲存庫來控制對執行器的訪問。如果沒有指定其他組，新執行器將自動分配到預設組。升級到企業計劃以建立組。",
+            "Control access to your runners by specifying the repositories that are able to use your shared organization runners. New runners will be automatically assigned to the default group if no other group is specified. Upgrade to an Enterprise plan to create groups.": "通過指定能夠使用您的共享組織執行器的儲存庫來控制對執行器的存取。如果沒有指定其他組，新執行器將自動分配到預設組。升級到企業計劃以建立組。",
 
             "Search runner groups": "搜尋執行器組",
             "New runner group": "建立執行器組",
@@ -27752,7 +27752,7 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/actions", () => ({ // 組織設定 
             "Group": "組",
             "Default": "預設",
                 "This group cannot be deleted and new runners will be automatically assigned to this group if no other group is specified.": "該組不能被刪除，如果沒有指定其他組，新的執行器將被自動分配到該組。",
-                "All repositories, excluding public repositories": "所有儲存庫，不包括公共儲存庫",
+                "All repositories, excluding public repositories": "所有儲存庫，不包括公開儲存庫",
 
         // 快取 /organizations/<org-login>/settings/actions/caches
             "Caches": "快取",
@@ -27812,8 +27812,8 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/discussions", () => ({ // 組織設
             "Enable discussions for this organization": "啟用組織的討論功能",
 
             "Choose a source repository that will host the discussions.": "選擇承載討論的原始碼庫。",
-                "All discussions on the source repository will be surfaced to the organization Discussions tab.": "原始碼庫上的所有討論都將顯示在組織討論選項卡中。",
-                "Permissions from the repository will be applied to the organization Discussions. By default, all members of the organization will be able to create and comment on discussions.": "來自儲存庫的許可權將應用於組織討論。預設情況下，組織的所有成員都可以建立討論並留言。",
+                "All discussions on the source repository will be surfaced to the organization Discussions tab.": "原始碼庫上的所有討論都將顯示在組織討論分頁中。",
+                "Permissions from the repository will be applied to the organization Discussions. By default, all members of the organization will be able to create and comment on discussions.": "來自儲存庫的權限將應用於組織討論。預設情況下，組織的所有成員都可以建立討論並留言。",
                 "Members can now share updates or ask questions to the entire organization.": "成員現在可以向整個組織共享更新或提問。",
                 "For more information, see our documentation.": "有關更多資訊，請參閱我們的文件。",
 
@@ -27840,14 +27840,14 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/projects", () => ({ // 組織設定
                 "organization. Members can create projects to organize and track issues from any": "組織。成員可以建立專案來組織和跟蹤來自任何",
                 "-owned repository.": "組織擁有的儲存庫。",
             "Allow members to change project visibilities for this organization": "允許成員更改此組織的專案可見性",
-                "If enabled, members with admin permissions on a project can make the project public or private. If disabled, only organization owners can make the project public or private. All projects are private by default.": "如果啟用，在專案上有管理許可權的成員可以將專案設為公開或私有。如果停用，則只有組織所有者可以將專案設為公開或私有。預設情況下，所有專案都是私有的。",
+                "If enabled, members with admin permissions on a project can make the project public or private. If disabled, only organization owners can make the project public or private. All projects are private by default.": "如果啟用，在專案上有管理權限的成員可以將專案設為公開或私有。如果停用，則只有組織所有者可以將專案設為公開或私有。預設情況下，所有專案都是私有的。",
 
             "Welcome to projects": "歡迎來到專案！",
             "Built to be flexible and adaptable, Projects gives you a live canvas to filter, sort, and group issues and pull requests in a table, board, or roadmap. Tailor them to your needs with custom fields, saved views, workflows, and insights.": "專案旨在靈活且適應性強，為您提供一個即時的畫布，以表格、看板或路線圖的形式篩選、排序和分組議題及提取要求。通過自訂欄位、儲存的檢視、工作流程和洞察，滿足您的需求。",
-                "Built like a spreadsheet, project tables give you a live canvas to filter, sort, and group issues and pull requests. Tailor them to your needs with custom fields and saved views.": "專案表格的構造類似電子表格，為您提供了一個即時畫布，可用於篩選、排序和分組問題及提取要求。您可以使用自訂欄位和儲存的檢視，根據自身需求對其進行定製。",
+                "Built like a spreadsheet, project tables give you a live canvas to filter, sort, and group issues and pull requests. Tailor them to your needs with custom fields and saved views.": "專案表格的構造類似電子表格，為您提供了一個即時畫布，可用於篩選、排序和分組問題及提取要求。您可以使用自訂欄位和儲存的檢視，根據自身需求對其進行自訂。",
 
             "Recommended templates": "推薦範本",
-                "Customize a selection of recommended project templates for this organization. These templates will be surfaced first when a member of the organization creates a new project.": "為此組織定製一系列推薦的專案範本。當組織成員建立新專案時，這些範本將首先出現。",
+                "Customize a selection of recommended project templates for this organization. These templates will be surfaced first when a member of the organization creates a new project.": "為此組織自訂一系列推薦的專案範本。當組織成員建立新專案時，這些範本將首先出現。",
 
                 "Create your first GitHub project template": "建立第一個 GitHub 專案範本",
                     "Templates can be used to quickly get started with a new project.": "範本可用於快速開始新專案。",
@@ -27858,33 +27858,33 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/projects", () => ({ // 組織設定
     ],
 }));
 
-defineI18nPage(I18N["zh-TW"], "orgs/settings/security", () => ({ // 組織設定 - 身份驗證安全
+defineI18nPage(I18N["zh-TW"], "orgs/settings/security", () => ({ // 組織設定 - 身分驗證安全
     "static": { // 靜態翻譯
         ...I18N["zh-TW"]["orgs-settings-menu"]["static"],
 
-        // 身份驗證安全  /organizations/<org-login>/settings/security
-            "Two-factor authentication": "雙因素身份驗證",
-            "Requiring an additional authentication method adds another level of security for your organization.": "要求額外的身份驗證方法為您的組織增加了另一個級別的安全性。",
-            // [/Require two-factor authentication for everyone in the ([^]+) organization./, "要求對 $1 組織中的每個成員進行雙因素身份驗證。"],
-            "Members, billing managers, and outside collaborators who do not have two-factor authentication enabled for their personal account will be removed from the organization and will receive an email notifying them about the change.": "未為其個人帳戶啟用雙因素身份驗證的成員、帳單管理員和外部協作者將從組織中刪除，並會收到一封電子郵件，通知他們有關更改。",
+        // 身分驗證安全  /organizations/<org-login>/settings/security
+            "Two-factor authentication": "雙重身分驗證",
+            "Requiring an additional authentication method adds another level of security for your organization.": "要求額外的身分驗證方法為您的組織增加了另一個級別的安全性。",
+            // [/Require two-factor authentication for everyone in the ([^]+) organization./, "要求對 $1 組織中的每個成員進行雙重身分驗證。"],
+            "Members, billing managers, and outside collaborators who do not have two-factor authentication enabled for their personal account will be removed from the organization and will receive an email notifying them about the change.": "未為其個人帳戶啟用雙重身分驗證的成員、帳單管理員和外部協作者將從組織中刪除，並會收到一封電子郵件，通知他們有關更改。",
 
             // 頂部提醒
-                "Enabling two-factor authentication requirement.": "啟用雙因素身份驗證。",
-                "Disabled two-factor authentication requirement.": "停用雙因素身份驗證。",
+                "Enabling two-factor authentication requirement.": "啟用雙重身分驗證。",
+                "Disabled two-factor authentication requirement.": "停用雙重身分驗證。",
 
             "SSH Certificate Authorities": "SSH 證書頒發機構",
-            "Provide SSH certificates that members can use to access your resources with Git": "提供 SSH 證書，成員可以用 Git 來訪問您的資源",
+            "Provide SSH certificates that members can use to access your resources with Git": "提供 SSH 證書，成員可以用 Git 來存取您的資源",
             "Try risk-free for 30 days": "無風險試用 30 天",
             "learn more": "瞭解更多",
             ", or": "，或",
             "dismiss this message.": "忽略此訊息。",
 
             "IP allow list": "IP 允許列表",
-            "An IP allow list lets your organization limit access based on the IP address a person is accessing from.": "IP 允許列表可讓您的組織根據成員訪問的 IP 地址來限制訪問。",
-            "Restrict access to your organization's assets by configuring a list of IP addresses that are allowed to connect": "通過設定 IP 允許列表來限制對組織資產的訪問",
+            "An IP allow list lets your organization limit access based on the IP address a person is accessing from.": "IP 允許列表可讓您的組織根據成員存取的 IP 地址來限制存取。",
+            "Restrict access to your organization's assets by configuring a list of IP addresses that are allowed to connect": "通過設定 IP 允許列表來限制對組織資產的存取",
     },
     "regexp": [ // 正規表示式翻譯
-        [/Require two-factor authentication for everyone in the ([^]+) organization./, "要求對 $1 組織中的每個成員進行雙因素身份驗證。"],
+        [/Require two-factor authentication for everyone in the ([^]+) organization./, "要求對 $1 組織中的每個成員進行雙重身分驗證。"],
         ...I18N["zh-TW"]["orgs-public"]["regexp"],
     ],
 }));
@@ -27898,7 +27898,7 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/security_analysis", () => ({ // 組
             // 頂部提醒
                 "Something went wrong. Please try again.": "出了些問題。請再試一次。",
 
-            "Security and analysis features help keep your repositories secure and updated. By enabling these features, you're granting us permission to perform read-only analysis on your organization's repositories.": "安全和分析功能有助於確保您的儲存庫安全和更新。通過啟用這些功能，您授予我們對您組織的儲存庫執行唯讀分析的許可權。",
+            "Security and analysis features help keep your repositories secure and updated. By enabling these features, you're granting us permission to perform read-only analysis on your organization's repositories.": "安全和分析功能有助於確保您的儲存庫安全和更新。通過啟用這些功能，您授予我們對您組織的儲存庫執行唯讀分析的權限。",
 
             "Disable all": "停用全部",
             "Enable all": "啟用全部",
@@ -27906,27 +27906,27 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/security_analysis", () => ({ // 組
             "Private vulnerability reporting": "私下漏洞報告",
                 "Allow your community to privately report potential security vulnerabilities to maintainers and repository owners.": "允許您的社群向維護者和儲存庫所有者私下報告潛在的安全漏洞。",
                 "Learn more about private vulnerability reporting": "瞭解更多關於私下漏洞報告的資訊",
-                "Automatically enable for new public repositories": "為新公共儲存庫自動啟用",
+                "Automatically enable for new public repositories": "為新公開儲存庫自動啟用",
 
                 // 對話方塊
                     "Enable private vulnerability reporting": "啟用私下漏洞報告",
-                        // [/You're about to enable private vulnerability reporting on all public repositories in ([^ ]+)./, "您即將啟用 $1 組織中的所有私有儲存庫上的私下漏洞報告。"],
+                        // [/You're about to enable private vulnerability reporting on all public repositories in ([^ ]+)./, "您即將啟用 $1 組織中的所有私人儲存庫上的私下漏洞報告。"],
 
                     "Disable private vulnerability reporting": "停用私下漏洞報告",
-                        // [/You're about to disable private vulnerability reporting on all public repositories in ([^ ]+)./, "您即將停用 $1 組織中所有私有儲存庫上的私下漏洞報告。"],
-                        "Enable by default for new public repositories": "預設啟用新公共儲存庫",
+                        // [/You're about to disable private vulnerability reporting on all public repositories in ([^ ]+)./, "您即將停用 $1 組織中所有私人儲存庫上的私下漏洞報告。"],
+                        "Enable by default for new public repositories": "預設啟用新公開儲存庫",
 
             "Dependency graph": "依賴關係圖",
                 "Understand your dependencies.": "瞭解您的依賴項。",
-                "Automatically enable for new private repositories": "為新私有儲存庫自動啟用",
+                "Automatically enable for new private repositories": "為新私人儲存庫自動啟用",
 
                 // 對話方塊
                     "Enable dependency graph": "啟用依賴關係圖",
-                        // [/You're about to enable dependency graph on all private repositories in ([^ ]+)./, "您即將啟用 $1 組織中的所有私有儲存庫上的依賴關係圖。"],
+                        // [/You're about to enable dependency graph on all private repositories in ([^ ]+)./, "您即將啟用 $1 組織中的所有私人儲存庫上的依賴關係圖。"],
 
                     "Disable dependency graph": "停用依賴關係圖",
-                        // [/You're about to disable dependency graph on all private repositories in ([^ ]+). This will also disable Dependabot alerts and Dependabot security updates on those repositories./, "您即將停用 $1 組織中所有私有儲存庫上的依賴關係圖。這也將停用這些儲存庫的 Dependabot 警報和 Dependabot 安全更新。"],
-                        "Enable by default for new private repositories": "預設為新私有儲存庫啟用",
+                        // [/You're about to disable dependency graph on all private repositories in ([^ ]+). This will also disable Dependabot alerts and Dependabot security updates on those repositories./, "您即將停用 $1 組織中所有私人儲存庫上的依賴關係圖。這也將停用這些儲存庫的 Dependabot 警報和 Dependabot 安全更新。"],
+                        "Enable by default for new private repositories": "預設為新私人儲存庫啟用",
 
             // Dependabot
                 "Keep your dependencies secure and up-to-date.": "保持您的依賴關係的安全和最新",
@@ -27975,14 +27975,14 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/security_analysis", () => ({ // 組
                 "Identify vulnerabilities and errors with": "識別程式碼中的漏洞和錯誤，通過",
                 ". Default CodeQL analysis will be set up on": "。預設的 CodeQL 分析將被設定為",
                 "eligible": "符合條件的",
-                "public repositories.": "公共儲存庫。",
+                "public repositories.": "公開儲存庫。",
 
                 "Recommend the extended query suite for repositories enabling default setup": "建議為啟用預設設定的儲存庫提供擴充套件查詢套件",
                     "The extended query includes the default suite, plus lower severity and precision queries.": "擴充套件查詢包括預設套件，以及較低嚴重性和精度的查詢。",
 
                 // 對話方塊
                     "Enable code scanning default setup": "啟用程式碼掃描預設設定",
-                        "This will turn on CodeQL default setup for all eligible public repositories and repositories with GitHub Advanced Security enabled.": "這將為所有符合條件的公共儲存庫和已啟用 GitHub 高階安全功能的儲存庫開啟 CodeQL 預設設定。",
+                        "This will turn on CodeQL default setup for all eligible public repositories and repositories with GitHub Advanced Security enabled.": "這將為所有符合條件的公開儲存庫和已啟用 GitHub 高階安全功能的儲存庫開啟 CodeQL 預設設定。",
                         "What makes a repository eligible for default setup?": "怎樣的儲存庫符合預設設定？",
                         "Query suites": "查詢套件",
                             "Group of queries": "查詢套件",
@@ -28013,7 +28013,7 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/security_analysis", () => ({ // 組
 
                 // 對話方塊
                     "Enable secret scanning for eligible repositories?": "啟用適用儲存庫的機密掃描？",
-                        "This will turn on secret scanning for all public repositories.": "這將為所有公共儲存庫啟用機密掃描。",
+                        "This will turn on secret scanning for all public repositories.": "這將為所有公開儲存庫啟用機密掃描。",
                         "Enable for eligible repositories": "啟用符合條件的儲存庫",
                     "Disable secret scanning?": "停用機密掃描？",
 
@@ -28032,23 +28032,23 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/security_analysis", () => ({ // 組
                         "You can still enable push protection at the repository level.": "您仍然可以在儲存庫級別啟用推送保護。",
                         "Disable push protection": "停用推送保護",
 
-            "Grant Dependabot access to private repositories": "授予 Dependabot 訪問私有庫許可權",
-                "In order to update dependencies in your organization, Dependabot accesses dependencies in all public repositories and the selected private repositories. The contents of these repositories will be accessible to all users in your organization through Dependabot updates. Be sure that you want to share these repositories with everyone in your organization or consider using private registries instead.": "為了更新組織中的依賴項，Dependabot 會訪問所有公共儲存庫和選定的私有庫中的依賴項。您組織中的所有使用者都可以通過 Dependabot 更新訪問這些儲存庫內容。請確保您想與組織中的每個人共享這些儲存庫，或考慮使用私有登入檔。",
+            "Grant Dependabot access to private repositories": "授予 Dependabot 存取私有庫權限",
+                "In order to update dependencies in your organization, Dependabot accesses dependencies in all public repositories and the selected private repositories. The contents of these repositories will be accessible to all users in your organization through Dependabot updates. Be sure that you want to share these repositories with everyone in your organization or consider using private registries instead.": "為了更新組織中的依賴項，Dependabot 會存取所有公開儲存庫和選定的私有庫中的依賴項。您組織中的所有使用者都可以通過 Dependabot 更新存取這些儲存庫內容。請確保您想與組織中的每個人共享這些儲存庫，或考慮使用私有登入檔。",
                 "Add private repositories": "新增私有庫",
                     "Add a private repository": "新增私有庫",
                     // [/(\d+) selected repositor(y|ies)/, "$1 個選定的儲存庫"],
 
             "Security managers": "安全管理員",
-                "Grant a team permission to manage security alerts and settings across your organization. This team will also be granted read access to all repositories.": "授予團隊管理整個組織的安全警報和設定的許可權。該團隊還將被授予對所有儲存庫的讀取許可權。",
+                "Grant a team permission to manage security alerts and settings across your organization. This team will also be granted read access to all repositories.": "授予團隊管理整個組織的安全警報和設定的權限。該團隊還將被授予對所有儲存庫的讀取權限。",
                 "Learn more about these security privileges": "瞭解更多關於這些安全特權的資訊",
                 "Search for teams": "搜尋團隊",
 
     },
     "regexp": [ // 正規表示式翻譯
-        [/You're about to enable private vulnerability reporting on all public repositories in ([^ ]+)./, "您即將啟用 $1 組織中的所有私有儲存庫上的私下漏洞報告。"],
-        [/You're about to disable private vulnerability reporting on all public repositories in ([^ ]+)./, "您即將停用 $1 組織中的所有私有儲存庫上的私下漏洞報告。"],
-        [/You're about to enable dependency graph on all private repositories in ([^ ]+)./, "您即將啟用 $1 組織中的所有私有儲存庫上的依賴項關係圖。"],
-        [/You're about to disable dependency graph on all private repositories in ([^ ]+). This will also disable Dependabot alerts and Dependabot security updates on those repositories./, "您即將停用 $1 組織中所有私有儲存庫上的依賴項關係圖。這也將停用這些儲存庫的 Dependabot 警報和 Dependabot 安全更新。"],
+        [/You're about to enable private vulnerability reporting on all public repositories in ([^ ]+)./, "您即將啟用 $1 組織中的所有私人儲存庫上的私下漏洞報告。"],
+        [/You're about to disable private vulnerability reporting on all public repositories in ([^ ]+)./, "您即將停用 $1 組織中的所有私人儲存庫上的私下漏洞報告。"],
+        [/You're about to enable dependency graph on all private repositories in ([^ ]+)./, "您即將啟用 $1 組織中的所有私人儲存庫上的依賴項關係圖。"],
+        [/You're about to disable dependency graph on all private repositories in ([^ ]+). This will also disable Dependabot alerts and Dependabot security updates on those repositories./, "您即將停用 $1 組織中所有私人儲存庫上的依賴項關係圖。這也將停用這些儲存庫的 Dependabot 警報和 Dependabot 安全更新。"],
         [/You're about to enable Dependabot alerts on all repositories in ([^ ]+). Alerts require the dependency graph, so we'll also turn that on for all repositories. No notifications will be sent while Dependabot alerts are being enabled./, "您即將啟用 $1 組織中所有儲存庫上的 Dependabot 警報。Dependabot 警報需要依賴項關係圖，因此我們還將為所有儲存庫開啟它。啟用 Dependabot 警報時不會發送任何通知。"],
         [/You're about to disable Dependabot alerts on all repositories in ([^ ]+). This will also disable Dependabot security updates on those repositories./, "您即將停用 $1 組織中所有儲存庫上的 Dependabot 警報。這也將停用這些儲存庫的 Dependabot 安全更新。"],
         [/You're about to enable Dependabot security updates on all repositories in ([^ ]+). Dependabot security updates require the dependency graph and Dependabot alerts, so we'll also turn that on for all repositories./, "您即將啟用 $1 組織中的所有儲存庫上的 Dependabot 安全更新。Dependabot 安全更新需要依賴項關係圖和 Dependabot 警報，因此我們還將為所有儲存庫開啟他們。"],
@@ -28103,11 +28103,11 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/dependabot_rules", () => ({ // 組�
             "Rule name": "規則名稱",
                 "Add a rule name": "新增規則名稱",
             "State": "狀態",
-                "Rules will target all public repositories in this organization.": "規則將針對該組織中的所有公共儲存庫。",
+                "Rules will target all public repositories in this organization.": "規則將針對該組織中的所有公開儲存庫。",
                     "Enabled": "啟用",
-                        "Rule is enabled by default for all public repositories.": "預設情況下，規則對所有公共儲存庫啟用。",
+                        "Rule is enabled by default for all public repositories.": "預設情況下，規則對所有公開儲存庫啟用。",
                     "Enforced": "強制",
-                        "Rule is enabled for all public repositories and can never be disabled by individual repositories.": "規則對所有公共儲存庫啟用，單個儲存庫永遠無法停用。",
+                        "Rule is enabled for all public repositories and can never be disabled by individual repositories.": "規則對所有公開儲存庫啟用，單個儲存庫永遠無法停用。",
                     "Disabled": "已停用",
                         "Rule can never be enabled on any repositories.": "規則永遠不能在任何儲存庫中啟用。",
             "Target alerts": "目標警告",
@@ -28178,8 +28178,8 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/domains", () => ({ // 組織設定 
         // 經驗證和批准的網域 /organizations/<org-login>/settings/domains
             "Verified & approved domains": "經驗證和批准的網域",
             "Add a domain": "新增網域",
-            "You can verify the domains controlled by your organization to confirm your organization's identity on GitHub. A": "您可以驗證組織控制的域，以確認組織在 GitHub 上的身份。一個",
-            "badge will be added to your organization's profile page if all of the domains displayed on your profile (e.g. public email or website URL) are verified. You may also approve a domain by first adding it to the list of eligible domains. Approved domains may be used for email notification routing to users with verified emails that do not belong to a domain that you can verify.": "的徽章，您的組織的資料頁面上顯示，則表明您的資料中顯示的所有網域（例如公共電子郵件信箱地址或網站 URL）都經過驗證。您也可以通過，首先將一個網域新增到合格的網域列表中來批准該網域。已批准的網域可用於通過電子郵件通知具有經過驗證的郵箱地址的使用者，這些電子郵件信箱地址不屬於您可以驗證的網域。",
+            "You can verify the domains controlled by your organization to confirm your organization's identity on GitHub. A": "您可以驗證組織控制的域，以確認組織在 GitHub 上的身分。一個",
+            "badge will be added to your organization's profile page if all of the domains displayed on your profile (e.g. public email or website URL) are verified. You may also approve a domain by first adding it to the list of eligible domains. Approved domains may be used for email notification routing to users with verified emails that do not belong to a domain that you can verify.": "的徽章，您的組織的資料頁面上顯示，則表明您的資料中顯示的所有網域（例如公共電子郵件信箱地址或網站 URL）都經過驗證。您也可以通過，首先將一個網域新增到合格的網域列表中來批准該網域。已批准的網域可用於通過電子郵件通知具有經過驗證的電子郵件地址的使用者，這些電子郵件信箱地址不屬於您可以驗證的網域。",
             "Learn more about verifying or approving a domain for your enterprise.": "瞭解更多關於驗證或批准企業網域的資訊。",
     },
     "regexp": [ // 正規表示式翻譯
@@ -28203,9 +28203,9 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/secrets", () => ({ // 組織設定 
             "data.": "資料。",
             "Learn more about variables": "瞭解更多關於變數的資訊",
 
-            "Anyone with collaborator access to the repositories with access to a secret or variable can use it for Actions. They are not passed to workflows that are triggered by a pull request from a fork.": "任何具有協作者許可權的人，只要能接觸到機密或變數，都可以將其用於 Actions。它們不會被傳遞到由Fork的提取要求觸發的工作流程中。",
+            "Anyone with collaborator access to the repositories with access to a secret or variable can use it for Actions. They are not passed to workflows that are triggered by a pull request from a fork.": "任何具有協作者權限的人，只要能接觸到機密或變數，都可以將其用於 Actions。它們不會被傳遞到由Fork的提取要求觸發的工作流程中。",
 
-            "Organization secrets and variables cannot be used by private repositories with your plan.": "在您的計劃中私有儲存庫不能使用組織機密和變數。",
+            "Organization secrets and variables cannot be used by private repositories with your plan.": "在您的計劃中私人儲存庫不能使用組織機密和變數。",
             "Please consider": "請考慮",
             "upgrading your plan": "升級您的計劃",
             "if you require this functionality.": "如果您需要此功能。",
@@ -28243,16 +28243,16 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/secrets", () => ({ // 組織設定 
             "Name": "名稱",
             "Value": "值",
 
-            "Repository access": "儲存庫許可權",
-            "Public repositories": "公共儲存庫",
-                "This secret may be used by public repositories in the organization. Paid GitHub plans include private repositories.": "該機密可由組織中的公共儲存庫使用。付費的 GitHub 計劃包括私有儲存庫。",
-            "Private repositories": "私有儲存庫",
-                "Organization secrets cannot be used by private repositories with your plan.": "在您的計劃中私有儲存庫不能使用組織機密。",
+            "Repository access": "儲存庫權限",
+            "Public repositories": "公開儲存庫",
+                "This secret may be used by public repositories in the organization. Paid GitHub plans include private repositories.": "該機密可由組織中的公開儲存庫使用。付費的 GitHub 計劃包括私人儲存庫。",
+            "Private repositories": "私人儲存庫",
+                "Organization secrets cannot be used by private repositories with your plan.": "在您的計劃中私人儲存庫不能使用組織機密。",
             "Selected repositories": "選定的儲存庫",
                 "This secret may only be used by specifically selected repositories.": "該機密只能由特定儲存庫使用。",
                     // [/(\d+) selected repositor(y|ies)/, "$1 個選定的儲存庫"],
-                // 機密儲存庫訪問 對話方塊
-                    "Secret repository access": "機密儲存庫訪問",
+                // 機密儲存庫存取 對話方塊
+                    "Secret repository access": "機密儲存庫存取",
                     "Select the organization repositories that may use this secret.": "選擇可以使用該機密的組織儲存庫。",
                         "Filter repositories": "篩選儲存庫",
                         "selected repository": "個選定的儲存庫",
@@ -28277,7 +28277,7 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/secrets", () => ({ // 組織設定 
         // 建立組織變數 /organizations/<org-login>/settings/variables/actions/new
             "Actions variables": "Actions 變數",
             "/ New variable": "/ 建立變數",
-            "Note: Variable values are exposed as plain text. If you need to encrypt and mask sensitive information,": "注意：變數值是以純文本形式暴露的。如果您需要對敏感資訊進行加密和遮蔽，請使用",
+            "Note: Variable values are exposed as plain text. If you need to encrypt and mask sensitive information,": "注意：變數值是以純文字形式暴露的。如果您需要對敏感資訊進行加密和遮蔽，請使用",
             "create a secret": "建立機密",
             "instead.": "代替。",
 
@@ -28291,15 +28291,15 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/secrets", () => ({ // 組織設定 
                 "Variable name can only start with a letter or underscore.": "變數名稱只能以字母或下劃線開頭。",
                 "Variable name cannot start with \"GITHUB_\" prefix.": "變數名稱不能以 “GITHUB_” 字首開頭。",
 
-            // "Public repositories": "公共儲存庫",
-                "This variable may be used by public repositories in the organization. Paid GitHub plans include private repositories.": "改變數可由組織中的公共儲存庫使用。付費的 GitHub 計劃包括私有儲存庫。",
-            // "Private repositories": "私有儲存庫",
-                "Organization variables cannot be used by private repositories with your plan.": "在您的計劃中私有儲存庫不能使用組織變數。",
+            // "Public repositories": "公開儲存庫",
+                "This variable may be used by public repositories in the organization. Paid GitHub plans include private repositories.": "改變數可由組織中的公開儲存庫使用。付費的 GitHub 計劃包括私人儲存庫。",
+            // "Private repositories": "私人儲存庫",
+                "Organization variables cannot be used by private repositories with your plan.": "在您的計劃中私人儲存庫不能使用組織變數。",
             // "Selected repositories": "選定的儲存庫",
                 "This variable may only be used by specifically selected repositories.": "該變數只能由特定儲存庫使用。",
                     // [/(\d+) selected repositor(y|ies)/, "$1 個選定的儲存庫"],
-                // 變數儲存庫訪問 對話方塊
-                    "Variable repository access": "變數儲存庫訪問",
+                // 變數儲存庫存取 對話方塊
+                    "Variable repository access": "變數儲存庫存取",
                     "Select the organization repositories that may use this variable.": "選擇可以使用該變數的組織儲存庫。",
 
             "Add variable": "新增變數",
@@ -28316,7 +28316,7 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/secrets", () => ({ // 組織設定 
             "encrypted": "被加密",
             ". They are available to any codespace user with": "。任何程式碼空間使用者具有",
             "collaborator": "協作者",
-            "access to the repositories with access to that secret.": "許可權訪問該機密的儲存庫。",
+            "access to the repositories with access to that secret.": "權限存取該機密的儲存庫。",
 
             "Development environment secrets": "開發環境機密",
                 "This organization has no development environment secrets.": "該組織尚無開發環境機密。",
@@ -28326,19 +28326,19 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/secrets", () => ({ // 組織設定 
             "Dependabot secrets": "Dependabot 機密",
             "Secrets are credentials that are": "機密是憑證",
             ". Anyone with": "。任何對此儲存庫具有",
-            "access to the repositories with access to each secret can use it for Dependabot.": "訪問許可權的人都可以訪問儲存庫的每個機密用於 Dependabot。",
+            "access to the repositories with access to each secret can use it for Dependabot.": "存取權限的人都可以存取儲存庫的每個機密用於 Dependabot。",
             "Secrets are not passed to forks.": "機密不會傳遞給Fork。",
 
         // Dependabot 機密 /organizations/<org-login>/settings/secrets/dependabot/new
             "All repositories": "所有儲存庫",
             "This secret may be used by any repository in the organization.": "組織中的任何儲存庫都可以使用此機密。",
-            "This secret may be used by any private repository in the organization.": "組織中的任何私有儲存庫都可以使用此機密。",
+            "This secret may be used by any private repository in the organization.": "組織中的任何私人儲存庫都可以使用此機密。",
 
         // 私有登記表 /organizations/<org-login>/settings/secrets/private_registries
             "Private Registries": "私有登入檔",
-            "Private registry configurations include passwords or tokens that are handled as encrypted secrets. Access to private registry configurations is limited to": "私有登入檔設定包括加密處理的密碼或權杖作為機密。對私有登入檔設定的訪問僅限於",
+            "Private registry configurations include passwords or tokens that are handled as encrypted secrets. Access to private registry configurations is limited to": "私有登入檔設定包括加密處理的密碼或權杖作為機密。對私有登入檔設定的存取僅限於",
             "CodeQL default setup": "CodeQL 預設設定",
-            "for analyzing code. The automatically-generated name for a private registry configuration is visible to users in log files for debugging. No other information is accessible to users.": "用於分析程式碼。使用者可以在記錄檔案中看到自動生成的私有登入檔設定名稱，以便進行除錯。使用者無法訪問其他資訊。",
+            "for analyzing code. The automatically-generated name for a private registry configuration is visible to users in log files for debugging. No other information is accessible to users.": "用於分析程式碼。使用者可以在記錄檔案中看到自動生成的私有登入檔設定名稱，以便進行除錯。使用者無法存取其他資訊。",
             "Private registry secrets": "私人登入檔機密",
 
             "New private registry": "建立私有登入檔",
@@ -28367,55 +28367,55 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/secrets", () => ({ // 組織設定 
 }));
 defineI18nAlias(I18N["zh-TW"], "orgs/settings/variables", "orgs/settings/secrets");
 
-defineI18nPage(I18N["zh-TW"], "orgs/settings/oauth_application_policy", () => ({ // 組織設定 - 第三方應用訪問策略
+defineI18nPage(I18N["zh-TW"], "orgs/settings/oauth_application_policy", () => ({ // 組織設定 - 第三方應用存取策略
     "static": { // 靜態翻譯
         ...I18N["zh-TW"]["orgs-settings-menu"]["static"],
 
-        // 第三方應用訪問策略 /organizations/<org-login>/settings/oauth_application_policy
-            "Third-party application access policy": "第三方應用訪問策略",
+        // 第三方應用存取策略 /organizations/<org-login>/settings/oauth_application_policy
+            "Third-party application access policy": "第三方應用存取策略",
             "Policy:": "策略：",
-                "Access restricted": "訪問受限",
-                    "Only approved applications can access data in this organization. Applications owned by": "只有獲得批准的應用才能訪問該組織中的資料。應用由",
-                    "always have access.": "擁有的始終可以訪問。",
+                "Access restricted": "存取受限",
+                    "Only approved applications can access data in this organization. Applications owned by": "只有獲得批准的應用才能存取該組織中的資料。應用由",
+                    "always have access.": "擁有的始終可以存取。",
                     "Remove restrictions": "解除限制",
                     // 解除限制對話方塊
                     "Are you sure?": "您確定嗎？",
                     "You’re about to remove all third-party application restrictions. Please read this carefully.": "您即將刪除所有第三方應用限制。請仔細閱讀。",
-                    "Removing third-party application restrictions will immediately give member authorized applications access to private data in the": "取消第三方應用限制，將立即允許成員授權的應用訪問私人資料，在",
+                    "Removing third-party application restrictions will immediately give member authorized applications access to private data in the": "取消第三方應用限制，將立即允許成員授權的應用存取私人資料，在",
                     "Please be sure you want to do this.": "請確定您想這麼做。",
                     "Yes, remove application restrictions": "是的，取消應用限制",
                 "No restrictions": "未受限",
-                    "All applications authorized by organization members have access to": "所有由組織成員授權的應用都可以訪問",
+                    "All applications authorized by organization members have access to": "所有由組織成員授權的應用都可以存取",
                     "’s data.": "的資料。",
-                    "Setup application access restrictions": "設定應用訪問限制",
+                    "Setup application access restrictions": "設定應用存取限制",
 
             "Denied": "拒絕",
             "Approved": "已批准",
 
             "No pending requests": "尚無未決請求",
-            "As members request access for specific applications, those requests will be listed here for your approval. You can start by browsing": "當成員請求訪問特定應用時，這些請求將在此處列出以供您批准。您可以瀏覽",
+            "As members request access for specific applications, those requests will be listed here for your approval. You can start by browsing": "當成員請求存取特定應用時，這些請求將在此處列出以供您批准。您可以瀏覽",
             "your own authorized applications": "您授權的應用",
 
-            "When authorized, applications can act on behalf of organization members. Your access policy determines which applications can access data in your organization.": "獲得授權後，應用可以代表組織成員進行操作。您的訪問策略決定了哪些應用可以訪問您組織中的資料。",
-            "Read more about third-party access and organizations.": "閱讀更多關於第三方訪問和組織的資訊。",
+            "When authorized, applications can act on behalf of organization members. Your access policy determines which applications can access data in your organization.": "獲得授權後，應用可以代表組織成員進行操作。您的存取策略決定了哪些應用可以存取您組織中的資料。",
+            "Read more about third-party access and organizations.": "閱讀更多關於第三方存取和組織的資訊。",
 
-        // 設定第三方應用訪問限制 /settings/oauth_application_policy/confirm
+        // 設定第三方應用存取限制 /settings/oauth_application_policy/confirm
             "Third-party application restrictions": "第三方應用限制",
-            "create an extra layer of security that allows owners to better control how applications access data in their organization.": "建立一個額外的安全層，使所有者能夠更好地控制應用如何訪問其組織中的資料。",
+            "create an extra layer of security that allows owners to better control how applications access data in their organization.": "建立一個額外的安全層，使所有者能夠更好地控制應用如何存取其組織中的資料。",
 
             "Organization owners maintain an allowlist of trusted applications.": "組織所有者維護受信任應用的允許列表。",
             "Applications owned by": "應用擁有者",
                 "are always trusted.": "的應用始終受信任。",
             "Members can request organization approval for an application.": "成員可請求組織批准應用。",
-            "Approval requests notify organization owners, allowing them to deny or approve application access.": "批准請求會通知組織所有者，允許他們拒絕或批准應用的訪問。",
+            "Approval requests notify organization owners, allowing them to deny or approve application access.": "批准請求會通知組織所有者，允許他們拒絕或批准應用的存取。",
             "Only trusted applications can:": "只有受信任的應用才能：",
-                "Access private organization data via the API or SSH.": "通過 API 或 SSH 訪問私有組織資料。",
+                "Access private organization data via the API or SSH.": "通過 API 或 SSH 存取私有組織資料。",
                 "Change public organization data.": "更改公共組織資料。",
                 "Receive webhooks for private events.": "接收私人事件的 Web 鉤子。",
 
-            "Restrict third-party application access": "限制第三方應用訪問",
-            "Restricting access will immediately block all unapproved applications and will disable SSH keys created before February 2014.": "限制訪問將立即阻止所有未經批准的應用，並停用 2014 年 2 月前建立的 SSH 金鑰。",
-            "Read more at GitHub Help.": "請訪問 GitHub 幫助瞭解更多資訊。",
+            "Restrict third-party application access": "限制第三方應用存取",
+            "Restricting access will immediately block all unapproved applications and will disable SSH keys created before February 2014.": "限制存取將立即阻止所有未經批准的應用，並停用 2014 年 2 月前建立的 SSH 金鑰。",
+            "Read more at GitHub Help.": "請存取 GitHub 幫助瞭解更多資訊。",
 
     },
     "regexp": [ // 正規表示式翻譯
@@ -28423,32 +28423,32 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/oauth_application_policy", () => ({
     ],
 }));
 
-defineI18nPage(I18N["zh-TW"], "orgs/settings/personal-access-token", () => ({ // 組織設定 - 個人訪問權杖
+defineI18nPage(I18N["zh-TW"], "orgs/settings/personal-access-token", () => ({ // 組織設定 - 個人存取權杖
     "static": { // 靜態翻譯
         ...I18N["zh-TW"]["orgs-settings-menu"]["static"],
 
-        // 個人訪問權杖 - 精細化權杖 /organizations/<org-login>/settings/personal-access-tokens
+        // 個人存取權杖 - 精細化權杖 /organizations/<org-login>/settings/personal-access-tokens
             "Fine-grained tokens": "精細化權杖",
-            "Fine-grained personal access tokens": "精細化的個人訪問權杖",
-                "By default, fine-grained personal access tokens cannot access content owned by your organization via the Public API or Git. This includes both public and private resources such as repositories.": "預設情況下，精細化的個人訪問權杖不能通過公共 API 或 Git 訪問您組織擁有的內容。這包括公共和私人資源，如儲存庫。",
-                "Allow access via fine-grained personal access tokens": "允許通過細化的個人訪問權杖進行訪問",
-                    "API and Git access will be allowed using approved organization member's fine-grained personal access tokens": "API 和 Git 訪問將被允許使用經批准的組織成員的精細化個人訪問權杖",
-                "Restrict access via fine-grained personal access tokens": "通過精細化的個人訪問權杖限制訪問。",
-                    "Organization members will not be allowed to access your organization using a fine-grained personal access token": "不允許組織成員使用精細化的個人訪問權杖訪問您的組織",
+            "Fine-grained personal access tokens": "精細化的個人存取權杖",
+                "By default, fine-grained personal access tokens cannot access content owned by your organization via the Public API or Git. This includes both public and private resources such as repositories.": "預設情況下，精細化的個人存取權杖不能通過公共 API 或 Git 存取您組織擁有的內容。這包括公共和私人資源，如儲存庫。",
+                "Allow access via fine-grained personal access tokens": "允許通過細化的個人存取權杖進行存取",
+                    "API and Git access will be allowed using approved organization member's fine-grained personal access tokens": "API 和 Git 存取將被允許使用經批准的組織成員的精細化個人存取權杖",
+                "Restrict access via fine-grained personal access tokens": "通過精細化的個人存取權杖限制存取。",
+                    "Organization members will not be allowed to access your organization using a fine-grained personal access token": "不允許組織成員使用精細化的個人存取權杖存取您的組織",
 
-            "Require approval of fine-grained personal access tokens": "要求批准精細化的個人訪問權杖",
-                "Access requests by organization members can be subject to review by administrator before approval.": "組織成員的訪問請求可能需要經過管理員審查後方可批准。",
+            "Require approval of fine-grained personal access tokens": "要求批准精細化的個人存取權杖",
+                "Access requests by organization members can be subject to review by administrator before approval.": "組織成員的存取請求可能需要經過管理員審查後方可批准。",
                 "Require administrator approval": "需要管理員批准",
-                    "All access requests by organization members to this organization must be approved before the token is usable.": "組織成員對該組織的所有訪問請求都必須在權杖可用之前得到批准。",
+                    "All access requests by organization members to this organization must be approved before the token is usable.": "組織成員對該組織的所有存取請求都必須在權杖可用之前得到批准。",
                 "Do not require administrator approval": "不需要管理員批准",
                     "Tokens requested for this organization will work immediately, and organization members are not required to provide a justification when creating the token.": "為該組織申請的權杖將立即生效，並且組織成員在建立權杖時無需提供理由。",
 
-            "Set maximum lifetimes for personal access tokens": "設定個人訪問權杖的最長使用期限",
-                "Control the maximum lifetime for fine-grained personal access tokens in your organizations. If set, your organization members can only use fine-grained personal access tokens against your resources if the tokens are set to expire within the period you provide.": "控制組織中精細化個人訪問權杖的最長使用期限。如果設定了，您的組織成員只能在您提供的期限內對您的資源使用精細化個人訪問權杖。",
+            "Set maximum lifetimes for personal access tokens": "設定個人存取權杖的最長使用期限",
+                "Control the maximum lifetime for fine-grained personal access tokens in your organizations. If set, your organization members can only use fine-grained personal access tokens against your resources if the tokens are set to expire within the period you provide.": "控制組織中精細化個人存取權杖的最長使用期限。如果設定了，您的組織成員只能在您提供的期限內對您的資源使用精細化個人存取權杖。",
                 "Learn more about token expiration policies.": "瞭解更多關於權杖過期策略的資訊。",
 
-            "Fine-grained personal access tokens must expire": "精細化個人訪問權杖必須過期",
-                "Select a maximum lifetime for fine-grained personal access tokens to be allowed to access your organizations.": "選擇允許訪問組織的精細化個人訪問權杖的最長有效期。",
+            "Fine-grained personal access tokens must expire": "精細化個人存取權杖必須過期",
+                "Select a maximum lifetime for fine-grained personal access tokens to be allowed to access your organizations.": "選擇允許存取組織的精細化個人存取權杖的最長有效期。",
                 // 有效期 下拉選單
                     "7 days": "7 天",
                     "30 days": "30 天",
@@ -28460,19 +28460,19 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/personal-access-token", () => ({ //
                     "days": "天",
                     "between 1 and 366 days": "1 至 366 天之間",
 
-        // 個人訪問權杖 - 權杖（經典）/organizations/<org-login>/settings/personal-access-tokens?tab=classic
+        // 個人存取權杖 - 權杖（經典）/organizations/<org-login>/settings/personal-access-tokens?tab=classic
             "Tokens (classic)": "權杖（經典）",
-            "Restrict personal access tokens (classic) from accessing your organizations": "限制個人訪問權杖（經典）訪問您的組織",
-                "By default, personal access tokens (classic) can access content owned by your organization via the GitHub API or Git over HTTPS. This includes both public and private resources such as repositories.": "預設情況下，個人訪問權杖（經典）可以通過 GitHub API 或基於 HTTPS 的 Git 訪問您組織擁有的內容。這包括公共和私有資源，例如儲存庫。",
-                "Allow access via personal access tokens (classic)": "允許通過個人訪問權杖進行訪問（經典）",
-                    "API and Git access will be allowed using an organization member's personal access token (classic)": "允許組織成員使用個人訪問權杖（經典）訪問 API 和 Git。",
-                "Restrict access via personal access tokens (classic)": "通過個人訪問權杖限制訪問（經典）",
-                    "Organization members will not be allowed to access your organization using a personal access token (classic)": "不允許組織成員使用個人訪問權杖（經典）訪問您的組織",
+            "Restrict personal access tokens (classic) from accessing your organizations": "限制個人存取權杖（經典）存取您的組織",
+                "By default, personal access tokens (classic) can access content owned by your organization via the GitHub API or Git over HTTPS. This includes both public and private resources such as repositories.": "預設情況下，個人存取權杖（經典）可以通過 GitHub API 或基於 HTTPS 的 Git 存取您組織擁有的內容。這包括公共和私有資源，例如儲存庫。",
+                "Allow access via personal access tokens (classic)": "允許通過個人存取權杖進行存取（經典）",
+                    "API and Git access will be allowed using an organization member's personal access token (classic)": "允許組織成員使用個人存取權杖（經典）存取 API 和 Git。",
+                "Restrict access via personal access tokens (classic)": "通過個人存取權杖限制存取（經典）",
+                    "Organization members will not be allowed to access your organization using a personal access token (classic)": "不允許組織成員使用個人存取權杖（經典）存取您的組織",
 
-            // 設定個人訪問權杖的最長使用期限
-                "Control the maximum lifetime for personal access tokens (classic) in your organizations. If set, your organization members can only use personal access tokens (classic) against your resources if the tokens are set to expire within the period you provide.": "控制組織中個人訪問權杖（經典）的最長使用期限。如果設定了，您的組織成員只能在您提供的期限內對您的資源使用個人訪問權杖（經典）。",
-                "Personal access tokens (classic) must expire": "個人訪問權杖（經典）必須過期",
-                    "Select a maximum lifetime for personal access tokens (classic) to be allowed to access your organizations.": "選擇允許訪問組織的個人訪問權杖（經典）的最長使用期限。",
+            // 設定個人存取權杖的最長使用期限
+                "Control the maximum lifetime for personal access tokens (classic) in your organizations. If set, your organization members can only use personal access tokens (classic) against your resources if the tokens are set to expire within the period you provide.": "控制組織中個人存取權杖（經典）的最長使用期限。如果設定了，您的組織成員只能在您提供的期限內對您的資源使用個人存取權杖（經典）。",
+                "Personal access tokens (classic) must expire": "個人存取權杖（經典）必須過期",
+                    "Select a maximum lifetime for personal access tokens (classic) to be allowed to access your organizations.": "選擇允許存取組織的個人存取權杖（經典）的最長使用期限。",
 
         // 活躍的權杖  /organizations/<org-login>/settings/personal-access-tokens/active
             "Filter active fine-grained tokens": "篩選活躍的精細化權杖",
@@ -28486,9 +28486,9 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/personal-access-token", () => ({ //
                 "Filter by repository": "按儲存庫篩選",
                 "Filter repositories": "篩選儲存庫",
 
-            "Permissions": "許可權",
-                "Filter by permission": "按許可權篩選",
-                "Filter permissions": "篩選許可權",
+            "Permissions": "權限",
+                "Filter by permission": "按權限篩選",
+                "Filter permissions": "篩選權限",
                     "read": "唯讀",
                     "write": "可寫",
                     "Administration": "管理員",
@@ -28531,13 +28531,13 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/personal-access-token", () => ({ //
 
             "There aren't any fine-grained tokens for this organization": "該組織尚無任何精細化權杖",
 
-        // 精細化的個人訪問權杖請求  /organizations/<org-login>/settings/personal-access-token-requests
-            "Fine-grained personal access token requests": "精細化的個人訪問權杖請求",
-            "Filter fine-grained personal access tokens requests": "篩選精細化的個人訪問權杖請求",
+        // 精細化的個人存取權杖請求  /organizations/<org-login>/settings/personal-access-token-requests
+            "Fine-grained personal access token requests": "精細化的個人存取權杖請求",
+            "Filter fine-grained personal access tokens requests": "篩選精細化的個人存取權杖請求",
 
             "Requests": "請求",
 
-            "There aren't any personal access token requests for this organization": "該組織尚無任何個人訪問權杖的請求",
+            "There aren't any personal access token requests for this organization": "該組織尚無任何個人存取權杖的請求",
 
     },
     "regexp": [ // 正規表示式翻譯
@@ -28608,7 +28608,7 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/audit-log", () => ({ // 組織設�
                 "Billing updates": "帳單更新",
                 "Copilot activity": "Copilot 活動",
                 "Hook activity": "掛鉤活動",
-                "Personal access token activity": "個人訪問權杖活動",
+                "Personal access token activity": "個人存取權杖活動",
                 "View advanced search syntax": "檢視高階搜尋語法",
             "Search audit logs": "搜尋審計記錄",
             "Export Git Events": "匯出 Git 事件",
@@ -28686,7 +28686,7 @@ defineI18nPage(I18N["zh-TW"], "orgs/settings/apps", () => ({ // 組織設定 - G
             "Choose members that are allowed to manage all GitHub Apps belonging to this organization.": "選擇允許管理屬於該組織的所有 GitHub 應用的成員。",
             "To see or change who can manage GitHub Apps belonging to your organization, see": "如需檢視或更改誰可以管理屬於您組織的 GitHub 應用，檢視",
             "organization role assignments": "組織角色分配",
-            ". All organization owners can manage Apps, as well as users and teams with one or more of the app management permissions.": "。 所有組織所有者以及擁有一個或多個應用管理許可權的使用者和團隊都可以管理應用。",
+            ". All organization owners can manage Apps, as well as users and teams with one or more of the app management permissions.": "。 所有組織所有者以及擁有一個或多個應用管理權限的使用者和團隊都可以管理應用。",
             "Organization owner": "組織所有者",
             "Search by username or full name": "按使用者名稱或全名搜尋",
             "Grant": "授予",
@@ -28718,13 +28718,13 @@ defineI18nPage(I18N["zh-TW"], "projects", () => ({ // 專案頁面(含儲存庫�
         // >>>>>>>>>>>>>>>>>>儲存庫 公共部分<<<<<<<<<<<<<<<<<<<<<<<<<<<
             // 頭部條
             "forked from": "Fork 自",
-            "mirrored from": "映象自",
+            "mirrored from": "鏡像來源：",
 
             "Unpin": "取消置頂",
             "Ignoring": "忽略",
             "Stop ignoring": "取消忽略",
-            "Watch": "關注",
-            "Unwatch": "取消關注",
+            "Watch": "追蹤",
+            "Unwatch": "取消追蹤",
 
             "Star": "加上星號",
             "Unstar": "已加星號",
@@ -28736,7 +28736,7 @@ defineI18nPage(I18N["zh-TW"], "projects", () => ({ // 專案頁面(含儲存庫�
             "Learn more about funding links in repositories": "瞭解更多關於儲存庫中的贊助連結的資訊",
             "Report abuse": "舉報濫用",
 
-            // 關注 & 訂閱通知設定 下拉選單
+            // 追蹤 & 訂閱通知設定 下拉選單
             "Notifications": "通知",
             "Participating and @mentions": "參與和 @您",
             "Only receive notifications from this repository when participating or @mentioned.": "僅在參與或 @您時接收來自此儲存庫的通知。",
@@ -28771,23 +28771,23 @@ defineI18nPage(I18N["zh-TW"], "projects", () => ({ // 專案頁面(含儲存庫�
             // 鍵盤快捷鍵
                 "Open in codespace"  : "在程式碼空間中開啟",
                 "Open in github.dev editor"  : "在 github.dev 編輯器中開啟",
-                "Open github.dev editor in a new tab"  : "在新標籤頁中開啟 github.dev 編輯器",
-                "Open cs.github.com in a new tab": "在新標籤頁中開啟 cs.github.com",
+                "Open github.dev editor in a new tab"  : "在新分頁中開啟 github.dev 編輯器",
+                "Open cs.github.com in a new tab": "在新分頁中開啟 cs.github.com",
                 "Focus secondary search bar" : "聚焦二級搜尋欄",
-                "Go to Code"                 : "跳轉到程式碼",
-                "Go to Issues"               : "跳轉到議題",
-                "Go to Pull Requests"        : "跳轉到提取要求",
-                "Go to Actions"              : "跳轉到 Actions",
-                "Go to Projects"             : "跳轉到專案",
-                "Go to Wiki"                 : "跳轉到 Wiki",
-                "Go to Discussions"          : "跳轉到討論",
+                "Go to Code"                 : "前往程式碼",
+                "Go to Issues"               : "前往議題",
+                "Go to Pull Requests"        : "前往提取要求",
+                "Go to Actions"              : "前往 Actions",
+                "Go to Projects"             : "前往專案",
+                "Go to Wiki"                 : "前往 Wiki",
+                "Go to Discussions"          : "前往討論",
 
         // https://github.com/projects
             "Recently viewed": "最近瀏覽",
                 "Remove from recently viewed": "從最近瀏覽中刪除",
             "Created by me": "由我建立",
                 "Create your first GitHub project": "建立您的第一個 GitHub 專案",
-                "Projects are a customizable, flexible tool for planning and tracking your work.": "專案是用於規劃和跟蹤您工作的可定製、靈活的工具。",
+                "Projects are a customizable, flexible tool for planning and tracking your work.": "專案是用於規劃和跟蹤您工作的可自訂、靈活的工具。",
 
         // 公共詞 簡版 議題&提取要求資訊
             "opened by": "開啟者",
@@ -28801,7 +28801,7 @@ defineI18nPage(I18N["zh-TW"], "projects", () => ({ // 專案頁面(含儲存庫�
             "Linked pull requests": "關聯的提取要求",
                 "Successfully merging a pull request may close this issue.": "成功合併一個提取要求可能會關閉此議題。",
             "None yet": "暫無",
-            "Go to issue for full details": "跳轉到議題以獲取完整詳細資訊",
+            "Go to issue for full details": "前往議題以獲取完整詳細資訊",
 
             "Loading details…": "載入細節…",
 
@@ -28841,15 +28841,15 @@ defineI18nPage(I18N["zh-TW"], "projects", () => ({ // 專案頁面(含儲存庫�
             "Create project": "建立專案",
 
         // 儲存庫 專案頁面  /<user-name>/<repo-name>/projects >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
-            "Welcome to projects": "歡迎訪問專案",
-            "Welcome to Projects": "歡迎訪問專案",
+            "Welcome to projects": "歡迎存取專案",
+            "Welcome to Projects": "歡迎存取專案",
             "No open projects": "無已開啟的專案",
             "No open project templates": "無已開啟的專案範本",
             "Built like a spreadsheet, project tables give you a live canvas to filter, sort, and group issues and pull requests. Tailor them to your needs with custom fields and saved views.":"專案表格就像電子表格一樣構建，為您提供即時畫布，用於篩選、排序和分組問題及提取要求。您可以根據需求自訂欄位並儲存檢視。",
-            "Built to be flexible and adaptable, Projects gives you a live canvas to filter, sort, and group issues and pull requests in a table, board, or roadmap. Tailor them to your needs with custom fields, saved views, workflows, and insights.": "專案專為靈活適配而構建，為您提供即時畫布，可在表格、看板或路線圖中篩選、排序和分組議題與提取要求。您可以通過自訂欄位、儲存的檢視、工作流程和洞察，按需定製專案。",
+            "Built to be flexible and adaptable, Projects gives you a live canvas to filter, sort, and group issues and pull requests in a table, board, or roadmap. Tailor them to your needs with custom fields, saved views, workflows, and insights.": "專案專為靈活適配而構建，為您提供即時畫布，可在表格、看板或路線圖中篩選、排序和分組議題與提取要求。您可以通過自訂欄位、儲存的檢視、工作流程和洞察，按需自訂專案。",
             "This repository doesn't have any projects yet": "該儲存庫目前沒有任何專案",
             "Create a project": "建立一個專案",
-            "Provide quick access to relevant projects.":"為相關專案提供便捷訪問",
+            "Provide quick access to relevant projects.":"為相關專案提供便捷存取",
             "Add projects to view them here.":"新增專案以在此處檢視。",
             "Link a project":" 關聯一個專案",
             "Link projects":"關聯專案",
@@ -28873,7 +28873,7 @@ defineI18nPage(I18N["zh-TW"], "projects", () => ({ // 專案頁面(含儲存庫�
 
             "Try the": "嘗試",
             "new projects today.": "新版專案。",
-            "Repository access coming soon ✨": "儲存庫訪問即將推出 ✨",
+            "Repository access coming soon ✨": "儲存庫存取即將推出 ✨",
             "Remove project":"移除專案",
             "Open":"已開啟",
 
@@ -28932,8 +28932,8 @@ defineI18nPage(I18N["zh-TW"], "projects", () => ({ // 專案頁面(含儲存庫�
                 "issue search": "議題搜尋",
                 "Loading search results…": "載入搜尋結果…",
                 "Search results": "搜尋結果",
-            "Fullscreen": "全屏",
-            "Exit fullscreen": "退出全屏",
+            "Fullscreen": "全螢幕",
+            "Exit fullscreen": "退出全螢幕",
             "Menu": "選單",
                 "This project doesn’t have a description.": "該專案沒有描述。",
                 "Add description": "新增描述",
@@ -28952,7 +28952,7 @@ defineI18nPage(I18N["zh-TW"], "projects", () => ({ // 專案頁面(含儲存庫�
                 "To do.": "待辦。",
                 "Done.": "已完成。",
                 "In progress.": "進行中。",
-                "archived": "歸檔了",
+                "archived": "封存了",
                 "restored": "恢復了",
                 "moved": "移動了",
                 "from": "來自",
@@ -28980,16 +28980,16 @@ defineI18nPage(I18N["zh-TW"], "projects", () => ({ // 專案頁面(含儲存庫�
                 "Project board name": "專案面板名稱",
                 "Copy project": "複製專案",
 
-            // 歸檔的卡片
-                "Archived cards": "歸檔的卡片",
-                "Loading archived cards…": "載入歸檔的卡片…",
-                "Show all archived cards": "顯示所有歸檔卡片",
+            // 封存的卡片
+                "Archived cards": "封存的卡片",
+                "Loading archived cards…": "載入封存的卡片…",
+                "Show all archived cards": "顯示所有封存卡片",
                 "Filter by note or issue title": "按註釋或提議標題篩選",
                 "Column:": "欄目：",
                     "All": "全部",
                 "Restore": "恢復",
-                "No archived cards": "無歸檔卡片",
-                "You haven't archived any cards yet.": "您尚未歸檔任何卡片。",
+                "No archived cards": "無封存卡片",
+                "You haven't archived any cards yet.": "您尚未封存任何卡片。",
 
             "This project doesn’t have any columns or cards.": "該專案沒有任何欄目或卡片。",
 
@@ -29033,8 +29033,8 @@ defineI18nPage(I18N["zh-TW"], "projects", () => ({ // 專案頁面(含儲存庫�
 
             "Edit column": "編輯欄目",
             "Manage automation": "管理自動化",
-            "Archive all cards": "歸檔所有卡片",
-                "Archiving cards...": "歸檔卡片…",
+            "Archive all cards": "封存所有卡片",
+                "Archiving cards...": "封存卡片…",
             "Copy column link": "複製欄目連結",
             "Delete column": "刪除欄目",
 
@@ -29055,10 +29055,10 @@ defineI18nPage(I18N["zh-TW"], "projects", () => ({ // 專案頁面(含儲存庫�
             "Cards": "卡片",
             "Automation": "自動化",
 
-            // "Archive all cards in To do": "歸檔所有 “待辦” 卡片",
-            // "Archive all cards in In progress": "歸檔所有 “進行中” 卡片",
-            // "Archive all cards in Done": "歸檔所有 “已完成” 卡片",
-            "Are you sure you want to archive all cards in the": "您確定要將歸檔所有卡片",
+            // "Archive all cards in To do": "封存所有 “待辦” 卡片",
+            // "Archive all cards in In progress": "封存所有 “進行中” 卡片",
+            // "Archive all cards in Done": "封存所有 “已完成” 卡片",
+            "Are you sure you want to archive all cards in the": "您確定要將封存所有卡片",
             "column? You will not be able to undo this action.": "欄目？您將無法撤消此操作。",
 
             // "Delete To do": "刪除 “待辦” ",
@@ -29077,11 +29077,11 @@ defineI18nPage(I18N["zh-TW"], "projects", () => ({ // 專案頁面(含儲存庫�
             "Edit note": "編輯註釋",
                 "Note": "註釋",
                 "Save note": "儲存註釋",
-            "Archive": "歸檔",
+            "Archive": "封存",
             "Delete note": "刪除註釋",
                 "This will remove this note from the project": "這將從專案中刪除該註釋",
             "New view": "建立檢視",
-            "Layout": "佈局",
+            "Layout": "版面配置",
             "Board": "面板",
             "Roadmap": "時間線",
             "Duplicate view": "複製檢視",
@@ -29141,7 +29141,7 @@ defineI18nPage(I18N["zh-TW"], "projects", () => ({ // 專案頁面(含儲存庫�
                     "Open field actions for In Progress": "開啟進行中欄位操作",
                     "Open field actions for Done": "開啟已完成欄位操作",
                     "Edit option": "編輯選項",
-                        "Label text": "標籤文本",
+                        "Label text": "標籤文字",
                         "Color": "顏色",
                         "Visible in group headers and value pickers": "在分組頭和值選擇器中可見",
                     "Advanced Move...": "高階移動…",
@@ -29207,7 +29207,7 @@ defineI18nPage(I18N["zh-TW"], "projects", () => ({ // 專案頁面(含儲存庫�
             "Target date": "目標日期",
             "No target date": "無目標日期",
             "Items": "專案",
-            "Archive all": "歸檔所有",
+            "Archive all": "封存所有",
             "Delete all": "刪除所有",
             "Column": "欄目",
             "Set limit": "設定限制",
@@ -29216,7 +29216,7 @@ defineI18nPage(I18N["zh-TW"], "projects", () => ({ // 專案頁面(含儲存庫�
             "Position": "位置",
             "You choose who can read, write, and admin this project.": "您選擇誰可以讀取、寫入和管理此專案。",
             "on the internet": "在網際網路上",
-            "has read access to this project. You choose who has write and admin access.": "有讀取訪問許可權到此專案。您選擇誰有寫入和管理訪問許可權。",
+            "has read access to this project. You choose who has write and admin access.": "有讀取存取權限到此專案。您選擇誰有寫入和管理存取權限。",
             "Add Files": "新增檔案",
             "Save update": "儲存更新",
             "Select a status": "選擇一個狀態",
@@ -29233,7 +29233,7 @@ defineI18nPage(I18N["zh-TW"], "projects", () => ({ // 專案頁面(含儲存庫�
             "New field": "建立欄位",
             "Column by": "欄目",
             "Workflows": "工作流程",
-            "Archived items": "已歸檔專案",
+            "Archived items": "已封存專案",
             "Make a copy": "複製",
             "GitHub Projects": "GitHub 專案",
             "What’s new": "新功能",
@@ -29246,16 +29246,16 @@ defineI18nPage(I18N["zh-TW"], "projects", () => ({ // 專案頁面(含儲存庫�
             "This project is currently private.": "此專案當前為私有.",
             "Closing a project will disable its workflows & remove it from the list of open projects.": "關閉專案將停用其工作流程，並將其從開啟專案列表中刪除.",
             "Close this project": "關閉此專案",
-            "Manage access": "管理訪問許可權",
-            "Who has access": "誰有訪問許可權",
+            "Manage access": "管理存取權限",
+            "Who has access": "誰有存取權限",
             "Private project": "私有專案",
-            "Only those with access to this project can view it.": "只有有權訪問此專案的人才能檢視它.",
+            "Only those with access to this project can view it.": "只有有權存取此專案的人才能檢視它.",
             "Invite collaborators": "邀請協作者",
-            "Manage access": "管理訪問許可權",
+            "Manage access": "管理存取權限",
             "Custom fields": "自訂欄位",
             "Field name": "欄位名稱",
             "Field type": "欄位型別",
-            "Text": "文本",
+            "Text": "文字",
             "Number": "數字",
             "Date": "日期",
             "Single select": "單選",
@@ -29339,14 +29339,14 @@ defineI18nPage(I18N["zh-TW"], "projects", () => ({ // 專案頁面(含儲存庫�
             "Collaboration settings": "協作設定",
                 "Options": "選項",
                     "Visibility": "可見性",
-                    "Visibility settings only impact the project itself. Project content that belongs to a repository the user does not have access to will be redacted.": "可見性設定隻影響專案本身。屬於使用者無權訪問的儲存庫的專案內容將被編輯。",
+                    "Visibility settings only impact the project itself. Project content that belongs to a repository the user does not have access to will be redacted.": "可見性設定隻影響專案本身。屬於使用者無權存取的儲存庫的專案內容將被編輯。",
                     "Public": "公開",
                         "Anyone on the internet can see this project. You choose who can make changes.": "網際網路上的任何人都可以看到這個專案。您選擇誰可以進行更改。",
                     "Private": "私有",
                         "You choose who can see and make changes to this project.": "您可以選擇誰檢視此專案並對其進行更改。",
             // 協作者
                 "This project doesn’t have any collaborators yet. Use the form below to add a collaborator.": "該專案還沒有任何協作者。使用下面的表格新增協作者。",
-                "Search by username, full name or email address": "搜尋使用者名稱、全名或郵箱地址",
+                "Search by username, full name or email address": "搜尋使用者名稱、全名或電子郵件地址",
 
                 "You’ll only be able to find a GitHub user by their email address if they’ve chosen to list it publicly. Otherwise, use their username instead.": "只有當 GitHub 使用者選擇公開電子郵件信箱地址時，您才能通過他們的電子郵件信箱地址找到他們。否則，請使用他們的使用者名稱代替。",
                 "Add collaborator": "Add collaborator",
@@ -29369,7 +29369,7 @@ defineI18nPage(I18N["zh-TW"], "projects", () => ({ // 專案頁面(含儲存庫�
         // 1 member
         [/(\d+) member/, "$1 成員"],
         [/Manage automation for/, "管理自動化"],
-        [/Archive all cards in/, "歸檔所有"],
+        [/Archive all cards in/, "封存所有"],
         [/(\d+) linked repositories/, "$1 個關聯儲存庫"],
         [/([\d,]+) Open/, "$1 開啟"], // 專案標籤卡
         [/([\d,]+) Closed/, "$1 已關閉"],
@@ -29424,7 +29424,7 @@ defineI18nPage(I18N["zh-TW"], "github-copilot/signup", () => ({ // GitHub Copilo
            "GitHub Copilot Individual": "GitHub Copilot 個人版",
            //"The world's most widely adopted AI developer tool.": "世界上採用最廣泛的人工智慧開發工具。",
            //"GitHub Copilot is powered by generative AI to help you code faster and happier!": "GitHub Copilot 是由生成式 AI 驅動的，旨在幫助您更快樂、更高效地編碼！",
-           "For developers who want unlimited access to GitHub Copilot.": "適用於希望無限制訪問 GitHub Copilot 的開發人員。",
+           "For developers who want unlimited access to GitHub Copilot.": "適用於希望無限制存取 GitHub Copilot 的開發人員。",
            "Start your 30-day free trial": "開始 30 天免費試用",
                //"GitHub Copilot uses the GPT-3.5 Turbo model to offer coding suggestions.": "GitHub Copilot 使用 GPT-3.5 Turbo 模型提供編碼建議。",
                //"Chat with Copilot for assistance on a wide variety of scenarios, such as project-specific code explanations or help with debugging": "與 Copilot 聊天以獲取有關各種場景的幫助，例如特定於專案的程式碼解釋或除錯幫助",
@@ -29433,8 +29433,8 @@ defineI18nPage(I18N["zh-TW"], "github-copilot/signup", () => ({ // GitHub Copilo
                //"Sign up for an annual subscription and get two months free!": "註冊年度訂閱，可享受兩個月免費福利。",
                "Copilot Pro includes everything you get for free, plus:": "Copilot Pro 包括免費版所有內容，此外還有：",
                    "Unlimited code completions and chat interactions": "無限程式碼完成和聊天互動",
-                   "Access to more models, like OpenAI o1 and Gemini 1.5 Pro": "訪問更多模型，如 OpenAI o1 和 Gemini 1.5 Pro",
-                   "Works in GitHub Mobile, CLI, and Windows Terminal": "可在 GitHub 移動端、CLI 和 Windows 終端中使用",
+                   "Access to more models, like OpenAI o1 and Gemini 1.5 Pro": "存取更多模型，如 OpenAI o1 和 Gemini 1.5 Pro",
+                   "Works in GitHub Mobile, CLI, and Windows Terminal": "可在 GitHub 行動裝置、CLI 和 Windows 終端中使用",
                    "Cancel anytime before the trial ends to avoid getting billed": "在試用期結束前隨時取消，以避免收費。",
 
            "Pay frequency after trial": "試用結束後付費頻率",
@@ -29445,10 +29445,10 @@ defineI18nPage(I18N["zh-TW"], "github-copilot/signup", () => ({ // GitHub Copilo
                "/year": "/ 年",
 
             "Or get GitHub Copilot from an organization": "您可以通過組織獲取 GitHub Copilot",
-                "Organizations can provide their members (including you) and their teams access to GitHub Copilot.": "組織可以為其成員（包括您）和團隊提供訪問 GitHub Copilot 的許可權。",
-                "Access Copilot from an organization": "從組織中訪問 GitHub Copilot。",
+                "Organizations can provide their members (including you) and their teams access to GitHub Copilot.": "組織可以為其成員（包括您）和團隊提供存取 GitHub Copilot 的權限。",
+                "Access Copilot from an organization": "從組織中存取 GitHub Copilot。",
 
-           "Get access to GitHub Copilot": "獲取 GitHub Copilot 使用許可權",
+           "Get access to GitHub Copilot": "獲取 GitHub Copilot 使用權限",
 
            "Next: Confirm your payment details": "下一步：確認您的付款詳細資訊",
 
@@ -29491,7 +29491,7 @@ defineI18nPage(I18N["zh-TW"], "github-copilot/free_signup", () => ({ // GitHub C
                "Plugs into IDEs including VS Code, Visual Studio, Neovim, and JetBrains": "IDE 擴充套件，包括 VS Code、Visual Studio、Neovim 和 JetBrains",
            "Eligibility requirements": "資格要求",
             "GitHub Copilot is free to use for open source maintainers, teachers and students. We check eligibility monthly, per our policies.": "GitHub Copilot 對開源維護者、教師和學生免費開放。根據我們的政策，我們每月檢查一次使用資格。",
-           "Get access to GitHub Copilot": "獲取 GitHub Copilot 使用許可權",
+           "Get access to GitHub Copilot": "獲取 GitHub Copilot 使用權限",
 
     },
     "regexp": [ // 正規表示式翻譯
@@ -29506,7 +29506,7 @@ defineI18nPage(I18N["zh-TW"], "github-copilot/pro", () => ({ // GitHub Copilot �
             "Everything in Copilot Free and:": "Copilot 免費版的所有功能以及：",
                 "Unlimited agent mode and chat with GPT-4.1": "無限AI 代理 GPT-4.1 暢聊",
                 "Unlimited code completions": "無限程式碼補全",
-                "Access to Anthropic Claude Sonnet 4, GPT-5, Gemini 2.5 Pro, and more": "可訪問 Anthropic Claude Sonnet 4、GPT-5、Gemini 2.5 Pro 等模型",
+                "Access to Anthropic Claude Sonnet 4, GPT-5, Gemini 2.5 Pro, and more": "可存取 Anthropic Claude Sonnet 4、GPT-5、Gemini 2.5 Pro 等模型",
                 "300 premium requests to use the latest models and code review": "300 次高階請求，用於使用最新模型和程式碼審查",
 
             "Try now": "立即試用",
@@ -29517,10 +29517,10 @@ defineI18nPage(I18N["zh-TW"], "github-copilot/pro", () => ({ // GitHub Copilot �
             "Upgrade now": "現在升級",
 
         // https://github.com/github-copilot/pro/signup?
-            "Copilot Pro checkout": "Copilot Pro 結賬",
+            "Copilot Pro checkout": "Copilot Pro 結帳",
             "Free for 30 days": "免費試用 30天",
             "Subscribe to GitHub Copilot Pro": "訂閱 GitHub Copilot Pro",
-                "Everything in Free, plus unlimited chats and code completions, premium model access (Claude 3.7/4 and more), and 6x more premium requests.": "免費提供所有服務，包括無限聊天和程式碼補全，高階模型訪問許可權（Claude 3.7/4 及更多），以及 6 倍以上的高階請求量。",
+                "Everything in Free, plus unlimited chats and code completions, premium model access (Claude 3.7/4 and more), and 6x more premium requests.": "免費提供所有服務，包括無限聊天和程式碼補全，高階模型存取權限（Claude 3.7/4 及更多），以及 6 倍以上的高階請求量。",
                 "Review": "審查",
 
             ...I18N["zh-TW"]["payment-module"]["static"], // 呼叫通用帳單及支付資訊模組
@@ -29539,7 +29539,7 @@ defineI18nPage(I18N["zh-TW"], "github-copilot/pro", () => ({ // GitHub Copilot �
 
             "To prevent abuse, we require billing information upfront. Your 30-day free trial will automatically convert to a paid plan after the trial ends. You can cancel anytime from settings before the trial expires to avoid being billed.": "為防止濫用，我們要求提前提供帳單資訊。您的 30 天免費試用將在試用結束後自動轉換為付費計劃。您可以在試用到期前從設定中隨時取消，以避免被收費。",
 
-            "Yes please, I'd like GitHub and affiliates to use my information for personalized communications, targeted advertising and campaign effectiveness. The information used includes, but is not limited to, name、email address and country.": "好的。我希望 GitHub 及其附屬機構能使用我的資訊進行個性化溝通、精準廣告和活動效果提升。所使用的資訊包括但不限於姓名、電子電子郵件地址和國家。",
+            "Yes please, I'd like GitHub and affiliates to use my information for personalized communications, targeted advertising and campaign effectiveness. The information used includes, but is not limited to, name、email address and country.": "好的。我希望 GitHub 及其附屬機構能使用我的資訊進行個性化溝通、精準廣告和活動效果提升。所使用的資訊包括但不限於姓名、電子郵件地址和國家。",
             "See the": "請參閱",
             "GitHub Privacy Statement": "GitHub 隱私宣告",
             "for more details.": "獲取更多詳情。",
@@ -29575,8 +29575,8 @@ defineI18nPage(I18N["zh-TW"], "codespaces", () => ({ // 程式碼空間頁面
                 "Tell us how to make GitHub Codespaces work better for you with three quick questions.": "通過三個簡單的問題告訴我們如何讓 GitHub 程式碼空間更適合您。",
 
         // 維護提示
-            "Codespaces is undergoing maintenance. Users may experience connection issues during this time, for more details please visit": "程式碼空間正在維護。在此期間，使用者可能會遇到連線問題。更多詳情請訪問",
-            "Codespaces will be undergoing maintenance. Users may experience connection issues during this time, for more details please visit": "程式碼空間將進行維護。在此期間，使用者可能會遇到連線問題。更多詳情請訪問",
+            "Codespaces is undergoing maintenance. Users may experience connection issues during this time, for more details please visit": "程式碼空間正在維護。在此期間，使用者可能會遇到連線問題。更多詳情請存取",
+            "Codespaces will be undergoing maintenance. Users may experience connection issues during this time, for more details please visit": "程式碼空間將進行維護。在此期間，使用者可能會遇到連線問題。更多詳情請存取",
             "this announcement": "此公告",
 
         // https://github.com/codespaces
@@ -29604,7 +29604,7 @@ defineI18nPage(I18N["zh-TW"], "codespaces", () => ({ // 程式碼空間頁面
             "Learn more about features like": "瞭解更多關於功能的資訊，例如",
             "secret management": "機密管理",
             "port forwarding": "埠轉發",
-            "Access codespaces from within": "從內部訪問程式碼空間，使用",
+            "Access codespaces from within": "從內部存取程式碼空間，使用",
 
             "Request Usage Report": "請求使用報告",
 
@@ -29620,7 +29620,7 @@ defineI18nPage(I18N["zh-TW"], "codespaces", () => ({ // 程式碼空間頁面
                     "Checking branch status": "檢查分支情況",
                     "Create branch": "建立分支",
                 "Export changes to a fork": "將更改匯出到Fork",
-                    "You do not have write access to this codespace's repository. This will create a new fork of the repository at": "您沒有對此程式碼空間的儲存庫的寫訪問許可權。這將建立一個新的儲存庫分支在",
+                    "You do not have write access to this codespace's repository. This will create a new fork of the repository at": "您沒有對此程式碼空間的儲存庫的寫存取權限。這將建立一個新的儲存庫分支在",
                     ", reassign your codespace to that fork, and export your changes to a new branch.": "，將程式碼空間重新分配給該Fork，並將更改匯出到新分支。",
                     "Create fork": "建立Fork",
                 "Publish to a new repository": "釋出到新儲存庫", // 從範本建立
@@ -29764,14 +29764,14 @@ defineI18nPage(I18N["zh-TW"], "codespaces", () => ({ // 程式碼空間頁面
     },
 }));
 
-defineI18nPage(I18N["zh-TW"], "codespaces/allow_permissions", () => ({ // 程式碼空間申請額外許可權頁面，似乎不可用
+defineI18nPage(I18N["zh-TW"], "codespaces/allow_permissions", () => ({ // 程式碼空間申請額外權限頁面，似乎不可用
     "static": {
         "This codespace is requesting": "該程式碼空間要求",
-        "additional permissions": "額外許可權",
+        "additional permissions": "額外權限",
 
-        "Your codespace is requesting the following permissions for these repositories:": "您的程式碼空間正在為這些儲存庫申請以下許可權：",
+        "Your codespace is requesting the following permissions for these repositories:": "您的程式碼空間正在為這些儲存庫申請以下權限：",
 
-        "The following permissions were also requested but are not available. You can continue but the codespace may not function as intended.": "以下許可權已申請，但不可用。您可以繼續，但程式碼空間可能無法正常執行。",
+        "The following permissions were also requested but are not available. You can continue but the codespace may not function as intended.": "以下權限已申請，但不可用。您可以繼續，但程式碼空間可能無法正常執行。",
 
         "Contents:": "內容：",
             "write": "寫入",
@@ -29780,7 +29780,7 @@ defineI18nPage(I18N["zh-TW"], "codespaces/allow_permissions", () => ({ // 程式
         "Authorize and continue": "授權並繼續",
     },
     "regexp": [
-        [/(\d+) permissions? requested/, "要求 $1 項許可權"],
+        [/(\d+) permissions? requested/, "要求 $1 項權限"],
     ],
 }));
 
@@ -29796,8 +29796,8 @@ defineI18nPage(I18N["zh-TW"], "developer/register", () => ({ // 開發者註冊
                     "Select an account to register": "選擇一個帳戶進行註冊",
                     "You don’t belong to any organizations.": "您不屬於任何組織。",
                     "Create Organization": "建立組織",
-                    "Support email address": "技術支援電子電子郵件地址",
-                    "An email address where GitHub users can contact you for support.": "供 GitHub 使用者聯絡您尋求支援的電子電子郵件地址。",
+                    "Support email address": "技術支援電子郵件地址",
+                    "An email address where GitHub users can contact you for support.": "供 GitHub 使用者聯絡您尋求支援的電子郵件地址。",
                 "Product or company website": "產品或公司網站",
                     "The URL for the product, company, or service that integrates with GitHub.": "與 GitHub 整合的產品、公司或服務的網址。",
                     "Website can't be blank": "網站不能為空",
@@ -29833,7 +29833,7 @@ defineI18nPage(I18N["zh-TW"], "features", () => ({
         "Collaborative": "協作",
             "Coding": "程式設計",
         "Contribute to projects quickly with automatic environment setup.": "通過自動環境設定快速為專案做出貢獻。",
-        "Make sure you see the changes you care about.": "確保您看到您關注的變化。",
+        "Make sure you see the changes you care about.": "確保您看到您追蹤的變化。",
         "Build community around your code.": "圍繞您的程式碼建立社群。",
         // 列表
             // 程式碼空間
@@ -29841,7 +29841,7 @@ defineI18nPage(I18N["zh-TW"], "features", () => ({
             // GitHub Copilot
                 "With GitHub Copilot, get suggestions for whole lines or entire functions right inside your editor.": "使用GitHub Copilot，在您的編輯器內部即可獲得整行程式碼或整個函式的建議。",
             // 提取要求
-                "Allow contributors to easily notify you of changes they've pushed to a repository – with access limited to the contributors you specify. Easily merge changes you accept.": "允許貢獻者輕鬆地通知您他們已經推送到儲存庫的變更——訪問許可權限制在您指定的貢獻者。輕鬆合併您接受的更改。",
+                "Allow contributors to easily notify you of changes they've pushed to a repository – with access limited to the contributors you specify. Easily merge changes you accept.": "允許貢獻者輕鬆地通知您他們已經推送到儲存庫的變更——存取權限限制在您指定的貢獻者。輕鬆合併您接受的更改。",
             // 討論
                 "Dedicated space for your community to come together, ask and answer questions, and have open-ended conversations.": "為您的社群提供一個專門的空間，以便聚集在一起，提問和回答問題，以及進行開放式的交流。",
             "Code search & code view": "程式碼搜尋 & 程式碼審查",
@@ -29866,8 +29866,8 @@ defineI18nPage(I18N["zh-TW"], "features", () => ({
                 "Request review from multiple contributors. Requested reviewers will be notified that you've asked for their review.": "請求多位貢獻者進行審查。將通知請求所涉審查者，表明您已要求其審查。",
             "Multi-line comments": "多行留言",
                 "Clarify code reviews by referencing or commenting on multiple lines at once in a pull request diff view.": "通過在提取要求差異檢視中一次性對多行程式碼進行引用或留言，來使得程式碼審查一目瞭然。",
-            "Public repositories": "公共儲存庫",
-                "Work with any GitHub member on code in a public repository you control. Make changes, open a pull request, create an issue, and more.": "就您控制的公共儲存庫中的程式碼，同任何 GitHub 成員合作。進行更改、開啟提取要求、建立議題，諸如此類。", // 合作在漢語中用作動詞時通常是不及物的。頓號用法見 GB/T 4.5.3.1
+            "Public repositories": "公開儲存庫",
+                "Work with any GitHub member on code in a public repository you control. Make changes, open a pull request, create an issue, and more.": "就您控制的公開儲存庫中的程式碼，同任何 GitHub 成員合作。進行更改、開啟提取要求、建立議題，諸如此類。", // 合作在漢語中用作動詞時通常是不及物的。頓號用法見 GB/T 4.5.3.1
             "Dark mode": "深色模式",
                 "Choose how you experience GitHub with theme settings. Swap to dark theme or default to your system preferences.": "通過主題設定來選擇您使用 GitHub 的方式。切換到深色主題或預設使用您的系統偏好設定。",
     },
@@ -29928,11 +29928,11 @@ defineI18nPage(I18N["zh-TW"], "status", () => ({ // GitHub Status
                         "We'll send you email if your endpoint fails": "如果您的終端出現故障，我們將向您傳送電子郵件",
                         "Subscribe": "訂閱",
                     // X
-                        "Follow @githubstatus": "關注 @githubstatus",
+                        "Follow @githubstatus": "追蹤 @githubstatus",
                         "view our profile": "檢視我們的簡介",
                     // 支援網站
-                        "Visit our": "訪問",
-                        "support site": "支援站點",
+                        "Visit our": "存取",
+                        "support site": "支援網站",
                     // 播客
                         "Get the": "獲取",
                         "Atom Feed": "Atom 意見回饋",
@@ -29979,9 +29979,9 @@ defineI18nPage(I18N["zh-TW"], "status", () => ({ // GitHub Status
             "- EU: eu.githubstatus.com": "- 歐盟：eu.githubstatus.com",
             "- Japan: jp.githubstatus.com": "- 日本：jp.githubstatus.com",
             "- US: us.githubstatus.com": "- 美國：us.githubstatus.com",
-            "For the status of GitHub Enterprise Cloud - EU, please visit:": "有關歐盟版 GitHub 企業雲的狀態，請訪問",
-            "For the status of GitHub Enterprise Cloud - Australia, please visit":"有關澳大利亞版 GitHub 企業雲的狀態，請訪問",
-            "For the status of GitHub Enterprise Cloud - US, please visit":"有關美國版 GitHub 企業雲的狀態，請訪問",
+            "For the status of GitHub Enterprise Cloud - EU, please visit:": "有關歐盟版 GitHub 企業雲的狀態，請存取",
+            "For the status of GitHub Enterprise Cloud - Australia, please visit":"有關澳大利亞版 GitHub 企業雲的狀態，請存取",
+            "For the status of GitHub Enterprise Cloud - US, please visit":"有關美國版 GitHub 企業雲的狀態，請存取",
             "Current Status": "當前狀態",
             "Incident History": "歷史事故",
             "Uptime over the past 90 days. ":"過去90天的正常執行時間",
@@ -30038,9 +30038,9 @@ defineI18nPage(I18N["zh-TW"], "skills", () => ({ // https://skills.github.com/
                 // Github介紹
                     "Get started using GitHub in less than an hour.": "在不到一個小時的時間內開始使用 GitHub。",
                 "Communicate using Markdown": "使用 Markdown 交流",
-                    "Organize ideas and collaborate using Markdown, a lightweight language for text formatting.": "使用 Markdown（一種用於文本格式的輕量級語言）組織想法和協作。",
+                    "Organize ideas and collaborate using Markdown, a lightweight language for text formatting.": "使用 Markdown（一種用於文字格式的輕量級語言）組織想法和協作。",
                 // Github Pages
-                    "Create a site or blog from your GitHub repositories with GitHub Pages.": "使用 GitHub Pages 從 GitHub 儲存庫建立站點或部落格。",
+                    "Create a site or blog from your GitHub repositories with GitHub Pages.": "使用 GitHub Pages 從 GitHub 儲存庫建立網站或部落格。",
             "First week on GitHub": "第一週",
                 "Review pull requests": "審查提取要求",
                     "Collaborate and work together on GitHub.": "在 GitHub 上協作。",
@@ -30060,7 +30060,7 @@ defineI18nPage(I18N["zh-TW"], "skills", () => ({ // https://skills.github.com/
                 "Test with Actions": "使用 Actions 測試",
                     "Create workflows that enable you to use Continuous Integration (CI) for your projects.": "建立工作流程，使您能夠在專案中使用持續整合 (CI)。",
                 "Publish packages": "釋出套件",
-                    "Use GitHub Actions to publish your project to a Docker image.": "使用 GitHub Actions 將專案釋出為 Docker 映象。",
+                    "Use GitHub Actions to publish your project to a Docker image.": "使用 GitHub Actions 將專案釋出為 Docker 映像。",
                 "Deploy to Azure": "部署到 Azure",
                     "Create a deployment workflow using GitHub Actions and Microsoft Azure.": "使用 GitHub Actions 和 Microsoft Azure 建立部署工作流程。",
                 "Write JavaScript actions": "編寫 JavaScript 操作",
@@ -30166,7 +30166,7 @@ defineI18nPage(I18N["zh-TW"], "skills", () => ({ // https://skills.github.com/
                 "Let the learner know it will need about 20 seconds and refresh to move on to the next step": "讓學習者知道大約需要 20 秒，然後重新整理即可進入下一步",
                 "Include warning and troubleshooting information if the learner gets stuck": "如果學習者遇到困難，請提供警告和故障排除資訊",
                 "Try to keep your formatting consistent so the learner can more easily find what they are looking for.": "儘量保持格式一致，以便學員可以更輕鬆地找到他們要查詢的內容。",
-                "The first step is the hardest, so pick something easy! On the first step, encourage users to open new tabs for steps.": "第一步是最難的，所以要選擇簡單的步驟！在第一步，鼓勵使用者開啟新的標籤頁進行操作。",
+                "The first step is the hardest, so pick something easy! On the first step, encourage users to open new tabs for steps.": "第一步是最難的，所以要選擇簡單的步驟！在第一步，鼓勵使用者開啟新的分頁進行操作。",
             "Writing your README: Finish": "編寫自述檔案：結束",
                 "In the finish section,": "在結束部分，",
                 "Celebrate that the learner finished the course": "慶祝學習者完成課程",
@@ -30177,7 +30177,7 @@ defineI18nPage(I18N["zh-TW"], "skills", () => ({ // https://skills.github.com/
             "Writing your README: Footer": "編寫自述檔案：頁尾",
                 "Include a link for how learners should get help if they get stuck or have further questions": "如果學習者遇到困難或有進一步的問題，可通過連結瞭解如何獲得幫助",
                 "Include a link to the GitHub status page. If GitHub Actions is down, the course won’t work.": "包含指向 GitHub 狀態頁面的連結。如果 GitHub Actions 崩潰，課程將無法執行。",
-                "Include copyright information and a link to the license": "包含版權資訊和許可證連結",
+                "Include copyright information and a link to the license": "包含版權資訊和授權連結",
                 "Include Code of Conduct and other contributing information": "包含行為準則和其他有效資訊",
                 "The footer should not be included in the finish section. The footer should appear regardless of which step the learner is currently on.": "結束部分不應包含頁尾。無論學員當前處於哪個步驟，都應顯示頁尾。",
         "Writing your Actions workflow files": "編寫 Actions 工作流程檔案",
@@ -30223,7 +30223,7 @@ defineI18nPage(I18N["zh-TW"], "skills", () => ({ // https://skills.github.com/
         "Best practices for building courses": "構建課程的最佳做法",
             "Not everyone reads docs! Many potential course authors will use your course as an example. Make sure to include lots of comments in your README and Actions workflow files.": "不是每個人都會閱讀文件！許多潛在的課程作者會將您的課程作為範例。請確保在您的 README 和 Actions 工作流程檔案中包含大量註釋。",
             "Keep everything you need in the one course repository.": "將您需要的一切都儲存在一個課程儲存庫內。",
-            "If you need your courses to have limited access, create an organization for your courses, make your courses private, and invite the specific users that need these courses to your organization.": "如果您需要限制課程的訪問許可權，請為您的課程建立一個組織，將您的課程設為私人課程，並邀請需要這些課程的特定使用者加入您的組織。",
+            "If you need your courses to have limited access, create an organization for your courses, make your courses private, and invite the specific users that need these courses to your organization.": "如果您需要限制課程的存取權限，請為您的課程建立一個組織，將您的課程設為私人課程，並邀請需要這些課程的特定使用者加入您的組織。",
             "Consider adding a Code of Conduct, contributing guide, and issue templates.": "考慮新增行為準則、貢獻指南和議題範本。",
             "Keep the number of files and folders in the root directory short. More items in the root level means the README is further down the page.": "儘量減少根目錄中檔案和資料夾的數量。根目錄中的專案越多，README 就越靠近頁面底部。",
             "Content": "內容",
@@ -30247,7 +30247,7 @@ defineI18nPage(I18N["zh-TW"], "skills", () => ({ // https://skills.github.com/
                 "If you are building a course for your own organization, you can add your own analytics or learning management system integration as part of the Actions workflows.": "如果您正在為自己的組織構建課程，您可以新增自己的分析或學習管理系統整合，作為 Actions 工作流程的一部分。",
             "Sharing your course": "分享您的課程",
                 "Your course only matters if potential learners know about it. Where can you link to your course? If public, is social media an option?": "只有當潛在學員知道您的課程時，您的課程才有意義。在哪裡可以連結到您的課程？如果是公開的，是否可以選擇社交媒體？",
-                "Make sure your course includes keywords and text that someone would search for in Google and other search engines.": "確保您的課程中包含有人會在 Google 和其他搜尋引擎中搜索的關鍵字和文本。",
+                "Make sure your course includes keywords and text that someone would search for in Google and other search engines.": "確保您的課程中包含有人會在 Google 和其他搜尋引擎中搜尋的關鍵字和文字。",
     },
     "regexp": [
     ],
@@ -30351,11 +30351,11 @@ defineI18nPage(I18N["zh-TW"], "repo-actions-merics-public", () => ({ // 儲存�
                     "Select items": "請選擇專案",
                     "Filter values": "篩選值",
                     "Enter a number": "鍵入數字",
-                    "Enter search text": "鍵入任意文本",
+                    "Enter search text": "鍵入任意文字",
                         "Me": "我",
                         "Signed-in user": "已登入使用者",
                 "Add a filter": "新增",
-                    "Text": "文本",
+                    "Text": "文字",
                 "Apply": "應用",
 
         // 關閉彈窗
@@ -30366,7 +30366,7 @@ defineI18nPage(I18N["zh-TW"], "repo-actions-merics-public", () => ({ // 儲存�
 
         // 篩選器報錯視窗
             "Empty value for": "空值：",
-            "Text will be ignored since log searching is not yet available:": "由於尚未提供記錄搜尋功能，文本將被忽略：",
+            "Text will be ignored since log searching is not yet available:": "由於尚未提供記錄搜尋功能，文字將被忽略：",
 
         // 工作流程相關
             "Workflows": "工作流程",
@@ -30497,7 +30497,7 @@ defineI18nPage(I18N["zh-TW"], "copilot", () => ({
                 "Reload the page": "過載頁面。",
                 "to try again.": " ",
         // 高階請求數已用完
-            "You have reached your monthly limit for premium requests. Enable additional requests or switch to the default model. Limit resets on.": "您已達到本月高階請求的額度上限。請啟用額外請求或切換到預設模型。額度將重置。",
+            "You have reached your monthly limit for premium requests. Enable additional requests or switch to the default model. Limit resets on.": "您已達到本月高階請求的額度上限。請啟用額外請求或切換到預設模型。額度將重設。",
             "You have used 80% of your premium responses this month. Enable additional requests to get more usage after the limit is reached.": "您本月已使用 80% 的高階請求。達到限制後啟用額外請求以獲得更多使用量。",
         // 左側邊欄
             "New conversation": "新聊天",
@@ -30583,8 +30583,8 @@ defineI18nPage(I18N["zh-TW"], "copilot", () => ({
         // 右側
             "Share conversation": "分享對話",
                 "Anyone with the link can view this conversation": "持有連結者可見",
-                "When shared, this conversation and future messages will be visible to anyone with the link. If private repository content is included, repository access is required to view.": "分享後，該對話及後續訊息將對所有擁有連結的人可見。如果包含私有儲存庫內容，則需具有儲存庫訪問許可權才能檢視。",
-                "This conversation may contain private content. Viewers must have access to all referenced content.": "這段對話可能包含私人內容。檢視者必須擁有對所有引用內容的訪問許可權。",
+                "When shared, this conversation and future messages will be visible to anyone with the link. If private repository content is included, repository access is required to view.": "分享後，該對話及後續訊息將對所有擁有連結的人可見。如果包含私人儲存庫內容，則需具有儲存庫存取權限才能檢視。",
+                "This conversation may contain private content. Viewers must have access to all referenced content.": "這段對話可能包含私人內容。檢視者必須擁有對所有引用內容的存取權限。",
                 "Create link": "建立連結",
                 "Copy link": "複製連結",
                 "Delete shared link": "刪除分享連結",
@@ -30599,7 +30599,7 @@ defineI18nPage(I18N["zh-TW"], "copilot", () => ({
                         "Update shared conversation to include most recent messages": "更新分享連結以包含最新資訊",
                         "This shared link is up to date": "分享連結是最新的",
                     "Delete link": "刪除",
-                        "Delete shared link and remove access for all users": "刪除分享連結並移除所有使用者的訪問許可權",
+                        "Delete shared link and remove access for all users": "刪除分享連結並移除所有使用者的存取權限",
                 "Copy link": "複製連結",
 
             // 分享
@@ -30608,10 +30608,10 @@ defineI18nPage(I18N["zh-TW"], "copilot", () => ({
             "This conversation is visible to anyone with the link": "此對話對任何擁有連結的人可見",
             "Shared": "已分享",
             "Conversation shared": "對話已分享",
-                "This conversation and future messages are visible to anyone with the link. If private repository content is included, repository access is required to view.": "此對話及未來的訊息對任何擁有連結的人都是可見的。如果包含私有儲存庫內容，則需要儲存庫訪問許可權才能檢視。",
-                "Only users with access to referenced private content can view this conversation.": "只有有權訪問相關私人內容的使用者才能檢視此對話。",
-                "This conversation is private and only visible to you. Share it to make it accessible to others with the link.": "此對話為私密對話，僅您自己可見。通過分享連結，其他人才能訪問此對話。",
-                "This conversation is now shared. Anyone with the link can view it. Keep in mind that it is live and publicly accessible.": "此對話已共享。任何擁有該連結的人均可檢視此對話。請注意，該對話為即時且公開可訪問的內容。",
+                "This conversation and future messages are visible to anyone with the link. If private repository content is included, repository access is required to view.": "此對話及未來的訊息對任何擁有連結的人都是可見的。如果包含私人儲存庫內容，則需要儲存庫存取權限才能檢視。",
+                "Only users with access to referenced private content can view this conversation.": "只有有權存取相關私人內容的使用者才能檢視此對話。",
+                "This conversation is private and only visible to you. Share it to make it accessible to others with the link.": "此對話為私密對話，僅您自己可見。通過分享連結，其他人才能存取此對話。",
+                "This conversation is now shared. Anyone with the link can view it. Keep in mind that it is live and publicly accessible.": "此對話已共享。任何擁有該連結的人均可檢視此對話。請注意，該對話為即時且公開可存取的內容。",
                 "Conversation link will appear here after sharing": "對話連結將在分享後出現",
                 "Only visible to you": "私密",
                 "Visible to anyone with the link": "擁有連結者可見",
@@ -30633,9 +30633,9 @@ defineI18nPage(I18N["zh-TW"], "copilot", () => ({
                 "Conversation": "對話",
                 "Prompt": "提示詞",
                     "System prompt": "系統提示詞",
-                        // 完整句子：GitHub Copilot 的系統提示是一系列指令，用於指導大語言模型（LLM）根據使用者輸入提供增強的功能並最佳化輸出質量。
+                        // 完整句子：GitHub Copilot 的系統提示是一系列指令，用於指導大語言模型（LLM）根據使用者輸入提供增強的功能並最佳化輸出品質。
                         "The system prompt for": " ",
-                        "is a set of instructions that guides the LLM to provide enhanced functionality and output quality based on user input.": "的系統提示詞是一系列指令，用於指導大語言模型（LLM）根據使用者輸入提供增強的功能並最佳化輸出質量。",
+                        "is a set of instructions that guides the LLM to provide enhanced functionality and output quality based on user input.": "的系統提示詞是一系列指令，用於指導大語言模型（LLM）根據使用者輸入提供增強的功能並最佳化輸出品質。",
             "Feedback and settings": "意見回饋和設定",
                 // 意見回饋
                     "Rate your experience": "意見回饋",
@@ -30681,7 +30681,7 @@ defineI18nPage(I18N["zh-TW"], "copilot", () => ({
                   "to move to the next interactive element on the page.": "鍵移動到頁面上的下一個互動元素。",
         // 聊天視窗
         "Install Copilot in your favorite code editor": "安裝 Copilot 到您的程式碼編輯器",
-            "Access denied": "拒絕訪問",
+            "Access denied": "拒絕存取",
                 "Single sign-on to view this chat.": "單點登入以檢視此聊天",
             "Copilot is available for a multitude of editors to fit your needs": "Copilot 可用於多種編輯器，以滿足您的需求",
             "Dismiss banner": "關閉",
@@ -30758,7 +30758,7 @@ defineI18nPage(I18N["zh-TW"], "copilot", () => ({
 
         // 漏洞相關
             "Path Injection": "路徑注入",
-                "Unvalidated input in path value creation risks unintended file/directory access": "建立路徑值時輸入的無效資訊可能會導致意外檔案/目錄訪問",
+                "Unvalidated input in path value creation risks unintended file/directory access": "建立路徑值時輸入的無效資訊可能會導致意外檔案/目錄存取",
 
         "You’ve edited": "您已編輯",
             "Undo": "撤銷",
@@ -30774,7 +30774,7 @@ defineI18nPage(I18N["zh-TW"], "copilot", () => ({
         "Search spaces": "搜尋空間",
 
         "Set context once. Chat again and again": "一次設定上下文，反覆聊天。",
-            "Create and share a custom Copilot experience using a collection of GitHub repositories, files, and other content.": "使用一組 GitHub 儲存庫、檔案和其他內容建立並分享定製的 Copilot 體驗。",
+            "Create and share a custom Copilot experience using a collection of GitHub repositories, files, and other content.": "使用一組 GitHub 儲存庫、檔案和其他內容建立並分享自訂的 Copilot 體驗。",
             "Spaces lets you create shared research environments where you and your team can collaborate, explore topics, and exchange insights—all powered by AI-driven search and summarization.": "空間讓您建立共享的研究環境，您和您的團隊可以在其中協作、探索主題和交流見解——所有這些都得益於 AI 驅動的搜尋和摘要。",
 
         "Yours": "我的",
@@ -30827,7 +30827,7 @@ defineI18nPage(I18N["zh-TW"], "copilot", () => ({
                 "Changes how Copilot responds on specific questions or tasks.": "更改 Copilot 對特定問題或任務的回應方式。",
 
             "Attachments": "附件",
-                "Add text, code files, or GitHub data to set a permanent context": "新增文本、程式碼檔案或 GitHub 資料，以設定永久上下文",
+                "Add text, code files, or GitHub data to set a permanent context": "新增文字、程式碼檔案或 GitHub 資料，以設定永久上下文",
                 "You've exceeded the size limit for this space. Remove some references to continue.": "您已超出此空間的大小限制。請移除一些引用以繼續操作。",
 
                 // 新增選單
@@ -30839,7 +30839,7 @@ defineI18nPage(I18N["zh-TW"], "copilot", () => ({
                         "files can be added at a time.": "個檔案。",
                         "One or more files can't be submitted:": "一個或多個檔案不能提交：",
                         ". Only supported file types are allowed.": "。只允許支援的檔案型別。",
-                    "Add a text file": "文本檔案",
+                    "Add a text file": "文字檔案",
                         // 名稱
                             "Give the file a title": "檔案標題",
                         "Content": "內容",
@@ -30855,7 +30855,7 @@ defineI18nPage(I18N["zh-TW"], "copilot", () => ({
             "Ask anything": "詢問任何事",
 
             "Start your first conversation using the field above": "用上面的輸入框開始您的第一次對話",
-            "Start your first conversation using the input above": "輸入文本開始您的第一次對話",
+            "Start your first conversation using the input above": "輸入文字開始您的第一次對話",
 
             // 右側
                 "Owned by": "所有者",
@@ -30864,7 +30864,7 @@ defineI18nPage(I18N["zh-TW"], "copilot", () => ({
 
         // AI 代理 https://github.com/copilot/agents
             "Do more with Copilot": "讓 Copilot 助您完成更多工作",
-            "Make Copilot a full development partner in your GitHub workflow. Upgrade to unlock more powerful tools, skills, and MCP on the web and on mobile, plus more credits to use wherever you work.": "讓 Copilot 成為您 GitHub 工作流程中的全方位開發夥伴。升級後，可在網頁和移動端使用更強大的工具、技能和 MCP，並獲得更多可隨處使用的額度。",
+            "Make Copilot a full development partner in your GitHub workflow. Upgrade to unlock more powerful tools, skills, and MCP on the web and on mobile, plus more credits to use wherever you work.": "讓 Copilot 成為您 GitHub 工作流程中的全方位開發夥伴。升級後，可在網頁和行動裝置使用更強大的工具、技能和 MCP，並獲得更多可隨處使用的額度。",
             "Upgrade to Copilot Pro": "升級到 Copilot Pro",
             "Copilot coding agent now uses fewer premium requests!": "Copilot 程式設計AI 代理現在使用更少的高階請求！",
                 "From now on, each session uses just one premium request.": "從現在起，每個會話只會使用一次高階請求。",
@@ -30973,7 +30973,7 @@ defineI18nPage(I18N["zh-TW"], "copilot", () => ({
         [/(\d+) vulnerability detected/, "檢測到 $1 個漏洞"],
         [/Retry with (.+)/, "使用 $1 重試"],
         // 啟用模型
-        [/Enable access to the latest (.+) model from ([^ ]+)./, "允許訪問 $2 最新的 $1 模型。"],
+        [/Enable access to the latest (.+) model from ([^ ]+)./, "允許存取 $2 最新的 $1 模型。"],
         [/Enable (.+)/, "啟用 $1"],
         [/Learn more about how GitHub Copilot serves (.+)/, "瞭解更多關於 GitHub Copilot 如何為 $1 提供服務"],
         // 管理分享
@@ -31014,14 +31014,14 @@ defineI18nPage(I18N["zh-TW"], "github-copilot/code-review-waitlist", () => ({
         "Copilot-powered code reviews waitlist": "Copilot 驅動的程式碼審查候補名單",
 
         "Join the waitlist for Copilot-powered code reviews": "加入 Copilot 驅動的程式碼審查候補名單",
-            "Get fast AI-powered code feedback in pull requests on GitHub.com and in Visual Studio Code. Jump from your pull request to Copilot Workspace to refine, validate and land suggestions.": "在 GitHub.com 和 Visual Studio Code 的提取要求中獲取由 AI 驅動的快速程式碼意見回饋。您可以直接從提取要求跳轉至 Copilot 工作區，對建議進行最佳化、驗證並最終落實。",
+            "Get fast AI-powered code feedback in pull requests on GitHub.com and in Visual Studio Code. Jump from your pull request to Copilot Workspace to refine, validate and land suggestions.": "在 GitHub.com 和 Visual Studio Code 的提取要求中獲取由 AI 驅動的快速程式碼意見回饋。您可以直接從提取要求前往 Copilot 工作區，對建議進行最佳化、驗證並最終落實。",
 
         "Join the waitlist": "加入等候名單",
             "By signing up for the waitlist you agree to": "註冊加入候補名單即表示您同意",
             "the pre-release terms": "預發行條款",
-            ". Signing up does not guarantee access. You will receive an email once you are accepted into the preview.": "。註冊並不保證您一定能獲得訪問許可權。如果您被納入預覽計劃，我們將通過電子郵件通知您。",
+            ". Signing up does not guarantee access. You will receive an email once you are accepted into the preview.": "。註冊並不保證您一定能獲得存取權限。如果您被納入預覽計劃，我們將通過電子郵件通知您。",
 
-        "Admission to the preview of Copilot-powered code reviews is limited. You will receive an email if you are granted access.": "使用 Copilot 驅動的程式碼審查的預覽體驗名額有限。如果授予您訪問許可權，您將收到一封電子郵件通知。",
+        "Admission to the preview of Copilot-powered code reviews is limited. You will receive an email if you are granted access.": "使用 Copilot 驅動的程式碼審查的預覽體驗名額有限。如果授予您存取權限，您將收到一封電子郵件通知。",
     },
     "regexp":[
         [/Thank you! ([^ ]+) is now on the waitlist/, "感謝！$1 已加入候補名單"],
@@ -31037,7 +31037,7 @@ defineI18nPage(I18N["zh-TW"], "spark", () => ({
 
             "Transform ideas into full-stack intelligent apps in a snap. Publish with a click.": "將想法轉化為全棧智慧應用，一鍵釋出。",
             "Spark is currently only available to Copilot Pro+ and Enterprise users.": "Spark 目前僅適用於 Copilot Pro+ 和企業版使用者。",
-                "Upgrade now to access Spark": "立即升級以訪問 Spark",
+                "Upgrade now to access Spark": "立即升級以存取 Spark",
 
             "Create web apps with React and TypeScript to prototype ideas, build tools, and more": "使用 React 和 TypeScript 建立 Web 應用，原型化想法，構建工具等",
                 "Submit prompt": "提交提示詞",
@@ -31088,8 +31088,8 @@ defineI18nPage(I18N["zh-TW"], "spark", () => ({
                 "Action loading": "操作載入中",
                 "Select element to edit": "選擇要編輯的元素",
                 "Refresh preview": "重新整理預覽",
-                "Show mobile view": "顯示移動端檢視",
-                "Exit mobile view": "退出移動端檢視",
+                "Show mobile view": "顯示行動裝置檢視",
+                "Exit mobile view": "退出行動裝置檢視",
                 "Publish": "釋出",
                 "Preview mode": "預覽模式",
                 "Code mode": "程式碼模式",
@@ -31257,7 +31257,7 @@ defineI18nPage(I18N["zh-TW"], "education", () => ({ // 教育頁面，申請學�
                 "Access free GitHub Education benefits": "獲取免費 GitHub 教育福利",
                     "Complete the fields below to unlock tools and resources for your educational journey": "填寫以下欄位，為您的教育之旅解鎖工具和資源",
 
-                "Select your role in education": "選擇身份",
+                "Select your role in education": "選擇身分",
                     "Teacher": "教師",
                     "Student": "學生",
                     "School": "學校",
@@ -31272,24 +31272,24 @@ defineI18nPage(I18N["zh-TW"], "education", () => ({ // 教育頁面，申請學�
                             "Have a GitHub account.": "持有 GitHub 帳號。",
                             "Be at least 13 years old.": "大於 13 歲。",
                             "Be currently enrolled in a degree or diploma granting course of study from a recognized educational institution.": "目前就讀於認可教育機構的學位或文憑課程。",
-                            "Be able to provide documentation from your school which demonstrates your current student status.": "能夠提供學校出具的證明您當前學生身份的檔案。",
+                            "Be able to provide documentation from your school which demonstrates your current student status.": "能夠提供學校出具的證明您當前學生身分的檔案。",
                         "Before you begin:": "在開始之前：",
                             "Check that you are using a": "檢查您使用的是",
                                 "supported browser": "受支援的瀏覽器",
                                 ", and that location services are not blocked by your browser or platform.": "，且您的瀏覽器或平臺未阻止定位服務。",
                             "Complete your GitHub account": "在 GitHub 帳戶",
                                 "billing information": "帳單資訊",
-                                "with your full legal name as it appears on your academic affiliation documentation. (You do not have to add a payment method.)": "中填寫您的法定全名，與您的學歷證明材料上的姓名一致。(無需新增支付方式）。",
+                                "with your full legal name as it appears on your academic affiliation documentation. (You do not have to add a payment method.)": "中填寫您的法定全名，與您的學歷證明材料上的姓名一致。(無需新增付款方式）。",
                             "Verify": "驗證",
-                                "your academic email address on your GitHub account, if your school provides one.": "您的教育郵箱於 GitHub，如果您的學校提供。",
+                                "your academic email address on your GitHub account, if your school provides one.": "您的教育電子郵件信箱於 GitHub，如果您的學校提供。",
                             "Secure your GitHub account with": "保護您的 GitHub 帳戶安全，使用",
-                                "two-factor authentication": "雙重身份驗證",
+                                "two-factor authentication": "雙重身分驗證",
                                 ". (We recommend using the": "。（我們推薦使用",
                                 "app.)": "。）",
                             "Personalize": "個性化",
                                 "your public GitHub Profile with your photo, your name, your pronouns, and more.": "您的 GitHub 簡介，使用照片、姓名、代詞等。",
                             "Generate a README for your public GitHub Profile,": "為您的公共 GitHub 簡介生成 README，",
-                                "customize it with your interests": "根據您的興趣進行定製",
+                                "customize it with your interests": "根據您的興趣進行自訂",
                                 ", and publish it for the world to see.": "，然後公開。",
                         "Offer availability:": "可提供優惠：",
                             "All partner offers are subject to the partner company's terms and conditions and may not be available in all regions.": "所有合作伙伴優惠均受合作伙伴公司的條款和條件限制，可能不適用於所有地區。",
@@ -31302,9 +31302,9 @@ defineI18nPage(I18N["zh-TW"], "education", () => ({ // 教育頁面，申請學�
                             "A minimum of two characters is required to find your school.": "查詢學校至少需要兩個字元。",
                             // 視窗
                             "We require applicants of": "我們要求",
-                            "to use one of these school-issued email addresses to apply:": "的申請人使用其中一個學校釋出的電子電子郵件地址進行申請：",
+                            "to use one of these school-issued email addresses to apply:": "的申請人使用其中一個學校釋出的電子郵件地址進行申請：",
                             "add and verify your": "新增並驗證",
-                            "school-issued email address": "學校提供的電子電子郵件地址",
+                            "school-issued email address": "學校提供的電子郵件地址",
                             "in your account settings – or a contact email if you do not have one. Once your email is verified, refresh this page.": "到您的 GitHub 帳戶。一旦您的電子郵件通過驗證，請重新整理此頁面。",
                             "Add an email address": "新增電子郵件",
                             // 驗證通過
@@ -31333,7 +31333,7 @@ defineI18nPage(I18N["zh-TW"], "education", () => ({ // 教育頁面，申請學�
                                 "Have questions?": "有疑問？",
                                     "Please seek help via our": "請通過我們的",
                                     "Student Developer Pack Application FAQ": "學生開發包申請常見問題",
-                                    "or visit the": "或訪問",
+                                    "or visit the": "或存取",
                                     "GitHub Education Community.": "GitHub 教育社群。",
 
                             "pending": "待處理",
@@ -31364,8 +31364,8 @@ defineI18nPage(I18N["zh-TW"], "education", () => ({ // 教育頁面，申請學�
                         "Snap a picture of your qualifying proof of current academic status using your HD webcam or smartphone camera.": "使用高畫質攝像頭或智慧手機攝像頭拍下您當前學歷的合格證明照片。",
                         "Take a picture": "拍照",
                             "Take photo": "拍照",
-                            "Reset": "重置",
-                            "Error: Could not access your webcam": "錯誤：無法訪問您的網路攝像頭",
+                            "Reset": "重設",
+                            "Error: Could not access your webcam": "錯誤：無法存取您的網路攝像頭",
                             "camera2 1, facing front": "鏡頭2 1，前攝",
                             "camera2 0, facing back": "鏡頭2 0，後攝",
                             "Uploading…": "上傳中…",
@@ -31373,7 +31373,7 @@ defineI18nPage(I18N["zh-TW"], "education", () => ({ // 教育頁面，申請學�
                             // 未拍照直接提交
                                 "Please upload proof of your current school affiliation": "請上傳您目前所在學校的證明",
                                 "Please upload proof of your current school affiliation that is less than 1MB in size": "請上傳小於 1MB 的照片",
-                                "Binary data can't be blank": "二進位制資料不能為空",
+                                "Binary data can't be blank": "二進位資料不能為空",
 
                     "Please note, your request cannot be edited once it has been submitted, so please verify your details for accuracy before sending them to us. After clicking \"Process my application\", please wait as processing can take several seconds.": "請注意，您的申請一經提交便無法編輯，因此在傳送給我們之前，請核實您的詳細資訊是否準確。點選 “處理我的申請 ”後，請稍候，因為處理過程可能需要幾秒鐘。",
                         "Process my application": "處理申請",
@@ -31382,8 +31382,8 @@ defineI18nPage(I18N["zh-TW"], "education", () => ({ // 教育頁面，申請學�
 
                     // 上傳失敗
                         "Your application cannot be reviewed until you fix the following:": "無法審查您的申請，直到您解決以下問題：",
-                            "You must configure your browser and operating system to allow location access. You may not use a VPN. If you believe that our information about your school is incomplete or incorrect, then please select ‘My selected school has incorrect or incomplete information e.g. domains or campus location’ option when submitting a GitHub Education support ticket.": "您必須設定您的瀏覽器和作業系統以允許位置訪問。您不得使用VPN。如果您認為我們關於您學校的資料不完整或不正確，請在提交GitHub 教育支援工單時選擇“我選擇的學校資訊有誤或不完整，例如網域或校園位置”選項。",
-                            "Please use your device camera to submit your academic affiliation documents. If you’re having trouble using your device camera, please allow camera access for the application website on your browser. The steps for this will vary depending on which browser you are using. Information on browsers supported by GitHub can be found": "請使用裝置攝像頭提交您的學術關係檔案。如果您在使用裝置攝像頭時遇到困難，請在瀏覽器上允許攝像頭訪問申請網站。具體步驟視您使用的瀏覽器而定。有關 GitHub 支援的瀏覽器資訊，請點選",
+                            "You must configure your browser and operating system to allow location access. You may not use a VPN. If you believe that our information about your school is incomplete or incorrect, then please select ‘My selected school has incorrect or incomplete information e.g. domains or campus location’ option when submitting a GitHub Education support ticket.": "您必須設定您的瀏覽器和作業系統以允許位置存取。您不得使用VPN。如果您認為我們關於您學校的資料不完整或不正確，請在提交GitHub 教育支援工單時選擇“我選擇的學校資訊有誤或不完整，例如網域或校園位置”選項。",
+                            "Please use your device camera to submit your academic affiliation documents. If you’re having trouble using your device camera, please allow camera access for the application website on your browser. The steps for this will vary depending on which browser you are using. Information on browsers supported by GitHub can be found": "請使用裝置攝像頭提交您的學術關係檔案。如果您在使用裝置攝像頭時遇到困難，請在瀏覽器上允許攝像頭存取申請網站。具體步驟視您使用的瀏覽器而定。有關 GitHub 支援的瀏覽器資訊，請點選",
                                 "here": "此處",
                                 ". You may also try applying from a different computer or mobile device.": "。您也可以嘗試換一臺電腦或移動裝置申請。",
                             "Please ensure that your academic affiliation document contains your last name exactly as it appears in your": "請確保您的學籍檔案中的姓氏與",
@@ -31420,7 +31420,7 @@ defineI18nPage(I18N["zh-TW"], "education", () => ({ // 教育頁面，申請學�
                 "Question 2 of 2": "問題 2/2",
                     "Which topics are of interest to you? Select all that apply.": "您對哪些主題感興趣？請選擇所有適用選項。",
                         "GitHub features and products": "GitHub 功能和產品",
-                        "Building a professional identity on GitHub": "在 GitHub 上打造專業身份",
+                        "Building a professional identity on GitHub": "在 GitHub 上打造專業身分",
                         "Understanding emerging technologies in a particular field of interest (web development, gaming, design, data, engineering, robotics, etc.)": "瞭解特定興趣領域（網路開發、遊戲、設計、資料、工程、機器人技術等）的新興技術",
                         "Finding people, projects, and communities to connect with": "尋找可以聯絡的人、專案和社群",
                         "Speaking at a conference": "在會議上發言",
@@ -31488,7 +31488,7 @@ defineI18nPage(I18N["zh-TW"], "education", () => ({ // 教育頁面，申請學�
 
                     // 看板
                     "Enabling Copilot": "啟用 Copilot",
-                        "To ensure your free Copilot benefit is enabled, redeem by going to this link.": "要確保您的免費 Copilot 優惠已啟用，請訪問此連結進行兌換。",
+                        "To ensure your free Copilot benefit is enabled, redeem by going to this link.": "要確保您的免費 Copilot 優惠已啟用，請存取此連結進行兌換。",
 
                     "Updates in Learn New Skills": "學習新技能的更新內容",
                         "No new updates": "無更新",
@@ -31514,8 +31514,8 @@ defineI18nPage(I18N["zh-TW"], "education", () => ({ // 教育頁面，申請學�
                     "Campus Expert": "校園專家",
                         "Campus Experts are student leaders that strive to build diverse and inclusive technical communities.": "校園專家是學生領袖，他們努力建設多元化和包容性的技術社群。",
 
-                        "Follow your Expert": "關注專家",
-                        "Follow student leaders trained by GitHub to get help with hackathons & events": "關注由 GitHub 培訓的學生領袖，在駭客馬拉松和活動中獲得幫助",
+                        "Follow your Expert": "追蹤專家",
+                        "Follow student leaders trained by GitHub to get help with hackathons & events": "追蹤由 GitHub 培訓的學生領袖，在駭客馬拉松和活動中獲得幫助",
 
                     "Education blog": "教育部落格",
                         "View more": "檢視更多",
@@ -31641,7 +31641,7 @@ defineI18nPage(I18N["zh-TW"], "repository/agents", () => ({
                 "Working": "工作中",
                 "Queued": "排隊中",
                 "Idle": "空閒",
-                "Needs attention": "需要關注",
+                "Needs attention": "需要追蹤",
                 "Failed": "失敗",
                 "Done": "已完成",
                 "Cancelled": "已取消",
@@ -31651,7 +31651,7 @@ defineI18nPage(I18N["zh-TW"], "repository/agents", () => ({
             "Active": "進行中",
             "Completed": "已完成",
             "Let Copilot work on tasks for you in the background.": "讓 Copilot 在後臺為您處理任務。",
-            "Your code review sessions are available from the pull request timeline. Enable Copilot cloud agent to assign tasks, track progress, and review changes — all from this page.": "您的程式碼審查任務可從提取要求時間線訪問。啟用 Copilot 雲端AI 代理後，即可在此頁面分配任務、跟蹤進度並審查更改。",
+            "Your code review sessions are available from the pull request timeline. Enable Copilot cloud agent to assign tasks, track progress, and review changes — all from this page.": "您的程式碼審查任務可從提取要求時間線存取。啟用 Copilot 雲端AI 代理後，即可在此頁面分配任務、跟蹤進度並審查更改。",
 
         "Customize environment": "自訂環境",
         "Configure": "設定",

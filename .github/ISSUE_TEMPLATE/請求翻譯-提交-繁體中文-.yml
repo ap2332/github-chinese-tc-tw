@@ -10,7 +10,7 @@ body:
   attributes:
     value: |
       感謝您幫忙找出未翻譯的介面文字。
-      提交前請先搜尋[既有議題](https://github.com/maboloshi/github-chinese/issues?q=is%3Aissue)，避免重複提交。
+      回報前請先搜尋[既有議題](https://github.com/ap2332/github-chinese-tc-tw/issues?q=is%3Aissue)，避免重複回報。
 - type: textarea
   id: page-url
   attributes:
@@ -23,7 +23,7 @@ body:
   id: untranslated-text
   attributes:
     label: 未翻譯的文字
-    description: 請逐條列出仍然是英文的文字，一行一條，並註明它出現的位置（頁面標題、按鈕、選單、懸浮提示等）。
+    description: 請列出尚未翻譯的英文文字，每行一項，並註明出現的位置（例如頁面標題、按鈕、選單或滑鼠停留時顯示的提示）。
     placeholder: |
       Settings（頁面標題）
       Emails（左側選單）
@@ -41,16 +41,16 @@ body:
   id: evidence
   attributes:
     label: 附件
-    description: 請提供相關截圖（強烈建議，便於快速定位）。
+    description: 若方便，請附上相關截圖，協助我們找到這段文字。
   validations:
     required: false
 - type: dropdown
   id: install-method
   attributes:
     label: 使用方式
-    description: 請選擇你使用本插件的方式。
+    description: 請選擇您使用的安裝方式。
     options:
-      - 使用者腳本（篡改猴 Tampermonkey 等）
+      - 使用者腳本（Tampermonkey 等）
       - 瀏覽器擴充功能
       - 其他
   validations:
@@ -58,8 +58,8 @@ body:
 - type: input
   id: plugin-version
   attributes:
-    label: 插件版本
-    description: 請填入插件版本，見原始碼或設定頁中 `@version` 的值。
-    placeholder: "1.9.3"
+    label: 腳本版本
+    description: 請填入原始碼中的 `@version`，或查看腳本管理器顯示的版本。
+    placeholder: "1.10.1"
   validations:
     required: true
