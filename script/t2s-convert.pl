@@ -44,7 +44,7 @@ sub load_rules {
         or die "[ERROR] 无法打开规则文件 '$rule_file': $!\n";
 
     while (<$fh>) {
-        chomp;
+        s/\r?\n\z//;
         next if /^\s*#/ || /^\s*$/;  # 跳过注释和空行
 
         # 解析规则行（支持2+空格对齐和REGEX:标记）

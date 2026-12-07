@@ -1,10 +1,10 @@
 // ==UserScript==
-// @name         GitHub 中文化插件（繁體版）
-// @namespace    https://github.com/maboloshi/github-chinese
-// @description  中文化 GitHub 界面的部分菜單及內容。原作者為樓教主(http://www.52cik.com/)。
+// @name         GitHub 繁體中文（台灣）
+// @namespace    https://github.com/ap2332/github-chinese-tc-tw
+// @description  將 GitHub 部分介面翻譯成台灣繁體中文。
 // @copyright    2021, 沙漠之子 (https://maboloshi.github.io/Blog)
 // @icon         https://github.githubassets.com/pinned-octocat.svg
-// @version      1.9.4.6-2026-11-29
+// @version      1.10.0
 // @author       沙漠之子
 // @license      GPL-3.0
 // @match        https://github.com/*
@@ -12,7 +12,7 @@
 // @match        https://gist.github.com/*
 // @match        https://education.github.com/*
 // @match        https://www.githubstatus.com/*
-// @require      https://raw.githubusercontent.com/maboloshi/github-chinese/gh-pages/locals_zh-TW.js?v1.9.4.6-2026-11-29
+// @require      https://raw.githubusercontent.com/ap2332/github-chinese-tc-tw/gh-pages/locals_zh-TW.js?v1.10.0
 // @run-at       document-start
 // @grant        GM_addStyle
 // @grant        GM_xmlhttpRequest
@@ -22,17 +22,20 @@
 // @grant        GM_unregisterMenuCommand
 // @grant        GM_notification
 // @connect      fanyi.iflyrec.com
-// @supportURL   https://github.com/maboloshi/github-chinese/issues
+// @homepageURL  https://github.com/ap2332/github-chinese-tc-tw
+// @supportURL   https://github.com/ap2332/github-chinese-tc-tw/issues
+// @updateURL    https://raw.githubusercontent.com/ap2332/github-chinese-tc-tw/gh-pages/main_zh-TW.user.js
+// @downloadURL  https://raw.githubusercontent.com/ap2332/github-chinese-tc-tw/gh-pages/main_zh-TW.user.js
 // ==/UserScript==
 
 (function (window, document, undefined) {
     'use strict';
 
-    /* =========================== 全局配置常量 =========================== */
+    /* =========================== 全局設定常量 =========================== */
     const CONFIG = {
-        LANG: 'zh-TW', // 默認語言
-        DEV: false, // 默認不開啟開發者模式
-        PAGE_MAP: { // 站點域名 -> 類型映射
+        LANG: 'zh-TW', // 預設語言
+        DEV: false, // 預設不開啟開發者模式
+        PAGE_MAP: { // 站點網域 -> 類型映射
             'gist.github.com': 'gist',
             'www.githubstatus.com': 'status',
             'skills.github.com': 'skills',
@@ -41,20 +44,20 @@
         SPECIAL_SITES: ['gist', 'status', 'skills', 'education'], // 特殊站點類型
         DESC_SELECTORS: { // 簡介元素的CSS選擇器
             repository: [
-                // 登錄態是獨立的 React 組件，類名形如 SidebarAbout-module_xxxx_description，
-                // 不含未登錄態的 description__（#811）
-                'p[class*="SidebarAbout-module_"][class*="_description"]', // 登錄態 React UI（issue #811）
-                '[class*="borderGrid__"] p[class*="description__"]', // 未登錄/桌面 About 側欄
+                // 登入態是獨立的 React 組件，類名形如 SidebarAbout-module_xxxx_description，
+                // 不含未登入態的 description__（#811）
+                'p[class*="SidebarAbout-module_"][class*="_description"]', // 登入態 React UI（issue #811）
+                '[class*="borderGrid__"] p[class*="description__"]', // 未登入/桌面 About 側欄
             ].join(", "),
             gist: ".gist-content [itemprop='about']"
         },
-        OBSERVER_CONFIG: { // MutationObserver配置
+        OBSERVER_CONFIG: { // MutationObserver設定
             childList: true,
             subtree: true,
             characterData: true,
             attributeFilter: ['value', 'placeholder', 'aria-label', 'data-confirm']
         },
-        TRANS_ENGINES: { // 翻譯引擎配置
+        TRANS_ENGINES: { // 翻譯引擎設定
             iflyrec: {
                 name: '訊飛聽見',
                 url: 'https://fanyi.iflyrec.com/text-translate',
@@ -81,7 +84,7 @@
                 --ghc-border-color: #e1e4e8;
                 --ghc-button-bg: #f6f8fa;
             }
-            /* 淺色主題樣式（默認） */
+            /* 淺色主題樣式（預設） */
             .translate-button {
                 color: var(--ghc-primary-color);
                 font-size: small;
@@ -128,15 +131,15 @@
         },
 
         // 當前運行時狀態
-        pageConfig: null,        // 當前頁面配置（null 表示無有效頁面）
+        pageConfig: null,        // 當前頁面設定（null 表示無有效頁面）
         currentURL: window.location.href, // 當前頁面URL
         transEngine: 'iflyrec',  // 當前翻譯引擎
         mutationObserver: null,  // DOM變化觀察器
         observedBody: null,      // 當前觀察的頁面主體
         visitAction: null,       // 當前 Turbo 訪問動作：advance / replace / restore
         idleSweep: null,         // 恢復訪問時的空閒補掃句柄
-        urlChangeHandler: null,  // 存儲URL變化處理器
-        dynamicMenus: {},        // 動態菜單ID記錄
+        urlChangeHandler: null,  // 儲存URL變化處理器
+        dynamicMenus: {},        // 動態選單ID記錄
         pendingMutations: [],    // 一幀內攢下的 mutation 記錄
         mutationFlush: null,     // 已排期的批次處理句柄
         descHost: null,          // 當前描述元素，用於判斷它是否被 React 替換
@@ -147,12 +150,12 @@
     /* =========================== 安全檢查 =========================== */
 
     /**
-     * 檢查詞庫文件是否加載 — 未加載則拋出錯誤阻止繼續執行
+     * 檢查詞庫文件是否載入 — 未載入則拋出錯誤阻止繼續執行
      */
     function checkI18NLoaded() {
         if (typeof I18N === 'undefined') {
-            alert('GitHub 漢化插件：詞庫文件 locals.js 未加載，腳本無法運行！');
-            throw new Error('[GitHub 中文化插件] 詞庫文件 locals.js 未加載');
+            alert('GitHub 繁體中文（台灣）：無法載入繁中詞庫。');
+            throw new Error('[GitHub 繁體中文（台灣）] 無法載入繁中詞庫 locals_zh-TW.js');
         }
     }
 
@@ -167,7 +170,7 @@
             try {
                 return fn.apply(this, args);
             } catch (e) {
-                console.error(`[GitHub 中文化插件] ${label} 出錯:`, e);
+                console.error(`[GitHub 繁體中文（台灣）] ${label} 出錯:`, e);
             }
         };
     }
@@ -188,12 +191,12 @@
      * 初始化並保護中文語言環境
      */
     function initLangEnv() {
-        // 設置初始語言
+        // 設定初始語言
         document.documentElement.lang = CONFIG.LANG;
 
         // 監視語言屬性變化，防止被改回英文
         const langObserver = new MutationObserver(() => {
-            // 如果檢測到語言被改回英文，重新設置
+            // 如果檢測到語言被改回英文，重新設定
             if (document.documentElement.lang === "en") {
                 document.documentElement.lang = CONFIG.LANG;
             }
@@ -209,7 +212,7 @@
     }
 
     /**
-     * 設置初始翻譯
+     * 設定初始翻譯
      *
      * 即使 @run-at document-start，Tampermonkey 注入腳本也可能晚於 DOMContentLoaded
      *（擴展冷啟動、bfcache 恢復等場景）。因此不能假設註冊監聽器時事件尚未觸發：
@@ -224,11 +227,11 @@
                 safe(traverseNode, '首次遍歷')(document.body);
                 safe(mountDescButton, '描述按鈕')(true);
             }
-            setupMutationObserver(); // 設置DOM變化觀察器
+            setupMutationObserver(); // 設定DOM變化觀察器
         }
 
         if (document.readyState === 'interactive' || document.readyState === 'complete') {
-            // 文檔已就緒，直接執行
+            // 文件已就緒，直接執行
             doInitTrans();
         } else {
             // 等待 DOMContentLoaded
@@ -238,7 +241,7 @@
 
     /* =========================== URL 變化監聽 =========================== */
     /**
-     * 設置URL變化監聽器
+     * 設定URL變化監聽器
      * Tampermonkey 環境使用 onurlchange 事件，其他環境回退到 MutationObserver URL 檢測
      */
     function setupUrlChangeListener() {
@@ -252,9 +255,9 @@
             }, 0);
         }
 
-        // 只處理同文檔歷史（Turbo/SPA 的 pushState 回退）。
-        // bfcache 的跨文檔恢復不觸發 popstate，而且 DOM 與觀察器都原樣還原，
-        // 緩存裡的文字已經是譯文——不需要也不應該再全量重翻，故不監聽 pageshow。
+        // 只處理同文件歷史（Turbo/SPA 的 pushState 回退）。
+        // bfcache 的跨文件恢復不觸發 popstate，而且 DOM 與觀察器都原樣還原，
+        // 快取裡的文字已經是譯文——不需要也不應該再全量重翻，故不監聽 pageshow。
         window.addEventListener('popstate', scheduleHistoryRefresh);
 
         // Tampermonkey 環境下 window.onurlchange 為 null（支持），其他環境為 undefined
@@ -281,7 +284,7 @@
         const sameRoute = currentURL.split('#')[0] === State.currentURL.split('#')[0];
 
         // 同一路由且 body 未更換（含 bfcache 原樣恢復）：譯文與觀察器都還在，直接返回。
-        // 判斷依據不是「有沒有緩存」，而是 body 是否還是我們觀察的那一個：
+        // 判斷依據不是「有沒有快取」，而是 body 是否還是我們觀察的那一個：
         // Turbo 的快照恢復會替換 body（cloneNode 丟棄監聽器），那種才需要重新遍歷與掛載。
         if (sameRoute && document.body === State.observedBody) {
             State.currentURL = currentURL;
@@ -293,16 +296,16 @@
 
     /* =========================== Turbo 事件 =========================== */
     /**
-     * 設置Turbo框架事件監聽
+     * 設定Turbo框架事件監聽
      * 處理GitHub的Turbolinks頁面切換
      */
     function setupTurboEvents() {
-        // Turbo 的訪問動作：advance（點鏈接）/ replace / restore（前進後退）
+        // Turbo 的訪問動作：advance（點連結）/ replace / restore（前進後退）
         document.addEventListener('turbo:visit', event => {
             State.visitAction = event.detail?.action || null;
         });
 
-        // 新 body 還沒插入文檔時就把觀察器掛上去：
+        // 新 body 還沒插入文件時就把觀察器掛上去：
         // React 水合把譯文寫回英文的那批變更，從第一幀就被接住
         document.addEventListener('turbo:before-render', event => {
             const newBody = event.detail?.newBody;
@@ -317,7 +320,7 @@
     }
 
     /**
-     * 恢復訪問不必同步全量遍歷：緩存快照裡已經是譯文，
+     * 恢復訪問不必同步全量遍歷：快取快照裡已經是譯文，
      * 水合回寫的英文由預掛的觀察器接住；再安排一次空閒補掃，
      * 兜住「離開時還沒翻完」的快照，同時不阻塞渲染。
      */
@@ -325,7 +328,7 @@
         if (State.idleSweep !== null) return;
         const run = () => {
             State.idleSweep = null;
-            // 等空閒期間又換頁了：新導航已經負責過，別再掃一遍
+            // 等空閒期間又換頁了：新導覽已經負責過，別再掃一遍
             if (State.observedBody !== document.body) return;
             safe(traverseNode, '恢復補掃')(document.body);
         };
@@ -341,7 +344,7 @@
      *
      * 不監控每個突變：描述節點還在、且按鈕仍是它的下一個兄弟節點時，只做兩次
      * isConnected / nextElementSibling 判斷；只有 React 換掉描述（或把按鈕挪走）才重新查詢。
-     * @param {boolean} force - 載入 / 導航後強制核對一次，防止同一 body 內換了描述節點
+     * @param {boolean} force - 載入 / 導覽後強制核對一次，防止同一 body 內換了描述節點
      */
     function mountDescButton(force = false) {
         if (!State.featureSet.enable_transDesc) return;
@@ -359,15 +362,15 @@
     }
 
     /**
-     * 處理Turbo頁面加載事件
-     * 在新頁面加載後執行必要的翻譯
+     * 處理Turbo頁面載入事件
+     * 在新頁面載入後執行必要的翻譯
      */
     function handleTurboLoad() {
         if (!document.body) return;
 
         State.currentURL = window.location.href;
         const restoring = State.visitAction === 'restore';
-        updatePageConfig('頁面導航');
+        updatePageConfig('頁面導覽');
 
         // before-render 已經掛好的觀察器直接沿用；否則在這裡兜底
         const preAttached = State.observedBody === document.body && !!State.mutationObserver;
@@ -379,7 +382,7 @@
             if (restoring && preAttached) {
                 scheduleIdleTraversal();
             } else {
-                safe(traverseNode, '導航遍歷')(document.body);
+                safe(traverseNode, '導覽遍歷')(document.body);
             }
         }
 
@@ -387,16 +390,16 @@
 
         safe(transTitle, '標題翻譯')(); // 翻譯頁面標題
         safe(transBySelector, '選擇器翻譯')(); // 通過選擇器翻譯特定元素
-        safe(mountDescButton, '描述翻譯')(true); // 翻譯頁面描述（載入/導航時強制核對一次）
+        safe(mountDescButton, '描述翻譯')(true); // 翻譯頁面描述（載入/導覽時強制核對一次）
     }
 
-    /* =========================== 頁面配置管理 =========================== */
+    /* =========================== 頁面設定管理 =========================== */
 
     /**
-     * 更新頁面配置 — 頁面類型變化時重建 State.pageConfig
-     * 同一頁面類型內只更新路徑：詞庫、正則規則和翻譯緩存都與具體路徑無關，
-     * 站內翻頁（議題列表、倉庫之間）不必重新展開詞庫和重算前置過濾。
-     * @param {string} trigger - 觸發更新的原因（用於調試）
+     * 更新頁面設定 — 頁面類型變化時重建 State.pageConfig
+     * 同一頁面類型內只更新路徑：詞庫、正規表示式規則和翻譯快取都與具體路徑無關，
+     * 站內翻頁（議題列表、儲存庫之間）不必重新展開詞庫和重算前置過濾。
+     * @param {string} trigger - 觸發更新的原因（用於除錯）
      */
     function updatePageConfig(trigger) {
         const newType = detectPageType();
@@ -411,12 +414,12 @@
     }
 
     /**
-     * 構建頁面配置對象
+     * 構建頁面設定對象
      * @param {string} pageType - 頁面類型
-     * @returns {Object} 頁面配置對象
+     * @returns {Object} 頁面設定對象
      */
     function buildPageConfig(pageType) {
-        const regexpRules = [ // 合併公共和頁面特定的正則規則
+        const regexpRules = [ // 合併公共和頁面特定的正規表示式規則
             ...(I18N[CONFIG.LANG][pageType]?.regexp || []),
             ...(I18N[CONFIG.LANG].public.regexp || [])
         ];
@@ -425,7 +428,7 @@
             currentPath: window.location.pathname, // 當前路徑
             titleStaticDict: I18N[CONFIG.LANG][pageType]?.title?.static || {},
             titleRegexpRules: I18N[CONFIG.LANG][pageType]?.title?.regexp || [],
-            staticDict: { // 合併公共和頁面特定的靜態詞典
+            staticDict: { // 合併公共和頁面特定的靜態詞庫
                 ...I18N[CONFIG.LANG].public.static,
                 ...(I18N[CONFIG.LANG][pageType]?.static || {})
             },
@@ -445,7 +448,7 @@
                 ...(I18N[CONFIG.LANG].public.selector || []),
                 ...(I18N[CONFIG.LANG][pageType]?.selector || [])
             ],
-            transCache: new Map(), // 當前頁面類型的翻譯結果緩存（文本 -> 譯文/false）
+            transCache: new Map(), // 當前頁面類型的翻譯結果快取（文本 -> 譯文/false）
         };
     }
 
@@ -453,7 +456,7 @@
 
     /**
      * 全局路由保留首段（與 rePagePath 的全局首段一致，並包含組織頁別名 organizations）。
-     * 這些首段是站點固定路徑，不可能是賬號名 / 組織名。
+     * 這些首段是站點固定路徑，不可能是帳號名 / 組織名。
      */
     const RESERVED_ROOTS = new Set([
         'home', 'dashboard', 'feed', 'copilot', 'spark', 'signup', 'account_verifications',
@@ -466,7 +469,7 @@
     ]);
 
     /**
-     * Turbo 導航會暫時拿掉 analytics-location。
+     * Turbo 導覽會暫時拿掉 analytics-location。
      * 僅在元數據缺失或無法識別時按路徑回退，已有元數據仍優先。
      * 全局路由按完整首段排除，避免沒有結尾錨點的 rePagePath 把 settings-tools 當成 settings。
      */
@@ -485,7 +488,7 @@
         const extra = segments.slice(3);
         const isRoot = extra.length === 0 || (extra.length === 1 && extra[0] === '');
         if (isRoot) {
-            // /<org>/enterprise_plan 與 /<org>/sponsoring 屬於組織路徑，不是倉庫根路徑
+            // /<org>/enterprise_plan 與 /<org>/sponsoring 屬於組織路徑，不是儲存庫根路徑
             const repoName = repo.toLowerCase();
             return repoName !== 'enterprise_plan' && repoName !== 'sponsoring';
         }
@@ -502,7 +505,7 @@
         const { PAGE_MAP, SPECIAL_SITES } = CONFIG;
         const { hostname, pathname } = url;
 
-        // 基礎配置
+        // 基礎設定
         const site = PAGE_MAP[hostname] || 'github'; // 通過站點映射獲取基礎類型
         const isLogin = document.body.classList.contains("logged-in");
         const metaLocation = (document.head.querySelector('meta[name="analytics-location"]')?.content || '').trim();
@@ -512,7 +515,7 @@
         const isSession = document.body.classList.contains("session-authentication");
         const isHomepage = pathname === '/' && site === 'github';
         const isProfile = document.body.classList.contains("page-profile") || metaLocation === '/<user-name>';
-        // 元數據優先；Turbo 暫時拿掉 analytics-location 時再按倉庫路徑回退
+        // 元數據優先；Turbo 暫時拿掉 analytics-location 時再按儲存庫路徑回退
         const isRepository = /\/<user-name>\/<repo-name>/.test(metaLocation)
             || !!document.head.querySelector('meta[name="octolytics-dimension-repository_nwo"]')?.content
             || (!metaUsable && isFallbackRepositoryPath(pathname));
@@ -521,23 +524,23 @@
         let pageType;
         // 根據頁面特徵確定頁面類型
         switch (true) { // 使用 switch(true) 模式處理多條件分支
-            case isSession: // 登錄/認證頁面
+            case isSession: // 登入/認證頁面
                 pageType = 'session-authentication';
                 break;
             case SPECIAL_SITES.includes(site): // 特殊站點
                 pageType = site;
                 break;
-            case isProfile: { // 用戶資料頁面
+            case isProfile: { // 使用者資料頁面
                 const tabParam = new URLSearchParams(url.search).get('tab');
                 pageType = pathname.includes('/stars') ? 'page-profile/stars'
                          : tabParam ? `page-profile/${tabParam}`
                          : 'page-profile';
                 break;
             }
-            case isHomepage: // 首頁/儀表盤
+            case isHomepage: // 首頁/儀表板
                 pageType = isLogin ? 'dashboard' : 'homepage';
                 break;
-            case isRepository: { // 代碼倉庫頁面
+            case isRepository: { // 代碼儲存庫頁面
                 const repoMatch = pathname.match(I18N.conf.rePagePathRepo);
                 pageType = repoMatch ? `repository/${repoMatch[1]}` : 'repository';
                 break;
@@ -547,7 +550,7 @@
                 pageType = orgMatch ? `orgs/${orgMatch[1] || orgMatch.slice(-1)[0]}` : 'orgs';
                 break;
             }
-            default: { // 默認頁面類型
+            default: { // 預設頁面類型
                 const pathMatch = pathname.match(I18N.conf.rePagePath);
                 pageType = pathMatch ? (pathMatch[1] || pathMatch.slice(-1)[0]) : false;
             }
@@ -617,7 +620,7 @@
     }
 
     /**
-     * 換 body 時丟棄上一份文檔攢下的突變，避免繼續處理已斷開的節點。
+     * 換 body 時丟棄上一份文件攢下的突變，避免繼續處理已斷開的節點。
      */
     function resetMutationBatch() {
         State.pendingMutations = [];
@@ -648,7 +651,7 @@
     }
 
     /**
-     * 把觀察器掛到指定 body 上 — 允許傳入尚未插入文檔的新 body，
+     * 把觀察器掛到指定 body 上 — 允許傳入尚未插入文件的新 body，
      * 這樣 Turbo 換 body 時，React 水合產生的那批變更從第一幀就被接住。
      * @param {Element} body
      */
@@ -661,7 +664,7 @@
     }
 
     /**
-     * 設置DOM變化觀察器（當前文檔 body）
+     * 設定DOM變化觀察器（當前文件 body）
      */
     function setupMutationObserver() {
         State.observedBody = null;
@@ -735,10 +738,10 @@
     /* =========================== DOM 遍歷與節點處理 =========================== */
 
     /**
-     * 麵包屑裡的賬號名 / 倉庫名是標識符，不是界面文案（#824）
+     * 麵包屑裡的帳號名 / 儲存庫名是標識符，不是介面文案（#824）
      * 例：github.com/community/community 不應顯示成「社區 / 社區」
      * @param {Element} element
-     * @returns {boolean} 是否應跳過該鏈接
+     * @returns {boolean} 是否應跳過該連結
      */
     function isBreadcrumbIdentifierLink(element) {
         if (element.tagName !== 'A') return false;
@@ -760,8 +763,8 @@
         if (segments[0] === 'orgs' || segments[0] === 'organizations') {
             return !!segments[1] && linkPath === `/${segments[1]}`;
         }
-        // 只有「/首段」是賬號名時首項才是標識符；notifications / settings / marketplace
-        // 這類保留路徑的首段是固定路由，麵包屑裡的對應項是界面文案，不能拒翻。
+        // 只有「/首段」是帳號名時首項才是標識符；notifications / settings / marketplace
+        // 這類保留路徑的首段是固定路由，麵包屑裡的對應項是介面文案，不能拒翻。
         if (RESERVED_ROOTS.has(segments[0])) return false;
         return linkPath === `/${segments[0]}`;
     }
@@ -790,7 +793,7 @@
                         return NodeFilter.FILTER_REJECT; // 跳過忽略的選擇器
                     }
                     if (isBreadcrumbIdentifierLink(node)) {
-                        return NodeFilter.FILTER_REJECT; // 跳過賬號名 / 倉庫名
+                        return NodeFilter.FILTER_REJECT; // 跳過帳號名 / 儲存庫名
                     }
                 }
                 return NodeFilter.FILTER_ACCEPT; // 接受其他節點
@@ -820,7 +823,7 @@
      */
     function handleTextNode(node) {
         if (node.length > 500) return; // 跳過長文本節點
-        // 文本域的子文本是它的默認值（用戶內容），翻了就破壞編輯器內容（#727）
+        // 文本域的子文本是它的預設值（使用者內容），翻了就破壞編輯器內容（#727）
         if (node.parentElement?.tagName === 'TEXTAREA') return;
         transElementAttrs(node, 'data'); // 翻譯文本內容
     }
@@ -841,20 +844,20 @@
         }
 
         if (tag === "INPUT" || tag === "TEXTAREA") { // 輸入框和文本域
-            // 標籤本身已由通用遍歷到達（不在忽略表裡），這裡只碰界面文案屬性：
-            // 文本域的子文本是默認值，由 handleTextNode 攔截，不在這裡處理。
+            // 標籤本身已由通用遍歷到達（不在忽略表裡），這裡只碰介面文案屬性：
+            // 文本域的子文本是預設值，由 handleTextNode 攔截，不在這裡處理。
             //
             // 注意：這段在 #774（2026-08 把 input/textarea 加進忽略表）之前一直是生效的，
             // 後來被忽略表擋成死代碼、改由旁路補翻；單管線重構後又回到這裡。
             // 它翻譯 value 是長期行為，不是誤留的死代碼——不要因為“看起來走不到”就刪。
-            transElementAttrs(node, 'ariaLabel'); // 可訪問名稱（佔位符之外的屏幕閱讀器文案）
+            transElementAttrs(node, 'ariaLabel'); // 可訪問名稱（預留位置之外的螢幕閱讀器文案）
             if (['button', 'submit', 'reset'].includes(node.type)) {
                 // value 是按鈕文案；只有 submit 帶 name 時它同時是原生表單的提交值，
                 // GitHub 現在基本不用原生表單提交，暫不特判——若遇到提交異常先查這裡
                 transElementAttrs(node.dataset, 'confirm'); // 確認對話框文本
                 transElementAttrs(node, 'value'); // 值屬性
             } else {
-                transElementAttrs(node, 'placeholder'); // 佔位符
+                transElementAttrs(node, 'placeholder'); // 預留位置
             }
             return;
         }
@@ -873,7 +876,7 @@
                 'confirm', // 確認文本
                 'confirmText', // 確認按鈕文本
                 'confirmCancelText', // 取消按鈕文本
-                'disableWith', // 禁用提示
+                'disableWith', // 停用提示
                 'visibleText'
             ]);
         }
@@ -900,7 +903,7 @@
 
         // 嘗試靜態翻譯
         if (!result) {
-            // 嘗試正則表達式翻譯
+            // 嘗試正規表示式翻譯
             for (const [pattern, replacement] of State.pageConfig.titleRegexpRules) {
                 result = text.replace(pattern, replacement);
                 if (result !== text) break;
@@ -975,7 +978,7 @@
      */
     function transText(text) {
         // 跳過不需要翻譯的文本：不含英文字母和 , . 的文本一律不查詞庫
-        //（空文本、純數字、純中文都落在這裡；有英文的文本才可能命中詞條或正則）
+        //（空文本、純數字、純中文都落在這裡；有英文的文本才可能命中詞條或正規表示式）
         if (!/[a-zA-Z,.]/.test(text)) {
             return false;
         }
@@ -993,20 +996,20 @@
         return false;
     }
 
-    // 單頁翻譯結果緩存上限：文本重複率高（導航、按鈕、時間），緩存命中率遠高於隨機內容，
+    // 單頁翻譯結果快取上限：文本重複率高（導覽、按鈕、時間），快取命中率遠高於隨機內容，
     // 上限只是防止長時間會話裡無限增長。
     const TRANS_CACHE_LIMIT = 5000;
 
     /**
-     * 清空當前頁面的翻譯結果緩存 — 正則功能開關變化後必須調用，
-     * 否則會命中「關閉正則時算出的未命中結果」而漏翻。
+     * 清空當前頁面的翻譯結果快取 — 正規表示式翻譯開關變化後必須調用，
+     * 否則會命中「關閉正規表示式時算出的未命中結果」而漏翻。
      */
     function resetTransCache() {
         if (State.pageConfig) State.pageConfig.transCache = new Map();
     }
 
     /**
-     * 提取正則規則「一旦匹配就必然出現在文本里」的字面量，用來跳過不可能命中的規則。
+     * 提取正規表示式規則「一旦匹配就必然出現在文本里」的字面量，用來跳過不可能命中的規則。
      * 只認長度 >= 4 的純字母連續段，並保守放棄以下情況：
      * - 帶 i 標誌（大小寫不敏感，includes 會誤判）
      * - 任意位置的 `|`（分支不共享字面量）
@@ -1068,7 +1071,7 @@
         if (!State.pageConfig) return false;
 
         const pageConfig = State.pageConfig;
-        // 未命中詞條記錄依賴「每次查詢都記賬」，開啟時繞開緩存以保證行為不變（僅開發者模式）。
+        // 未收錄詞條記錄依賴「每次查詢都記賬」，開啟時繞開快取以保證行為不變（僅開發者模式）。
         const cache = State.featureSet.enable_missedTerms ? null : pageConfig.transCache;
         if (cache) {
             const cached = cache.get(text);
@@ -1077,13 +1080,13 @@
 
         let result = false;
 
-        // 靜態詞典查找
+        // 靜態詞庫查找
         const staticResult = pageConfig.staticDict[text];
         if (typeof staticResult === 'string') {
             MissedTermsManager.cleanup(text, pageConfig.currentPath);
             result = staticResult;
         } else if (State.featureSet.enable_RegExp) {
-            // 正則規則查找：先用「必然出現的字面量」跳過不可能命中的規則
+            // 正規表示式規則查找：先用「必然出現的字面量」跳過不可能命中的規則
             const prefilters = pageConfig.regexpPrefilters;
             const rules = pageConfig.regexpRules;
             for (let index = 0; index < rules.length; index += 1) {
@@ -1099,7 +1102,7 @@
             }
         }
 
-        // 記錄未命中詞條
+        // 記錄未收錄詞條
         if (result === false && State.featureSet.enable_missedTerms) {
             MissedTermsManager.record(text, pageConfig.currentPath);
             refreshMenuStates();
@@ -1116,7 +1119,7 @@
     /* =========================== 遠程翻譯 =========================== */
 
     /**
-     * 為描述元素添加翻譯按鈕
+     * 為描述元素新增翻譯按鈕
      * @param {string} selector - 描述元素的選擇器
      * @returns {{host: Element, mount: Element}|null} 描述節點與已存在的按鈕 / 翻譯結果或新按鈕
      */
@@ -1140,19 +1143,19 @@
         button.textContent = '翻譯';
         element.after(button);
 
-        // 綁定點擊事件
+        // 綁定點選事件
         button.addEventListener('click', () => handleTransClick(button, element));
         return { host: element, mount: button };
     }
 
     /**
-     * 處理翻譯按鈕點擊事件
+     * 處理翻譯按鈕點選事件
      * @param {Element} button - 翻譯按鈕元素
      * @param {Element} element - 要翻譯的元素
      */
     function handleTransClick(button, element) {
         if (button.disabled) return;
-        button.disabled = true; // 防止重複點擊
+        button.disabled = true; // 防止重複點選
 
         const descText = element.textContent.trim();
         if (!descText) {
@@ -1264,10 +1267,10 @@
         }, obj);
     }
 
-    /* =========================== 未命中詞條管理器 =========================== */
+    /* =========================== 未收錄詞條管理器 =========================== */
     const MissedTermsManager = {
         /**
-         * 未命中詞條數據結構（簡潔模式）
+         * 未收錄詞條數據結構（簡潔模式）
          * {
          *   [pathname]: {
          *     "原始文本1": "",
@@ -1279,7 +1282,7 @@
         data: GM_getValue("missedTerms", {}),
 
         /**
-         * 記錄未命中詞條
+         * 記錄未收錄詞條
          * @param {string} text - 未翻譯的文本
          * @param {string} path - 當前頁面路徑
          */
@@ -1289,7 +1292,7 @@
                 this.data[path] = {};
             }
 
-            // 使用對象存儲，保持簡潔
+            // 使用對象儲存，保持簡潔
             if (!(text in this.data[path])) {
                 this.data[path][text] = "";
                 this.save();
@@ -1319,8 +1322,8 @@
         },
 
         /**
-         * 獲取所有未命中詞條
-         * @returns {Object} 未命中詞條數據
+         * 獲取所有未收錄詞條
+         * @returns {Object} 未收錄詞條數據
          */
         getAll() {
             return this.data;
@@ -1395,28 +1398,28 @@
         },
 
         /**
-         * 保存數據到存儲
+         * 儲存數據到儲存
          */
         save() {
             GM_setValue("missedTerms", this.data);
         }
     };
 
-    /* =========================== 用戶菜單 =========================== */
+    /* =========================== 使用者選單 =========================== */
 
     /**
-     * 1. 動態菜單管理
+     * 1. 動態選單管理
      */
     function refreshMenuStates() {
-        // 註銷所有動態菜單
+        // 註銷所有動態選單
         Object.values(State.dynamicMenus).forEach(id => GM_unregisterMenuCommand(id));
         State.dynamicMenus = {};
 
-        // 僅開發者模式下顯示未命中詞條相關菜單
+        // 僅開發者模式下顯示未收錄詞條相關選單
         if (!CONFIG.DEV) return;
 
-        // 切換菜單
-        const toggleLabel = `${State.featureSet.enable_missedTerms ? "禁用" : "啟用"} 未命中詞條記錄`;
+        // 切換選單
+        const toggleLabel = `${State.featureSet.enable_missedTerms ? "停用" : "啟用"} 未收錄詞條記錄`;
         State.dynamicMenus.toggle = GM_registerMenuCommand(toggleLabel, () => {
             const newState = !State.featureSet.enable_missedTerms;
             State.featureSet.enable_missedTerms = newState;
@@ -1424,23 +1427,23 @@
 
             if (!newState) {
                 MissedTermsManager.clearAll();
-                GM_notification("未命中詞條記錄已禁用，所有記錄已清空");
+                GM_notification("未收錄詞條記錄已停用，所有記錄已清空");
             } else {
-                GM_notification("未命中詞條記錄已啟用");
+                GM_notification("未收錄詞條記錄已啟用");
             }
 
             refreshMenuStates();
         });
 
-        // 啟用 + 有詞條時顯示導出和清空菜單
+        // 啟用 + 有詞條時顯示導出和清空選單
         if (State.featureSet.enable_missedTerms) {
             const stats = MissedTermsManager.getStats();
             const hasData = stats.totalTerms > 0;
 
             if (hasData) {
-                // 導出菜單
+                // 導出選單
                 State.dynamicMenus.export = GM_registerMenuCommand(
-                    `📥 導出未命中詞條 (${stats.totalTerms}條)`,
+                    `📥 匯出未收錄詞條 (${stats.totalTerms}條)`,
                     () => {
                         const exportData = MissedTermsManager.exportData();
                         const blob = new Blob([JSON.stringify(exportData, null, 2)], {
@@ -1449,31 +1452,31 @@
                         const url = URL.createObjectURL(blob);
                         const a = document.createElement("a");
                         a.href = url;
-                        a.download = `GitHub_未命中詞條_${new Date().toISOString().split('T')[0]}.json`;
+                        a.download = `GitHub_未收錄詞條_${new Date().toISOString().split('T')[0]}.json`;
                         a.click();
                         URL.revokeObjectURL(url);
                     }
                 );
 
-                // 清空菜單
+                // 清空選單
                 State.dynamicMenus.clear = GM_registerMenuCommand(
-                    "🗑️ 清空未命中詞條",
+                    "🗑️ 清空未收錄詞條",
                     () => {
-                        if (confirm(`確定要清空所有未命中詞條嗎？\n共 ${stats.totalPaths} 個頁面，${stats.totalTerms} 個詞條`)) {
+                        if (confirm(`確定要清空所有未收錄詞條嗎？\n共 ${stats.totalPaths} 個頁面，${stats.totalTerms} 個詞條`)) {
                             MissedTermsManager.clearAll();
-                            GM_notification("未命中詞條記錄已清空");
+                            GM_notification("未收錄詞條記錄已清空");
                             refreshMenuStates();
                         }
                     }
                 );
 
-                // 查看統計菜單
+                // 查看統計資料選單
                 State.dynamicMenus.stats = GM_registerMenuCommand(
-                    "📊 查看統計",
+                    "📊 查看統計資料",
                     () => {
                         const s = MissedTermsManager.getStats();
                         GM_notification({
-                            title: "未命中詞條統計",
+                            title: "未收錄詞條統計",
                             text: `頁面數: ${s.totalPaths}\n詞條數: ${s.totalTerms}`,
                             timeout: 5000
                         });
@@ -1484,60 +1487,60 @@
     }
 
     /**
-     * 2. 靜態菜單創建
-     * @param {Object} config - 菜單配置
+     * 2. 靜態選單創建
+     * @param {Object} config - 選單設定
      */
     function createMenuCommand(config) {
         const { label, key, callback } = config;
         let menuId;
 
-        // 生成菜單標籤（根據當前狀態）
+        // 生成選單標籤（根據當前狀態）
         const getMenuLabel = () =>
-            `${State.featureSet[key] ? "禁用" : "啟用"} ${label}`;
+            `${State.featureSet[key] ? "停用" : "啟用"} ${label}`;
 
         // 切換功能狀態
         const toggle = () => {
             const newState = !State.featureSet[key];
-            // 保存到存儲
+            // 儲存到儲存
             GM_setValue(key, newState);
             State.featureSet[key] = newState;
             // 顯示通知
-            GM_notification(`${label}已${newState ? '啟用' : '禁用'}`);
+            GM_notification(`${label}已${newState ? '啟用' : '停用'}`);
 
             // 執行回調
             callback?.(newState);
 
-            // 重新註冊菜單（更新標籤）
+            // 重新註冊選單（更新標籤）
             GM_unregisterMenuCommand(menuId);
             menuId = GM_registerMenuCommand(getMenuLabel(), toggle);
         };
 
-        // 初始註冊菜單
+        // 初始註冊選單
         menuId = GM_registerMenuCommand(getMenuLabel(), toggle);
     }
 
     /**
-     * 3. 主菜單設置
+     * 3. 主選單設定
      */
     function setupMenuCommands() {
         const menuConfigs = [
             {
-                label: "正則功能",
+                label: "正規表示式翻譯",
                 key: "enable_RegExp",
                 callback: (enabled) => {
-                    // 緩存裡可能存著「關閉正則時算出的未命中結果」，切換後必須先失效
+                    // 快取裡可能存著「關閉正規表示式時算出的未命中結果」，切換後必須先失效
                     resetTransCache();
-                    if (enabled && State.pageConfig) safe(traverseNode, '菜單觸發遍歷')(document.body);
+                    if (enabled && State.pageConfig) safe(traverseNode, '選單觸發遍歷')(document.body);
                 }
             },
             {
-                label: "描述翻譯",
+                label: "簡介翻譯",
                 key: "enable_transDesc",
                 callback: (enabled) => {
                     if (enabled) {
                         mountDescButton(true);
                     } else {
-                        // 禁用描述翻譯，移除按鈕；重掛由 mountDescButton 的特性檢查擋住
+                        // 停用描述翻譯，移除按鈕；重掛由 mountDescButton 的特性檢查擋住
                         document.querySelector('.translate-button')?.remove();
                         State.descHost = null;
                         State.descMount = null;
@@ -1546,10 +1549,10 @@
             }
         ];
 
-        // 為每個配置創建靜態菜單
+        // 為每個設定創建靜態選單
         menuConfigs.forEach(config => createMenuCommand(config));
 
-        // 初始化動態菜單
+        // 初始化動態選單
         refreshMenuStates();
     }
 

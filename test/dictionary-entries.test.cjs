@@ -40,10 +40,19 @@ test('Traditional Chinese contributor periods use the page-specific full phrase 
     assert.equal(translateWithRules('Last 24 months', rules), '最後 24 個月');
 });
 
+test('Traditional Chinese navigation uses Taiwan terminology and keeps Fork distinct from Branch', () => {
+    const locale = loadLocale('locals_zh-TW.js', 'zh-TW');
+    assert.equal(locale.public.static['Pull requests'], '提取要求');
+    assert.equal(locale.public.static.Packages, '套件');
+    assert.equal(locale.public.static['Sign out'], '登出');
+    assert.equal(locale.public.static.Fork, 'Fork');
+    assert.equal(locale.repository.static.Branch, '分支');
+});
+
 for (const [fileName, localeName, expected] of [
     ['locals.js', 'zh-CN', '查看所有用户的提交'],
     ['locals(greasyfork).js', 'zh-CN', '查看所有用户的提交'],
-    ['locals_zh-TW.js', 'zh-TW', '查看所有用戶的提交'],
+    ['locals_zh-TW.js', 'zh-TW', '檢視所有使用者的提交'],
 ]) {
     test(`${fileName} retains the commits menu footer translation`, () => {
         const locale = loadLocale(fileName, localeName);

@@ -133,7 +133,7 @@ jobs:
 
       - name: Sync locals.js -> locals_zh-TW.js
         run: |
-          opencc -i locals.js -o locals_zh-TW.js -c s2tw.json
+          opencc -i locals.js -o locals_zh-TW.js -c s2twp.json
           perl ./script/t2s-convert.pl -v locals_zh-TW.js
 
       - name: Update version in main_zh-TW.user.js
