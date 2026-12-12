@@ -1,34 +1,36 @@
-# GitHub 繁體中文介面（台灣）
+# GitHub Traditional Chinese Interface (Taiwan)
 
-在瀏覽器安裝使用者腳本，讓 GitHub 的導覽列、按鈕、設定和日期時間以繁體中文顯示。翻譯採用台灣慣用語，例如「儲存庫」、「議題」、「提取要求（Pull Request）」和「工作流程」。
+[繁體中文（台灣）](README.zh-TW.md) · [简体中文（中国）](README.zh-CN.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md)
 
-## 安裝與更新
+Install this browser userscript to display GitHub navigation, buttons, settings, dates, and times in Traditional Chinese. It uses terms common in Taiwan, such as 「儲存庫」 (repository), 「議題」 (issue), 「提取要求」 (pull request), and 「工作流程」 (workflow).
 
-1. 安裝使用者腳本管理器，例如 [Tampermonkey][tampermonkey] 或 [Violentmonkey][violentmonkey]。請依管理器支援的瀏覽器選擇。
-2. 開啟 [安裝 GitHub 繁體中文（台灣）][install]，在管理器中確認安裝。
-3. 重新整理 GitHub 頁面。若已安裝其他 GitHub 中文化腳本，請先停用舊版，避免兩個腳本同時修改頁面。
+## Installation and updates
 
-Chrome、Edge 等 Chromium 瀏覽器若未執行腳本，請在擴充功能管理頁面檢查「允許使用者指令碼」或「開發人員模式」。開關的位置取決於瀏覽器與版本。
+1. Install a userscript manager such as [Tampermonkey][tampermonkey] or [Violentmonkey][violentmonkey]. Choose one that supports your browser.
+2. Open [Install GitHub Traditional Chinese (Taiwan)][install], and confirm the installation in the manager.
+3. Refresh GitHub. If you already have another GitHub Chinese translation script, disable the old one first so they do not both modify the page.
 
-[Tampermonkey 安裝疑難排解][tampermonkey-help]
+If scripts do not run in a Chromium browser such as Chrome or Edge, check for “Allow User Scripts” or “Developer mode” in extension settings. Its location depends on your browser and version.
 
-本腳本與詞庫都由此儲存庫提供。已安裝台灣版的使用者可透過腳本管理器檢查更新。
+[Tampermonkey installation troubleshooting][tampermonkey-help]
 
-[版本紀錄][releases]
+This repository provides both the script and the dictionary. If the Taiwan version is already installed, check for updates in your userscript manager.
 
-## 翻譯範圍
+[Release notes][releases]
 
-- 支援 GitHub.com，以及 Gist、GitHub Skills、GitHub Education 和 GitHub Status 的部分介面。
-- 涵蓋儲存庫、搜尋、議題、提取要求和設定等頁面。遇到詞庫尚未收錄的介面文字，頁面會保留原文。
-- 介面詞庫在瀏覽器內套用。儲存庫與 Gist 的簡介另有「翻譯」按鈕，點選後會將該段簡介送到訊飛聽見，回傳的機器翻譯為簡體中文。可從腳本選單停用簡介翻譯。
+## Translation scope
 
-## 回報與貢獻
+- Supports GitHub.com and parts of Gist, GitHub Skills, GitHub Education, and GitHub Status.
+- Covers repositories, search, issues, pull requests, and settings. Text not yet in the dictionary stays in its original language.
+- The interface dictionary runs in your browser. Repository and Gist descriptions have a separate “Translate” button. Pressing it sends that description to iFlytek Tingjian and returns a machine translation in Simplified Chinese. You can turn off description translation in the script menu.
 
-發現翻譯不自然、缺漏或版面異常時，請提供頁面網址、英文原文和建議譯法。若附上截圖，請先遮蔽帳號或私人儲存庫資訊。
+## Reporting issues and contributing
 
-[建立議題][issues]
+If a translation is awkward or missing, or the layout breaks, include the page URL, the original English, and a suggested translation. Mask account or private repository information in screenshots.
 
-繁中詞庫由 [簡中來源詞庫](locals.js)、OpenCC 的台灣用語設定和 [專案用語規則](t2s_rules.conf) 產生。調整譯法時請更新對應的來源或規則，再重新產生詞庫並執行測試。需要支援 OpenCC 台灣詞彙設定的 OpenCC、Perl 與 Node.js。
+[Open an issue][issues]
+
+The Traditional Chinese dictionary is generated from the [Simplified Chinese source dictionary](locals.js), OpenCC’s Taiwan terminology settings, and the [project terminology rules](t2s_rules.conf). When changing a translation, edit the relevant source or rules, regenerate the dictionary, and run the tests. You need OpenCC with Taiwan vocabulary support, Perl, and Node.js.
 
 ```sh
 opencc -i locals.js -o locals_zh-TW.js -c s2twp.json
@@ -37,11 +39,11 @@ npm ci
 npm test
 ```
 
-瀏覽器腳本中的選單與通知文案位於 [main_zh-TW.user.js](main_zh-TW.user.js)。
+The userscript’s menu and notification text is in [main_zh-TW.user.js](main_zh-TW.user.js).
 
-## 授權與來源
+## License and sources
 
-本專案衍生自 [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) 與 [52cik/github-hans](https://github.com/52cik/github-hans)，採用 [GNU GPL v3](LICENSE.md)。本專案的文件及部分台灣用語調整含有 AI 產生的內容，由 ap2332 與 Codex 共同整理。
+This project is derived from [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) and [52cik/github-hans](https://github.com/52cik/github-hans) and is licensed under [GNU GPL v3](LICENSE.md). Its documentation and some Taiwan terminology edits include AI-generated content prepared by ap2332 and Codex.
 
 <!--AUTO_GENERATED_PLEASE_DONT_DELETE_IT-->
 <!--AUTO_GENERATED_PLEASE_DONT_DELETE_IT-END-->
